@@ -1,5 +1,6 @@
 {
   "schema_version": "1.0.0",
+  "mode": "demo",
   "project": {
     "framework": "html_css",
     "entry_url": "http://127.0.0.1:4173/index.html",

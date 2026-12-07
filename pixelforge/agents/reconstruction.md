@@ -13,4 +13,7 @@ Plan and implement the UI from the measured specification without creative reint
 3. Implement each component modularly so targeted fixes in the verification loop touch only the faulty property.
 4. **Interactive & Clickable Element Wiring**:
    - Every element marked `interactive.is_interactive: true` in `elements.json` (and any visible button, nav item, link, icon button, checkbox, or input) MUST be implemented as a real interactive semantic control (`<button type="button">`, `<a>`, `<input>`, `<label>`) with `cursor: pointer`, keyboard focusability, and working click/input behavior.
-   - Keep the **default idle visual state** identical to the reference image so pixel-level verification against Layer A is preserved; interactive feedback (hover/active states, dropdowns, modals, tab views, status toggles) must only appear on user interaction.
+5. **Mode-Specific Asset & Improvement Rules**:
+   - **`demo` mode**: Embed extracted `work/assets/*.png` crops (avatars, logos, scenic backgrounds) directly to maximize 1:1 pixel fidelity.
+   - **`production` mode**: Never copy people, faces, or raster photos from the reference. Replace avatars with clean SVG/initials badges and replace scenic/chart/icon rasters with pure CSS/SVG.
+   - **`improve` mode**: Follow `production` mode rules, then generate `<work_dir>/improvements.md` covering contrast, responsive layout, accessibility, and UX enhancements for the final product.

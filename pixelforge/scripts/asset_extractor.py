@@ -90,8 +90,11 @@ def extract_assets_and_elements(
     regions_json_path: str | Path,
     output_dir: str | Path,
     typography_json_path: str | Path | None = None,
+    mode: str = "demo",
 ) -> dict[str, Any]:
     """Build asset-manifest.json, elements.json, and measurements.json from regions.json."""
+    if mode not in ("demo", "production", "improve"):
+        raise ValueError(f"Unsupported mode: {mode}. Expected 'demo', 'production', or 'improve'.")
     regions_data = load_json(regions_json_path)
     out = ensure_dir(output_dir)
     assets_dir = ensure_dir(out / "assets")
@@ -117,17 +120,30 @@ def extract_assets_and_elements(
             fill_type = "image" if reg["kind"] == "icon_or_badge" else "mixed"
 
         asset_path = None
+        replacement_strategy = "direct_crop"
         if reg["kind"] == "icon_or_badge" or fill_type == "image":
-            dst = assets_dir / f"{reg['id']}.png"
-            Image.fromarray(rgba, mode="RGBA").save(dst)
-            asset_path = str(dst)
-            assets.append({
-                "id": reg["id"],
-                "kind": reg["kind"],
-                "path": asset_path,
-                "bbox": reg["bbox"],
-                "has_transparency": reg.get("has_transparency", False),
-            })
+            if mode == "demo":
+                dst = assets_dir / f"{reg['id']}.png"
+                Image.fromarray(rgba, mode="RGBA").save(dst)
+                asset_path = str(dst)
+                assets.append({
+                    "id": reg["id"],
+                    "kind": reg["kind"],
+                    "path": asset_path,
+                    "bbox": reg["bbox"],
+                    "has_transparency": reg.get("has_transparency", False),
+                    "replacement_strategy": "direct_crop",
+                })
+            else:
+                replacement_strategy = "svg_or_initials_placeholder"
+                assets.append({
+                    "id": reg["id"],
+                    "kind": reg["kind"],
+                    "path": None,
+                    "bbox": reg["bbox"],
+                    "has_transparency": reg.get("has_transparency", False),
+                    "replacement_strategy": replacement_strategy,
+                })
 
         # Associate overlapping OCR text if this is a leaf or small region
         matched_typo = None
@@ -182,7 +198,7 @@ def extract_assets_and_elements(
         "height": regions_data["image"]["height"],
     }
     elements_doc = {"schema_version": "1.0.0", "canvas": canvas, "elements": elements}
-    manifest_doc = {"schema_version": "1.0.0", "canvas": canvas, "assets": assets}
+    manifest_doc = {"schema_version": "1.0.0", "mode": mode, "canvas": canvas, "assets": assets}
     measurements_doc = {"schema_version": "1.0.0", "canvas": canvas, "measurements": measurements}
 
     save_json(elements_doc, out / "elements.json")
@@ -196,8 +212,9 @@ def main() -> None:
     parser.add_argument("regions_json", help="Path to regions.json")
     parser.add_argument("--out", "-o", default="pixelforge_work", help="Output directory")
     parser.add_argument("--typography", default=None, help="Optional typography.json path")
+    parser.add_argument("--mode", choices=["demo", "production", "improve"], default="demo", help="Reconstruction mode")
     args = parser.parse_args()
-    res = extract_assets_and_elements(args.regions_json, args.out, args.typography)
+    res = extract_assets_and_elements(args.regions_json, args.out, args.typography, mode=args.mode)
     print(f"Synthesized {len(res['elements']['elements'])} elements and {len(res['manifest']['assets'])} assets -> {args.out}")
 
 

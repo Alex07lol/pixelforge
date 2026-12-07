@@ -10,7 +10,19 @@ description: >-
 # PixelForge: Pixel-Perfect UI Reconstruction Skill
 
 PixelForge is a visual reverse-engineering and reconstruction system. The reference image is the
-absolute source of truth. Never redesign, modernize, improve, or invent elements.
+absolute source of truth for layout, palette, typography, and proportions.
+
+## Operating Modes
+
+PixelForge supports **3 explicit modes** depending on whether you are making an exact demo or shipping a final product:
+
+1. **`demo` (Exact Clone Mode — Default for remakes/demos)**
+   - Copies everything literally from the reference image, including cropped photographic avatars, people, logos, and background artwork (`work/assets/*.png`), to achieve maximum 1:1 pixel fidelity.
+2. **`production` (Clean Product Build Mode — No copied people/raster photos)**
+   - Rebuilds the UI cleanly in code (CSS gradients, SVG icons/charts/maps, initials or geometric SVG avatars) **without** copying people, faces, personal photos, or raster screenshots from the reference.
+   - Preserves the exact layout, palette, spacing, and typography of the reference.
+3. **`improve` (Final Product Critique & Improvement Mode)**
+   - Uses `production` mode's clean code-only build, and additionally produces `<work_dir>/improvements.md` with concrete recommendations (WCAG contrast fixes, responsive breakpoints, keyboard/ARIA accessibility, loading/error states, and UX polish) to elevate the reference into a shipping product. Apply suggested improvements only after presenting them or when the user requests them.
 
 ## Core Principles
 
@@ -43,7 +55,7 @@ absolute source of truth. Never redesign, modernize, improve, or invent elements
    ```bash
    python scripts/gradient_analyzer.py <work_dir>/regions.json --out <work_dir>/gradients.json
    python scripts/typography_analyzer.py <reference_image> --out <work_dir>/typography.json
-   python scripts/asset_extractor.py <work_dir>/regions.json --out <work_dir> --typography <work_dir>/typography.json
+   python scripts/asset_extractor.py <work_dir>/regions.json --out <work_dir> --typography <work_dir>/typography.json --mode <demo|production|improve>
    ```
    Produces `gradients.json`, `typography.json`, `elements.json`, `measurements.json`, and `asset-manifest.json`.
 

@@ -45,6 +45,10 @@ def test_analyze_and_decompose_640x480_with_1px_separators(tmp_path: Path) -> No
     synth = extract_assets_and_elements(work / "regions.json", work)
     assert len(synth["elements"]["elements"]) == len(regions)
 
+    prod_synth = extract_assets_and_elements(work / "regions.json", tmp_path / "prod_work", mode="production")
+    assert prod_synth["manifest"]["mode"] == "production"
+    assert all(a["path"] is None and a["replacement_strategy"] == "svg_or_initials_placeholder" for a in prod_synth["manifest"]["assets"])
+
 
 def test_gradient_recognition(tmp_path: Path) -> None:
     grad_img = make_gradient_ui(tmp_path / "grad.png")
