@@ -1,0 +1,83 @@
+{
+  "original_path": "C:\\Users\\aakas\\.gemini\\antigravity-cli\\brain\\ad3d1c0b-5036-46da-b4a2-0aa6efc4b85c\\.user_uploaded\\uploaded_media_1796642688051.jpg",
+  "working_copy_path": "dashboard_reconstruction\\work\\working_copy.jpg",
+  "width": 860,
+  "height": 645,
+  "format": "JPEG",
+  "color_mode": "RGB",
+  "alpha": {
+    "has_alpha_channel": false,
+    "has_translucent_pixels": false,
+    "min_alpha": 255,
+    "max_alpha": 255,
+    "transparent_pixel_ratio": 0.0
+  },
+  "pixel_density_dpi": null,
+  "has_icc_profile": false,
+  "icc_profile_bytes": 0,
+  "background": {
+    "type": "gradient_or_subtle",
+    "primary_rgba": [
+      95,
+      82,
+      135,
+      255
+    ],
+    "primary_hex": "#5F5287",
+    "border_channel_std": [
+      13.86,
+      14.14,
+      13.41
+    ]
+  },
+  "layout_summary": {
+    "aspect_ratio": 1.3333,
+    "orientation": "landscape",
+    "vertical_divider_candidates": [
+      53,
+      54,
+      93,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      181,
+      227,
+      239,
+      241,
+      254,
+      256,
+      513,
+      516,
+      523,
+      525,
+      526
+    ],
+    "horizontal_divider_candidates": [
+      53,
+      54,
+      98,
+      99,
+      108,
+      172,
+      173,
+      174,
+      175,
+      176,
+      184,
+      370,
+      375,
+      430,
+      434,
+      464,
+      469,
+      503,
+      533,
+      538
+    ],
+    "mean_row_activity": 2.06,
+    "mean_col_activity": 2.11
+  }
+}

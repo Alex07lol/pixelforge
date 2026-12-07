@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Purple Neon Dashboard Reconstruction</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #53467C 0%, #43376B 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+    }
+    button {
+      font-family: inherit;
+      background: none;
+      border: none;
+      color: inherit;
+      cursor: pointer;
+    }
+    button:focus-visible, input:focus-visible {
+      outline: 1.5px solid #EE38F5;
+      outline-offset: 2px;
+    }
+    #canvas {
+      position: relative;
+      width: 860px;
+      height: 645px;
+      background: radial-gradient(circle at 22% 18%, #5E5186 0%, #493D72 60%, #3E3265 100%);
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .app-frame {
+      position: absolute;
+      left: 53px;
+      top: 54px;
+      width: 754px;
+      height: 538px;
+      border-radius: 28px;
+      background: linear-gradient(145deg, #1E134A 0%, #231750 55%, #1A1042 100%);
+      box-shadow: 0 28px 64px rgba(13, 8, 36, 0.58);
+      overflow: hidden;
+    }
+    .sidebar {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 73px;
+      height: 538px;
+      border-right: 1px solid rgba(255, 255, 255, 0.04);
+    }
+    .menu-btn {
+      position: absolute;
+      left: 24px;
+      top: 40px;
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #C4BCE3;
+    }
+    .menu-btn:hover { background: rgba(255, 255, 255, 0.08); }
+
+    .side-nav-btn {
+      position: absolute;
+      left: 19px;
+      width: 35px;
+      height: 40px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #9C92C4;
+      transition: background 150ms ease, color 150ms ease, box-shadow 150ms ease;
+    }
+    .side-nav-btn:hover { color: #FFFFFF; background: rgba(255, 255, 255, 0.06); }
+    .side-nav-btn.active {
+      background: linear-gradient(135deg, #FF3DF2 0%, #D92CE8 100%);
+      color: #FFFFFF;
+      box-shadow: 0 6px 22px rgba(238, 56, 245, 0.55);
+    }
+    .side-home { top: 122px; }
+    .side-pie { top: 184px; }
+    .side-bell { top: 226px; }
+    .side-mail { top: 268px; }
+
+    .dot-btn {
+      position: absolute;
+      left: 31px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .dot-1 { top: 384px; background: #3BE8B0; width: 5px; height: 5px; left: 34px; }
+    .dot-2 { top: 402px; background: #42C6FF; width: 5px; height: 5px; left: 34px; }
+    .dot-3 { top: 419px; width: 10px; height: 10px; left: 31.5px; border: 1.5px solid #EE38F5; }
+    .dot-3::after { content: ""; width: 3px; height: 3px; border-radius: 50%; background: #EE38F5; }
+
+    .avatar-btn {
+      position: absolute;
+      left: 22px;
+      top: 473px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1.5px solid rgba(255, 255, 255, 0.25);
+    }
+    .avatar-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .title {
+      position: absolute;
+      left: 102px;
+      top: 34px;
+      font-size: 20px;
+      font-weight: 600;
+      color: #F0E9FF;
+    }
+    .subtitle-home {
+      position: absolute;
+      left: 103px;
+      top: 59px;
+      font-size: 8.5px;
+      letter-spacing: 1.4px;
+      color: #6B5F99;
+      font-weight: 600;
+    }
+    .top-link {
+      position: absolute;
+      top: 37px;
+      font-size: 9px;
+      letter-spacing: 0.7px;
+      font-weight: 600;
+      color: #6E629C;
+    }
+    .top-link:hover, .top-link.active { color: #EEE6F8; }
+    .link-services { left: 403px; }
+    .link-support { left: 482px; }
+    .link-contacts { left: 561px; }
+
+    .search-wrap {
+      position: absolute;
+      left: 643px;
+      top: 33px;
+      width: 82px;
+      height: 20px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #5D528C;
+    }
+    .search-input {
+      width: 60px;
+      background: transparent;
+      border: none;
+      color: #E2DAF7;
+      font-size: 10.5px;
+      font-family: inherit;
+    }
+    .search-input::placeholder { color: #5D528C; }
+
+    /* Balance Gauge */
+    .gauge-box {
+      position: absolute;
+      left: 108px;
+      top: 86px;
+      width: 184px;
+      height: 174px;
+    }
+    .gauge-label {
+      position: absolute;
+      left: 0;
+      top: 68px;
+      width: 184px;
+      text-align: center;
+      font-size: 10px;
+      color: #7D71A8;
+    }
+    .gauge-val {
+      position: absolute;
+      left: 0;
+      top: 85px;
+      width: 184px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: 700;
+      color: #F7F1FF;
+    }
+    .gauge-delta {
+      position: absolute;
+      left: 0;
+      top: 117px;
+      width: 184px;
+      text-align: center;
+      font-size: 9.5px;
+      color: #9D96C0;
+    }
+    .gauge-pct {
+      position: absolute;
+      left: 147px;
+      top: 23px;
+      font-size: 8.5px;
+      font-weight: 600;
+      color: #C7BEE5;
+    }
+    .gauge-min {
+      position: absolute;
+      left: 16px;
+      top: 149px;
+      font-size: 8px;
+      color: #6B5F99;
+    }
+    .gauge-max {
+      position: absolute;
+      left: 143px;
+      top: 149px;
+      font-size: 8px;
+      color: #6B5F99;
+    }
+    .btn-goal {
+      position: absolute;
+      left: 60px;
+      top: 145px;
+      width: 64px;
+      height: 22px;
+      border-radius: 11px;
+      border: 1.5px solid #D93BE8;
+      color: #EEE6F8;
+      font-size: 8.5px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 140ms ease, box-shadow 140ms ease;
+    }
+    .btn-goal:hover {
+      background: rgba(217, 59, 232, 0.22);
+      box-shadow: 0 0 12px rgba(217, 59, 232, 0.45);
+    }
+
+    /* World map + Location card */
+    .world-map {
+      position: absolute;
+      left: 292px;
+      top: 81px;
+      width: 420px;
+      height: 210px;
+      background: url("work/assets/world_map.png") no-repeat 0 0 / 420px 210px;
+      pointer-events: none;
+    }
+    .location-card {
+      position: absolute;
+      left: 443px;
+      top: 72px;
+      width: 138px;
+      height: 112px;
+      border-radius: 14px;
+      background: rgba(49, 36, 94, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(8px);
+      text-align: left;
+      padding: 17px 14px;
+      transition: border-color 150ms ease, transform 100ms ease;
+    }
+    .location-card:hover { border-color: rgba(238, 56, 245, 0.45); }
+    .location-card::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 24px;
+      height: 24px;
+      border-left: 2px solid #EE38F5;
+      border-bottom: 2px solid #EE38F5;
+      border-bottom-left-radius: 14px;
+    }
+    .loc-kicker { font-size: 8.5px; color: #D44BE8; font-weight: 600; margin-bottom: 4px; }
+    .loc-city { font-size: 20px; font-weight: 700; color: #F7F1FF; margin-bottom: 12px; }
+    .loc-dist {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 8.5px;
+      color: #C7BEE5;
+    }
+
+    /* Sales section */
+    .section-title {
+      position: absolute;
+      top: 310px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #D8D0EE;
+    }
+    .sales-title { left: 100px; }
+    .trans-title { left: 424px; }
+
+    .pill-select {
+      position: absolute;
+      top: 306px;
+      height: 21px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #ACA3D1;
+      font-size: 8.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 0 9px;
+    }
+    .pill-select:hover { border-color: rgba(255, 255, 255, 0.3); color: #FFFFFF; }
+    .sales-range { left: 298px; }
+    .sales-more { left: 363px; width: 22px; padding: 0; }
+    .trans-more { left: 684px; width: 22px; padding: 0; }
+
+    .sales-chart-wrap {
+      position: absolute;
+      left: 100px;
+      top: 348px;
+      width: 288px;
+      height: 156px;
+    }
+    .y-lbl {
+      position: absolute;
+      left: 8px;
+      font-size: 8px;
+      color: #655992;
+    }
+    .x-lbl {
+      position: absolute;
+      top: 138px;
+      font-size: 8px;
+      color: #655992;
+    }
+    .chart-tooltip {
+      position: absolute;
+      left: 238px;
+      top: 48px;
+      padding: 4px 7px;
+      border-radius: 7px;
+      background: rgba(65, 49, 118, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #F2ECFF;
+      font-size: 7.5px;
+      line-height: 1.3;
+      white-space: nowrap;
+    }
+    .chart-tooltip b { font-size: 9.5px; display: block; }
+
+    /* Transactions table */
+    .tx-table {
+      position: absolute;
+      left: 424px;
+      top: 344px;
+      width: 296px;
+      font-size: 8.5px;
+    }
+    .tx-head {
+      display: grid;
+      grid-template-columns: 94px 86px 56px 40px;
+      color: #645890;
+      font-size: 7.5px;
+      margin-bottom: 8px;
+    }
+    .tx-row {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 94px 86px 56px 40px;
+      align-items: center;
+      padding: 6px 2px;
+      border-radius: 6px;
+      text-align: left;
+      color: #B9B1D8;
+      white-space: nowrap;
+      transition: background 120ms ease;
+    }
+    .tx-row:hover { background: rgba(255, 255, 255, 0.05); color: #FFFFFF; }
+    .tx-co { display: flex; align-items: center; gap: 7px; font-weight: 500; }
+    .tx-badge {
+      width: 15px;
+      height: 15px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.07);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 8.5px;
+      font-weight: 700;
+      color: #8E84B8;
+    }
+    .rank-up { color: #3BE8B0; font-size: 8.5px; }
+    .rank-dn { color: #F0526E; font-size: 8.5px; }
+
+    .hidden { display: none !important; }
+    .modal-bg {
+      position: absolute;
+      inset: 0;
+      background: rgba(12, 8, 30, 0.72);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 50;
+    }
+    .modal-card {
+      width: 300px;
+      background: #271B58;
+      border: 1px solid rgba(238, 56, 245, 0.45);
+      border-radius: 16px;
+      padding: 18px;
+      color: #F4EEFF;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.6);
+    }
+    .toast {
+      position: absolute;
+      bottom: 18px;
+      right: 24px;
+      background: #2E1F68;
+      border: 1px solid #D93BE8;
+      color: #FFFFFF;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 11px;
+      z-index: 60;
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas">
+    <div class="app-frame">
+      <div class="sidebar">
+        <button type="button" class="menu-btn" id="btnMenu" title="Menu">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="4" y1="9" x2="20" y2="9"/>
+            <line x1="4" y1="15" x2="20" y2="15"/>
+          </svg>
+        </button>
+
+        <button type="button" class="side-nav-btn side-home active" data-side="HOME" title="Dashboard">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+            <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+            <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+          </svg>
+        </button>
+        <button type="button" class="side-nav-btn side-pie" data-side="ANALYTICS" title="Analytics">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21.21 15.89A10 10 0 1 1 8 2.83"/>
+            <path d="M22 12A10 10 0 0 0 12 2v10z"/>
+          </svg>
+        </button>
+        <button type="button" class="side-nav-btn side-bell" data-side="ALERTS" title="Notifications">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+          </svg>
+        </button>
+        <button type="button" class="side-nav-btn side-mail" data-side="MESSAGES" title="Messages">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <polyline points="3 7 12 13 21 7"/>
+          </svg>
+        </button>
+
+        <button type="button" class="dot-btn dot-1" title="Status: Online"></button>
+        <button type="button" class="dot-btn dot-2" title="Sync: Active"></button>
+        <button type="button" class="dot-btn dot-3" title="Focus Mode"></button>
+
+        <button type="button" class="avatar-btn" id="btnAvatar" title="Profile">
+          <img src="work/assets/avatar.png" alt="User" />
+        </button>
+      </div>
+
+      <div class="title">Dashboard</div>
+      <div class="subtitle-home" id="subLabel">HOME</div>
+
+      <button type="button" class="top-link link-services" data-toplink="SERVICES">SERVICES</button>
+      <button type="button" class="top-link link-support" data-toplink="SUPPORT">SUPPORT</button>
+      <button type="button" class="top-link link-contacts" data-toplink="CONTACTS">CONTACTS</button>
+
+      <div class="search-wrap">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="text" class="search-input" id="searchInput" placeholder="Search..." />
+      </div>
+
+      <div class="gauge-box">
+        <svg width="184" height="155" viewBox="0 0 184 155">
+          <defs>
+            <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <linearGradient id="arcGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#C84BFF" />
+              <stop offset="100%" stop-color="#FF3DF2" />
+            </linearGradient>
+          </defs>
+          <!-- Track arc (center 92,92 r=72, from 138deg to 42deg) -->
+          <path d="M 38.5 140.2 A 72 72 0 1 1 145.5 140.2" fill="none" stroke="#3C2F6B" stroke-width="2.5" stroke-linecap="round" />
+          <!-- Active 63% arc on exact same circle (pathLength=100, dasharray=63 100) -->
+          <path id="gaugeArc" d="M 38.5 140.2 A 72 72 0 1 1 145.5 140.2" pathLength="100" stroke-dasharray="63 100" fill="none" stroke="url(#arcGrad)" stroke-width="3.5" stroke-linecap="round" filter="url(#glow)" />
+          <circle cx="143" cy="41" r="2.5" fill="#FF3DF2" />
+        </svg>
+        <div class="gauge-pct" id="gaugePct">63%</div>
+        <div class="gauge-label">Your balance</div>
+        <div class="gauge-val" id="gaugeVal">$5,401</div>
+        <div class="gauge-delta"><span style="color:#3BE8B0">↗</span> +390.00</div>
+        <div class="gauge-min">0%</div>
+        <button type="button" class="btn-goal" id="btnGoal">Change goal</button>
+        <div class="gauge-max">100%</div>
+      </div>
+
+      <div class="world-map"></div>
+      <button type="button" class="location-card" id="btnLocation" title="Click to switch city">
+        <div class="loc-kicker">Location</div>
+        <div class="loc-city" id="locCity">New York</div>
+        <div class="loc-dist">↳ <span id="locMiles">1204 miles</span></div>
+      </button>
+
+      <div class="section-title sales-title">Sales</div>
+      <button type="button" class="pill-select sales-range" id="btnRange"><span id="rangeText">4 months</span> ⌄</button>
+      <button type="button" class="pill-select sales-more" id="btnSalesMore">•••</button>
+
+      <div class="sales-chart-wrap">
+        <div class="y-lbl" style="top:12px">$4,000</div>
+        <div class="y-lbl" style="top:41px">$3,000</div>
+        <div class="y-lbl" style="top:70px">$2,000</div>
+        <div class="y-lbl" style="top:100px">$1,000</div>
+        <div class="x-lbl" style="left:68px">Sep</div>
+        <div class="x-lbl" style="left:134px">Oct</div>
+        <div class="x-lbl" style="left:198px">Nov</div>
+        <div class="x-lbl" style="left:262px">Dec</div>
+
+        <svg width="288" height="135" viewBox="0 0 288 135">
+          <defs>
+            <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#EE38F5" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#EE38F5" stop-opacity="0.0" />
+            </linearGradient>
+          </defs>
+          <path d="M 42 74 C 60 66, 70 98, 92 86 C 110 76, 122 68, 138 82 C 154 96, 166 84, 180 76 C 194 68, 206 94, 226 52 C 242 18, 256 26, 270 60 L 270 125 L 42 125 Z" fill="url(#areaGrad)" />
+          <path d="M 42 74 C 60 66, 70 98, 92 86 C 110 76, 122 68, 138 82 C 154 96, 166 84, 180 76 C 194 68, 206 94, 226 52 C 242 18, 256 26, 270 60" fill="none" stroke="#EE38F5" stroke-width="2" filter="url(#glow)" />
+          <line x1="270" y1="8" x2="270" y2="125" stroke="rgba(255,255,255,0.18)" stroke-width="1" />
+          <circle cx="270" cy="60" r="2.5" fill="#FF3DF2" />
+        </svg>
+        <div class="chart-tooltip">
+          <span style="color:#A49CC2">20 Dec 2020</span>
+          <b>$2,401</b>
+        </div>
+      </div>
+
+      <div class="section-title trans-title">Transactions</div>
+      <button type="button" class="pill-select trans-more" id="btnTransMore">•••</button>
+
+      <div class="tx-table">
+        <div class="tx-head">
+          <span>Company</span><span>Client</span><span>Amount</span><span>Rank</span>
+        </div>
+        <div id="txRows">
+          <button type="button" class="tx-row" data-tx="Google | Emir Howarth | $500.00">
+            <span class="tx-co"><span class="tx-badge">G</span>Google</span>
+            <span>Emir Howarth</span><span>$500.00</span><span class="rank-up">↗ 4.5</span>
+          </button>
+          <button type="button" class="tx-row" data-tx="Facebook | Gail Mcarthur | $200.00">
+            <span class="tx-co"><span class="tx-badge">f</span>Facebook</span>
+            <span>Gail Mcarthur</span><span>$200.00</span><span class="rank-up">↗ 4.3</span>
+          </button>
+          <button type="button" class="tx-row" data-tx="Medium | Homer Banks | $300.00">
+            <span class="tx-co"><span class="tx-badge">M</span>Medium</span>
+            <span>Homer Banks</span><span>$300.00</span><span class="rank-dn">↘ 2.5</span>
+          </button>
+          <button type="button" class="tx-row" data-tx="Google Drive | Henley Lamb | $1,500.00">
+            <span class="tx-co"><span class="tx-badge">▲</span>Google Drive</span>
+            <span>Henley Lamb</span><span>$1,500.00</span><span class="rank-up">↗ 3.1</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="goalModal" class="modal-bg hidden">
+        <div class="modal-card">
+          <div style="font-size:14px;font-weight:700;margin-bottom:10px">Update Savings Goal</div>
+          <input type="range" id="goalSlider" min="10" max="100" value="63" style="width:100%;margin-bottom:10px" />
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span id="goalPreview" style="font-size:12px;color:#C7BEE5">63% ($5,401)</span>
+            <button type="button" class="btn-goal" id="btnSaveGoal" style="position:static">Save</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="toast" class="toast hidden"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById("toast");
+      let timer = null;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.remove("hidden");
+        clearTimeout(timer);
+        timer = setTimeout(() => toast.classList.add("hidden"), 2000);
+      }
+
+      document.querySelectorAll(".side-nav-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          document.querySelectorAll(".side-nav-btn").forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
+          document.getElementById("subLabel").textContent = b.dataset.side;
+          showToast("Switched view: " + b.dataset.side);
+        });
+      });
+
+      document.querySelectorAll(".top-link").forEach((b) => {
+        b.addEventListener("click", () => {
+          document.querySelectorAll(".top-link").forEach((x) => x.classList.remove("active"));
+          b.classList.add("active");
+          showToast("Opened " + b.dataset.toplink);
+        });
+      });
+
+      const cities = [
+        ["New York", "1204 miles"],
+        ["London", "3459 miles"],
+        ["Tokyo", "6739 miles"],
+      ];
+      let cIdx = 0;
+      document.getElementById("btnLocation").addEventListener("click", () => {
+        cIdx = (cIdx + 1) % cities.length;
+        document.getElementById("locCity").textContent = cities[cIdx][0];
+        document.getElementById("locMiles").textContent = cities[cIdx][1];
+        showToast("Location: " + cities[cIdx][0]);
+      });
+
+      const ranges = ["4 months", "6 months", "12 months"];
+      let rIdx = 0;
+      document.getElementById("btnRange").addEventListener("click", () => {
+        rIdx = (rIdx + 1) % ranges.length;
+        document.getElementById("rangeText").textContent = ranges[rIdx];
+        showToast("Sales range: " + ranges[rIdx]);
+      });
+
+      const goalModal = document.getElementById("goalModal");
+      const goalSlider = document.getElementById("goalSlider");
+      document.getElementById("btnGoal").addEventListener("click", () => goalModal.classList.remove("hidden"));
+      goalSlider.addEventListener("input", () => {
+        const val = Math.round((goalSlider.value / 63) * 5401);
+        document.getElementById("goalPreview").textContent = goalSlider.value + "% ($" + val.toLocaleString() + ")";
+      });
+      document.getElementById("btnSaveGoal").addEventListener("click", () => {
+        const val = Math.round((goalSlider.value / 63) * 5401);
+        document.getElementById("gaugePct").textContent = goalSlider.value + "%";
+        document.getElementById("gaugeVal").textContent = "$" + val.toLocaleString();
+        goalModal.classList.add("hidden");
+        showToast("Goal updated to " + goalSlider.value + "%");
+      });
+
+      document.getElementById("searchInput").addEventListener("input", (e) => {
+        const q = e.target.value.toLowerCase();
+        document.querySelectorAll(".tx-row").forEach((row) => {
+          row.classList.toggle("hidden", q && !row.dataset.tx.toLowerCase().includes(q));
+        });
+      });
+
+      document.querySelectorAll(".tx-row").forEach((row) =>
+        row.addEventListener("click", () => showToast(row.dataset.tx))
+      );
+      document.getElementById("btnMenu").addEventListener("click", () => showToast("Sidebar menu"));
+      document.getElementById("btnAvatar").addEventListener("click", () => showToast("Account profile"));
+      document.getElementById("btnSalesMore").addEventListener("click", () => showToast("Sales export options"));
+      document.getElementById("btnTransMore").addEventListener("click", () => showToast("Filter transactions"));
+    })();
+  </script>
+</body>
+</html>

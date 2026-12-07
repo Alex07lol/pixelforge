@@ -50,11 +50,34 @@ Reconstructed from [AdminLTE Login v2](https://adminlte.io/themes/v3/pages/examp
 
 ---
 
+### 3. Purple Neon Dashboard (`860×645`) — Interactive Reconstruction
+
+Interactive dark-purple dashboard with glowing SVG balance gauge (`Change goal` modal), live transaction search filter, clickable city selector (`Location`), sales range switcher, and clickable transaction rows.
+
+**Side-by-Side Comparison (Left: Reference | Right: Reconstruction)**
+
+![Dashboard Side-by-Side Comparison](./dashboard_reconstruction/work/cmp_02/side_by_side.png)
+
+**Difference Heatmap**
+
+![Dashboard Difference Heatmap](./dashboard_reconstruction/work/heatmap_02.png)
+
+| Metric | Value | Source |
+| :--- | :--- | :--- |
+| **Dimensions** | `860 × 645` (exact match) | [dashboard_reconstruction/index.html](./dashboard_reconstruction/index.html) |
+| **MAE** | `8.2754` | [comparison-report.json](./dashboard_reconstruction/work/cmp_02/comparison-report.json) |
+| **SSIM** | `0.871526` | [reconstruction.json](./dashboard_reconstruction/work/reconstruction.json) |
+| **PSNR** | `21.378 dB` | — |
+| **CIELAB ΔE (mean)** | `4.5591` | — |
+
+---
+
 ## Repository Structure
 
 - [`pixelforge/`](./pixelforge/) — Main skill (`SKILL.md`), modular agent instructions (`agents/`), Python CV/verification scripts (`scripts/`), JSON schemas (`schemas/`), documentation (`docs/`), example config (`examples/`), and test suite (`tests/`).
 - [`launcher_reconstruction/`](./launcher_reconstruction/) — Interactive `1371×867` game launcher UI reconstruction and verification artifacts.
 - [`demo_reconstruction/`](./demo_reconstruction/) — `800×600` AdminLTE Login v2 UI reconstruction and verification artifacts.
+- [`dashboard_reconstruction/`](./dashboard_reconstruction/) — Interactive `860×645` purple neon dashboard UI reconstruction and verification artifacts.
 
 ## Quick Start
 
