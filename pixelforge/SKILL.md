@@ -39,6 +39,12 @@ PixelForge supports **3 explicit modes** depending on whether you are making an 
 
 ## End-to-End Execution Workflow
 
+0. **Ask Which Mode to Run (Required First Step)**
+   If the user has not already specified a mode (`demo`, `production`, or `improve`), **ask the user before starting reconstruction** using `ask_question` (or a direct prompt) with these three options:
+   - **`demo`** — Exact Clone Mode (copies everything including avatars/photos/backgrounds for a 1:1 visual demo)
+   - **`production`** — Clean Product Build Mode (no copied people or raster photos; builds clean CSS/SVG UI)
+   - **`improve`** — Final Product Critique & Improvement Mode (clean CSS/SVG build + UX, contrast, and accessibility improvement suggestions)
+
 1. **Analyze Reference Image** (see [agents/analyzer.md](./agents/analyzer.md))
    ```bash
    python scripts/image_analyzer.py <reference_image> --out <work_dir>
