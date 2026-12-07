@@ -7,7 +7,7 @@ from typing import Any
 
 from asset_extractor import extract_assets_and_elements
 from common import ensure_dir, load_json, save_json
-from component_mapper import build_component_map, locate_repair_target
+from component_mapper import build_component_map, build_repair_tasks, locate_repair_target
 from difference_heatmap import generate_heatmap
 from gradient_analyzer import analyze_regions_gradients
 from image_analyzer import analyze_image
@@ -131,12 +131,14 @@ def run_verify(
             regions_to_highlight=cmp_report.get("faulty_regions", []),
         )
 
-    # Attach source-aware repair targets
+    # Attach source-aware repair targets & structured repair-tasks.json
     repair_targets: list[dict[str, Any]] = []
     if comp_map_path and comp_map_path.exists():
         cmap = load_json(comp_map_path)
         for diag in diag_report.get("diagnostics", []):
             repair_targets.append(locate_repair_target(diag, cmap))
+        tasks = build_repair_tasks(diag_report, cmap, heatmap_path=heatmap_path)
+        save_json({"schema_version": "2.2.0", "tasks": tasks}, out / "repair-tasks.json")
 
     manifest_path = out / "pipeline-manifest.json"
     expected_hash = load_json(manifest_path).get("reference_sha256") if manifest_path.exists() else None

@@ -17,11 +17,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Install dependencies
+      - name: Install PixelForge editable & dependencies
         run: |
-          python -m pip install --upgrade pip
+          python -m pip install --upgrade pip setuptools
           pip install numpy opencv-python pillow pytest rapidocr-onnxruntime
-      - name: Check CLI doctor
-        run: python -m pixelforge doctor
+          pip install -e ./pixelforge --no-build-isolation --no-deps
+      - name: Check installed CLI outside repo
+        working-directory: /tmp
+        run: |
+          python -m pixelforge doctor
+          python -m pixelforge capabilities
       - name: Run PixelForge test suite
         run: pytest pixelforge/tests -v

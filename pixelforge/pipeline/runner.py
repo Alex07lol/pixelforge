@@ -16,6 +16,7 @@ for _p in (str(_PKG_DIR), str(_SCRIPTS_DIR)):
 
 from adapters.detector import detect_project  # noqa: E402
 from adapters.registry import create_default_registry  # noqa: E402
+from install_skill import HARNESS_TARGETS, install_for_harness  # noqa: E402
 from pipeline.configuration import check_environment  # noqa: E402
 from pipeline.orchestration import run_analyze, run_report, run_verify  # noqa: E402
 from ui_ir import build_ui_ir  # noqa: E402
@@ -37,6 +38,7 @@ def main(argv: list[str] | None = None) -> int:
     p_verify.add_argument("--out", "-o", default="pixelforge_work", help="Working directory")
     p_verify.add_argument("--project", default=None, help="Optional frontend project directory for component mapping")
     p_verify.add_argument("--config", default=None, help="Optional pixelforge.config.json")
+    p_verify.add_argument("--track", action="append", default=[], help="Source file(s) to snapshot for rollback")
 
     p_report = sub.add_parser("report", help="Print consolidated verification report from a work directory")
     p_report.add_argument("work_dir", help="Path to PixelForge work directory")
@@ -51,9 +53,16 @@ def main(argv: list[str] | None = None) -> int:
     p_ir = sub.add_parser("ui-ir", help="Build platform-independent ui-ir.json from a work directory")
     p_ir.add_argument("work_dir", help="Path to PixelForge work directory")
 
+    p_inst = sub.add_parser("install-skill", help="Install PixelForge skill into Antigravity, Claude Code, Codex, Cursor, FreeBuff, DeepSeek, etc.")
+    p_inst.add_argument("--harness", default="all", choices=sorted(list(HARNESS_TARGETS.keys()) + ["all"]))
+    p_inst.add_argument("--target", default=".", help="Target workspace or home directory")
+
     args = parser.parse_args(argv)
     if args.command == "doctor":
         print(json.dumps(check_environment(), indent=2))
+        return 0
+    if args.command == "install-skill":
+        print(json.dumps(install_for_harness(args.harness, args.target), indent=2))
         return 0
     if args.command == "detect":
         print(json.dumps(detect_project(args.project_dir), indent=2))
@@ -70,7 +79,14 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(res, indent=2))
         return 0
     if args.command == "verify":
-        res = run_verify(args.reference, args.reconstruction, args.out, project_dir=args.project, config_path=args.config)
+        res = run_verify(
+            args.reference,
+            args.reconstruction,
+            args.out,
+            project_dir=args.project,
+            config_path=args.config,
+            tracked_files=args.track or None,
+        )
         print(json.dumps(res, indent=2))
         return 0 if res["quality_gate"]["status"] == "PASS" else 2
     if args.command == "report":

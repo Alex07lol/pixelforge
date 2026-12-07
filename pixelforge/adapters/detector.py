@@ -87,22 +87,18 @@ def detect_project(project_dir: str | Path) -> dict[str, Any]:
             combined_java += "\n" + _read_text_safe(gradle)
 
         if "javafx." in combined_java or "openjfx" in combined_java:
-            fw = "javafx"
-            render = "javafx_scene_graph"
+            fw, ad_id, render = "javafx", "java_fx", "javafx_scene_graph"
         elif "org.eclipse.swt" in combined_java:
-            fw = "swt"
-            render = "native_swt"
+            fw, ad_id, render = "swt", "java_swt", "native_swt"
         elif "org.lwjgl" in combined_java:
-            fw = "lwjgl"
-            render = "opengl"
+            fw, ad_id, render = "lwjgl", "java_native", "opengl"
         else:
-            fw = "java_swing"
-            render = "swing_java2d"
+            fw, ad_id, render = "java_swing", "java_native", "swing_java2d"
 
         return {
             "language": "java",
             "framework": fw,
-            "adapter_id": "java_native",
+            "adapter_id": ad_id,
             "rendering_engine": render,
             "build_system": build_sys,
             "entry_point": str(java_files[0]) if java_files else None,
@@ -164,17 +160,17 @@ def detect_project(project_dir: str | Path) -> dict[str, Any]:
     if cmake.exists() or makefile.exists() or vcxproj or cpp_files:
         txt = (_read_text_safe(cmake) if cmake.exists() else "") + "\n" + "\n".join(_read_text_safe(f) for f in cpp_files[:10])
         if "QWidget" in txt or "Qt6" in txt or "Qt5" in txt:
-            fw = "qt"
+            fw, ad_id = "qt", "cpp_qt"
         elif "ImGui" in txt or "imgui.h" in txt:
-            fw = "dear_imgui"
+            fw, ad_id = "dear_imgui", "cpp_imgui"
         elif "SDL" in txt:
-            fw = "sdl"
+            fw, ad_id = "sdl", "cpp_sdl"
         else:
-            fw = "cpp_opengl_or_custom"
+            fw, ad_id = "cpp_custom", "cpp_custom"
         return {
             "language": "cpp",
             "framework": fw,
-            "adapter_id": "cpp_native",
+            "adapter_id": ad_id,
             "rendering_engine": fw,
             "build_system": "cmake" if cmake.exists() else ("msbuild" if vcxproj else "g++"),
             "entry_point": str(cpp_files[0]) if cpp_files else None,

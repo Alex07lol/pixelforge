@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pixelforge"
-version = "2.0.0"
-description = "Autonomous pixel-perfect UI reconstruction, visual debugging, and self-correction skill."
+version = "2.2.0"
+description = "Universal cross-platform agentic UI reconstruction, visual debugging, and self-correction skill."
 readme = "docs/usage.md"
 requires-python = ">=3.10"
 dependencies = [
@@ -24,6 +24,9 @@ browser = [
 fonts = [
     "fonttools>=4.40.0",
 ]
+native_capture = [
+    "pillow>=10.0.0",
+]
 dev = [
     "pytest>=8.0.0",
 ]
@@ -37,9 +40,12 @@ all = [
 [project.scripts]
 pixelforge = "pixelforge.pipeline.runner:main"
 
-[tool.setuptools.packages.find]
-where = [".."]
-include = ["pixelforge*"]
+[tool.setuptools]
+package-dir = { "pixelforge" = "." }
+packages = ["pixelforge", "pixelforge.adapters", "pixelforge.pipeline", "pixelforge.scripts"]
+
+[tool.setuptools.package-data]
+pixelforge = ["SKILL.md", "agents/*.md", "schemas/*.json", "examples/*.json", "docs/*.md"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

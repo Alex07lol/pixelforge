@@ -159,6 +159,35 @@ def locate_repair_target(
     }
 
 
+def build_repair_tasks(
+    diagnostics_report: dict[str, Any],
+    component_map: dict[str, Any],
+    heatmap_path: str | Path | None = None,
+) -> list[dict[str, Any]]:
+    """Build structured repair tasks connecting diagnostics, visual crops, and mapped source code."""
+    tasks: list[dict[str, Any]] = []
+    for idx, diag in enumerate(diagnostics_report.get("diagnostics", []), start=1):
+        target = locate_repair_target(diag, component_map)
+        faulty_props = [d.get("property") for d in diag.get("diagnosis", []) if d.get("status") == "mismatch"]
+        crops = diag.get("crops") or {}
+        tasks.append({
+            "task_id": f"repair_{idx:04d}",
+            "element_id": diag.get("region_id"),
+            "bbox": diag.get("bbox"),
+            "ref_crop": crops.get("ref_crop"),
+            "rec_crop": crops.get("rec_crop"),
+            "heatmap": crops.get("heatmap") or (str(heatmap_path) if heatmap_path else None),
+            "primary_cause": diag.get("primary_cause"),
+            "faulty_property": faulty_props[0] if faulty_props else diag.get("primary_cause"),
+            "source_file": target.get("source_file"),
+            "selector": target.get("selector"),
+            "mapping_resolved": target.get("resolved", False),
+            "recommended_change": target.get("recommended_action"),
+            "verification_requirement": "Re-capture at exact canvas dimensions and verify MAE/SSIM improvement.",
+        })
+    return tasks
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Map PixelForge elements to project source files.")
     parser.add_argument("elements_json", help="Path to elements.json")

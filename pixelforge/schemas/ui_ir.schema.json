@@ -1,19 +1,20 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://pixelforge.local/schemas/ui_ir.schema.json",
-  "title": "PixelForge Universal UI Intermediate Representation (UI-IR)",
-  "description": "Platform-independent UI specification consumed by all language and framework adapters.",
+  "title": "PixelForge Universal UI Intermediate Representation (UI-IR v2.2)",
+  "description": "Complete platform-independent visual specification consumed by all language and framework adapters.",
   "type": "object",
   "required": ["schema_version", "canvas", "coordinate_system", "elements"],
   "properties": {
-    "schema_version": { "type": "string", "const": "2.0.0" },
+    "schema_version": { "type": "string", "enum": ["2.0.0", "2.2.0"] },
     "reference": {
       "type": "object",
       "required": ["path", "width", "height"],
       "properties": {
         "path": { "type": "string" },
         "width": { "type": "integer", "minimum": 1 },
-        "height": { "type": "integer", "minimum": 1 }
+        "height": { "type": "integer", "minimum": 1 },
+        "color_profile": { "type": ["string", "null"] }
       }
     },
     "canvas": {
@@ -22,7 +23,10 @@
       "properties": {
         "width": { "type": "integer", "minimum": 1 },
         "height": { "type": "integer", "minimum": 1 },
-        "background_hex": { "type": "string" }
+        "physical_width": { "type": "integer", "minimum": 1 },
+        "physical_height": { "type": "integer", "minimum": 1 },
+        "background_hex": { "type": "string" },
+        "color_profile": { "type": ["string", "null"] }
       }
     },
     "coordinate_system": {
@@ -31,7 +35,8 @@
       "properties": {
         "origin": { "type": "string", "const": "top_left" },
         "units": { "type": "string", "const": "logical_px" },
-        "scale_factor": { "type": "number", "minimum": 0.1 }
+        "scale_factor": { "type": "number", "minimum": 0.1 },
+        "device_pixel_ratio": { "type": "number", "minimum": 0.1 }
       }
     },
     "elements": {
@@ -52,6 +57,7 @@
         "properties": {
           "id": { "type": "string" },
           "parent_id": { "type": ["string", "null"] },
+          "children": { "type": "array", "items": { "type": "string" } },
           "kind": { "type": "string" },
           "bbox": {
             "type": "object",
@@ -63,21 +69,27 @@
               "height": { "type": "integer", "minimum": 1 }
             }
           },
+          "geometry": { "type": "object" },
           "z_order": { "type": "integer", "minimum": 0 },
           "clip_bounds": { "type": ["object", "null"] },
+          "clipping_parent": { "type": ["string", "null"] },
           "opacity": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
           "solid_color_hex": { "type": ["string", "null"] },
+          "paints": { "type": "array", "items": { "type": "object" } },
           "gradient": { "type": ["object", "null"] },
           "font": { "type": ["object", "null"] },
           "border": { "type": ["object", "null"] },
           "corner_radii": { "type": ["object", "null"] },
           "shadow": { "type": ["object", "null"] },
+          "effects": { "type": "object" },
           "blur_radius_px": { "type": "number", "minimum": 0.0 },
           "text": { "type": ["string", "null"] },
           "asset_path": { "type": ["string", "null"] },
+          "asset_meta": { "type": ["object", "null"] },
           "drawing_primitives": { "type": "array", "items": { "type": "object" } },
           "interaction": { "type": "object" },
           "states": { "type": "object" },
+          "verification": { "type": "object" },
           "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
           "source_crop_path": { "type": ["string", "null"] }
         }

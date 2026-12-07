@@ -79,10 +79,22 @@ Interactive dark-purple dashboard with glowing SVG balance gauge (`Change goal` 
 - [`demo_reconstruction/`](./demo_reconstruction/) — `800×600` AdminLTE Login v2 UI reconstruction and verification artifacts.
 - [`dashboard_reconstruction/`](./dashboard_reconstruction/) — Interactive `860×645` purple neon dashboard UI reconstruction and verification artifacts.
 
-## Quick Start
+## Quick Start & Multi-Harness Installation
 
 ```bash
-pip install numpy opencv-python pillow rapidocr-onnxruntime playwright pytest
+pip install setuptools numpy opencv-python pillow rapidocr-onnxruntime playwright pytest
+pip install -e ./pixelforge --no-build-isolation --no-deps
 playwright install chromium
+
+# Verify environment & inspect certified adapters
+python -m pixelforge doctor
+python -m pixelforge capabilities
+
+# Install PixelForge as a skill on Antigravity, Claude Code, Codex, Cursor, Windsurf, Cline, FreeBuff, DeepSeek, etc.
+python -m pixelforge install-skill --harness all --target .
+
+# Run full test suite (including Java Swing, Rust rustc, and C++ g++ native integration tests)
 pytest pixelforge/tests -v
 ```
+
+See [pixelforge/docs/platforms.md](./pixelforge/docs/platforms.md) for the full 11-stage adapter certification matrix.

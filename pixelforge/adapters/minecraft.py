@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from adapters.base import AdapterCapability, PlatformAdapter
+from adapters.base import AdapterCapability, AdapterCertification, PlatformAdapter
 from common import ensure_dir
 
 
@@ -21,6 +21,12 @@ class MinecraftLegacy189Adapter(PlatformAdapter):
 
     @property
     def capability(self) -> AdapterCapability:
+        cert = AdapterCertification(
+            detection=True,
+            ui_ir_compatibility=True,
+            code_generation=True,
+            source_mapping=True,
+        )
         return AdapterCapability(
             adapter_id="minecraft_1_8_9_forge",
             language="java",
@@ -29,11 +35,14 @@ class MinecraftLegacy189Adapter(PlatformAdapter):
             implementation=True,
             native_widgets=True,
             custom_rendering=True,
+            build_support=False,
+            runtime_support=False,
             screenshot_capture=False,
             source_mapping=True,
             auto_repair=False,
             status="Partially tested",
-            notes="Generates 1.8.9 GuiScreen + ScaledResolution + Gui.drawRect + GuiButton; live client capture requires local 1.8.9 Forge MDK runtime.",
+            certification=cert,
+            notes="Generates 1.8.9 GuiScreen + ScaledResolution + Gui.drawRect + GuiButton; live client capture is out of scope.",
         )
 
     def generate_from_ir(self, ui_ir: dict[str, Any], output_dir: str | Path) -> dict[str, Any]:
@@ -118,6 +127,12 @@ class MinecraftModernAdapter(PlatformAdapter):
 
     @property
     def capability(self) -> AdapterCapability:
+        cert = AdapterCertification(
+            detection=True,
+            ui_ir_compatibility=True,
+            code_generation=True,
+            source_mapping=True,
+        )
         return AdapterCapability(
             adapter_id="minecraft_modern",
             language="java",
@@ -126,11 +141,14 @@ class MinecraftModernAdapter(PlatformAdapter):
             implementation=True,
             native_widgets=True,
             custom_rendering=True,
+            build_support=False,
+            runtime_support=False,
             screenshot_capture=False,
             source_mapping=True,
             auto_repair=False,
             status="Experimental",
-            notes="Generates modern Screen + GuiGraphics; live client capture requires local Fabric/Forge client runtime.",
+            certification=cert,
+            notes="Generates modern Screen + GuiGraphics; live client capture is out of scope.",
         )
 
     def generate_from_ir(self, ui_ir: dict[str, Any], output_dir: str | Path) -> dict[str, Any]:
