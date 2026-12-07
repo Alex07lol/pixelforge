@@ -112,15 +112,26 @@ def generate_visual_layers(
     sbs_path = out / "side_by_side.png"
     ov_path = out / "overlay.png"
     diff_path = out / "pixel_diff.png"
+    edge_path = out / "edge_diff.png"
+
+    ea = cv2.Canny(cv2.cvtColor(ref_rgb, cv2.COLOR_RGB2GRAY), 40, 120)
+    eb = cv2.Canny(cv2.cvtColor(rec_rgb, cv2.COLOR_RGB2GRAY), 40, 120)
+    # Red = missing reference edges, Green = extra reconstruction edges, White = matched edges
+    edge_vis = np.zeros_like(ref_rgb)
+    edge_vis[:, :, 0] = ea
+    edge_vis[:, :, 1] = eb
+    edge_vis[:, :, 2] = cv2.bitwise_and(ea, eb)
 
     Image.fromarray(side_by_side, mode="RGB").save(sbs_path)
     Image.fromarray(overlay, mode="RGB").save(ov_path)
     Image.fromarray(pixel_diff, mode="RGB").save(diff_path)
+    Image.fromarray(edge_vis, mode="RGB").save(edge_path)
 
     return {
         "side_by_side_path": str(sbs_path),
         "overlay_path": str(ov_path),
         "pixel_diff_path": str(diff_path),
+        "edge_diff_path": str(edge_path),
     }
 
 
@@ -152,6 +163,7 @@ def compare_layers(
     visual_paths = generate_visual_layers(ref_rgb, rec_rgb, out, overlay_alpha=overlay_alpha)
 
     region_mismatches: list[dict[str, Any]] = []
+    seen_boxes: set[tuple[int, int, int, int]] = set()
     if regions_json_path and Path(regions_json_path).exists():
         regions_doc = load_json(regions_json_path)
         for reg in regions_doc.get("flat_regions", []):
@@ -159,6 +171,10 @@ def compare_layers(
                 continue
             bx = reg["bbox"]
             x, y, w, h = bx["x"], bx["y"], bx["width"], bx["height"]
+            box_key = (x, y, w, h)
+            if box_key in seen_boxes:
+                continue
+            seen_boxes.add(box_key)
             crop_a = ref_rgb[y : y + h, x : x + w]
             crop_b = rec_rgb[y : y + h, x : x + w]
             if crop_a.size == 0 or crop_b.size == 0:

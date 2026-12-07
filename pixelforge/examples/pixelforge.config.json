@@ -1,14 +1,14 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "mode": "demo",
   "project": {
-    "framework": "html_css",
+    "framework": "auto",
     "entry_url": "http://127.0.0.1:4173/index.html",
     "output_dir": "./reconstruction"
   },
   "decomposition": {
-    "max_depth": 3,
-    "min_region_size_px": 4,
+    "max_depth": 4,
+    "min_region_size_px": 3,
     "upscale_factor": 2.0
   },
   "verification": {
@@ -20,5 +20,11 @@
       "max_delta_e_mean": 1.5,
       "min_edge_f1": 0.95
     }
+  },
+  "repair": {
+    "enabled": true,
+    "max_iterations": 20,
+    "max_attempts_per_element": 5,
+    "minimum_improvement": 0.001
   }
 }

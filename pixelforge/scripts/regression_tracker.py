@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from common import load_json, save_json
+from rollback_manager import RollbackManager
 
 
 def _is_better(new_metrics: dict[str, Any], best_metrics: dict[str, Any]) -> bool:
@@ -67,8 +68,9 @@ def record_iteration(
     heatmap_path: str | Path | None = None,
     mismatches: list[dict[str, Any]] | None = None,
     changes_made: list[str] | None = None,
+    tracked_files: list[str | Path] | None = None,
 ) -> dict[str, Any]:
-    """Record a reconstruction iteration and evaluate improvement vs regression against best."""
+    """Record a reconstruction iteration, snapshot tracked files, and evaluate against best."""
     doc = load_json(tracker_path)
     iterations = doc.get("iterations", [])
 
@@ -84,8 +86,15 @@ def record_iteration(
         else:
             status = "unchanged"
 
+    iter_num = len(iterations) + 1
+    snapshot_info = None
+    if tracked_files:
+        snap_dir = Path(tracker_path).resolve().parent / "snapshots"
+        rb = RollbackManager(snap_dir)
+        snapshot_info = rb.create_checkpoint(iter_num, tracked_files, note="; ".join(changes_made or []))
+
     entry = {
-        "iteration": len(iterations) + 1,
+        "iteration": iter_num,
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "screenshot_path": str(screenshot_path),
         "diff_path": str(diff_path) if diff_path else None,
@@ -94,11 +103,49 @@ def record_iteration(
         "mismatches": mismatches or [],
         "changes_made": changes_made or [],
         "status": status,
+        "checkpoint": snapshot_info,
     }
     iterations.append(entry)
     doc["iterations"] = iterations
     save_json(doc, tracker_path)
     return entry
+
+
+def rollback_to_best(
+    tracker_path: str | Path,
+    regressed_iteration: int,
+    reason: str = "Visual regression detected",
+) -> dict[str, Any]:
+    """Mark a regressed iteration as reverted and restore tracked files from the last best checkpoint."""
+    doc = load_json(tracker_path)
+    iterations = doc.get("iterations", [])
+    reg_entry = None
+    for it in iterations:
+        if it["iteration"] == regressed_iteration:
+            reg_entry = it
+            break
+    if reg_entry is None:
+        raise ValueError(f"Iteration {regressed_iteration} not found in {tracker_path}")
+
+    reg_entry["status"] = "reverted"
+    reg_entry["rollback_reason"] = reason
+
+    candidates = [
+        it for it in iterations
+        if it["iteration"] < regressed_iteration
+        and it.get("status") != "reverted"
+        and it.get("checkpoint") is not None
+    ]
+    restore_result = None
+    if candidates:
+        best_prev = max(candidates, key=lambda it: (it["metrics"]["ssim"], -it["metrics"]["mae"]))
+        snap_dir = Path(tracker_path).resolve().parent / "snapshots"
+        rb = RollbackManager(snap_dir)
+        restore_result = rb.restore_checkpoint(best_prev["iteration"])
+        reg_entry["restored_from_iteration"] = best_prev["iteration"]
+
+    save_json(doc, tracker_path)
+    return {"reverted_iteration": regressed_iteration, "reason": reason, "restore": restore_result}
 
 
 def mark_reverted(tracker_path: str | Path, iteration_num: int) -> dict[str, Any]:

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pixelforge.local/schemas/diagnostics.schema.json",
+  "title": "PixelForge Recursive Mismatch Diagnostics",
+  "description": "Schema for localized visual mismatch diagnosis and repair recommendations.",
+  "type": "object",
+  "required": ["schema_version", "dimension_match", "global_metrics", "clusters", "diagnostics"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "2.0.0" },
+    "dimension_match": { "type": "boolean" },
+    "global_metrics": { "type": "object" },
+    "clusters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["cluster_id", "bbox", "area", "mean_delta_e", "mapped_region_id"],
+        "properties": {
+          "cluster_id": { "type": "string" },
+          "bbox": {
+            "type": "object",
+            "required": ["x", "y", "width", "height"],
+            "properties": {
+              "x": { "type": "integer", "minimum": 0 },
+              "y": { "type": "integer", "minimum": 0 },
+              "width": { "type": "integer", "minimum": 1 },
+              "height": { "type": "integer", "minimum": 1 }
+            }
+          },
+          "area": { "type": "integer", "minimum": 1 },
+          "mean_delta_e": { "type": "number", "minimum": 0.0 },
+          "mapped_region_id": { "type": ["string", "null"] },
+          "unassigned": { "type": "boolean" }
+        }
+      }
+    },
+    "diagnostics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["region_id", "bbox", "primary_cause", "diagnosis", "recommended_action"],
+        "properties": {
+          "region_id": { "type": "string" },
+          "bbox": { "type": "object" },
+          "depth": { "type": "integer", "minimum": 0 },
+          "primary_cause": { "type": "string" },
+          "diagnosis": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["property", "status", "severity"],
+              "properties": {
+                "property": { "type": "string" },
+                "status": { "type": "string", "enum": ["matched", "mismatch", "uncertain"] },
+                "severity": { "type": "string", "enum": ["none", "low", "medium", "high", "critical"] },
+                "evidence": { "type": "string" }
+              }
+            }
+          },
+          "recommended_action": { "type": "string" },
+          "crops": { "type": ["object", "null"] },
+          "component_mapping": { "type": ["object", "null"] }
+        }
+      }
+    }
+  }
+}

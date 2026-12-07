@@ -2,15 +2,25 @@
 
 ## Prerequisites
 
-- Python 3.10+
+- Python 3.10+ (tested with Python 3.10+ compatible syntax)
 - Required Python packages:
   ```bash
-  pip install numpy opencv-python pillow rapidocr-onnxruntime pytest
+  pip install -e ./pixelforge
+  # or directly:
+  pip install numpy opencv-python pillow
   ```
-- Optional (for browser screenshot capture):
+- Optional packages:
   ```bash
-  pip install playwright
-  playwright install chromium
+  # OCR text extraction:
+  pip install rapidocr-onnxruntime
+  # Browser screenshot capture:
+  pip install playwright && playwright install chromium
+  # Development tests:
+  pip install pytest
+  ```
+- Verify your environment:
+  ```bash
+  python -m pixelforge doctor
   ```
 
 ## Installing as an Antigravity Skill

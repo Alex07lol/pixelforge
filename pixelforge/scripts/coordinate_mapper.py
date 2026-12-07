@@ -76,6 +76,32 @@ def global_to_local(
     return BoundingBox(lx, ly, lw, lh)
 
 
+def chain_local_to_global(
+    local_bbox: BoundingBox | dict[str, int],
+    parent_chain: list[tuple[BoundingBox | dict[str, int], float]],
+) -> BoundingBox:
+    """Compose a chain of (parent_bbox, inspection_scale) without cumulative rounding drift."""
+    loc = local_bbox if isinstance(local_bbox, BoundingBox) else BoundingBox.from_dict(local_bbox)
+    x = float(loc.x)
+    y = float(loc.y)
+    w = float(loc.width)
+    h = float(loc.height)
+    for parent_box, scale in reversed(parent_chain):
+        if scale <= 0:
+            raise ValueError("scale must be positive")
+        par = parent_box if isinstance(parent_box, BoundingBox) else BoundingBox.from_dict(parent_box)
+        x = par.x + (x / float(scale))
+        y = par.y + (y / float(scale))
+        w = w / float(scale)
+        h = h / float(scale)
+    return BoundingBox(
+        x=max(0, int(round(x))),
+        y=max(0, int(round(y))),
+        width=max(1, int(round(w))),
+        height=max(1, int(round(h))),
+    )
+
+
 def iou(box_a: BoundingBox | dict[str, int], box_b: BoundingBox | dict[str, int]) -> float:
     """Compute Intersection over Union between two bounding boxes."""
     a = box_a if isinstance(box_a, BoundingBox) else BoundingBox.from_dict(box_a)

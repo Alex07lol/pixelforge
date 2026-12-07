@@ -10,8 +10,11 @@ import cv2
 import numpy as np
 from PIL import Image
 
+from alpha_analyzer import analyze_alpha
+from border_analyzer import analyze_border_and_shape
 from common import ensure_dir, load_json, load_rgba, rgba_to_hex, save_json
 from gradient_analyzer import analyze_gradient
+from shadow_analyzer import analyze_shadow
 
 
 def detect_border_and_radius(patch_rgba: np.ndarray) -> dict[str, Any]:
@@ -107,13 +110,22 @@ def extract_assets_and_elements(
     assets: list[dict[str, Any]] = []
     measurements: list[dict[str, Any]] = []
 
+    working_copy_path = regions_data.get("image", {}).get("working_copy_path")
+    canvas_rgba = load_rgba(working_copy_path) if working_copy_path and Path(working_copy_path).exists() else None
+
     for reg in regions_data.get("flat_regions", []):
         crop_path = reg.get("crop_path")
         if not crop_path or not Path(crop_path).exists():
             continue
         rgba = load_rgba(crop_path)
         grad = analyze_gradient(rgba[:, :, :3])
-        br = detect_border_and_radius(rgba)
+        br = analyze_border_and_shape(rgba)
+        alpha_info = analyze_alpha(rgba)
+        shadow_info = (
+            analyze_shadow(canvas_rgba, reg["bbox"])
+            if canvas_rgba is not None and reg["id"] != "root"
+            else None
+        )
 
         fill_type = grad.get("type", "solid")
         if fill_type not in ("solid", "linear_gradient", "radial_gradient"):
@@ -176,9 +188,11 @@ def extract_assets_and_elements(
                 "opacity": round(mean_alpha, 3),
                 "border": br["border"],
                 "border_radius": br["border_radius"],
+                "shape": br.get("shape"),
                 "gradient": grad if fill_type in ("linear_gradient", "radial_gradient") else None,
                 "typography": matched_typo,
-                "shadow": None,
+                "shadow": shadow_info if (shadow_info and shadow_info.get("has_shadow")) else None,
+                "alpha_analysis": alpha_info,
                 "asset_path": asset_path,
             },
             "interactive": _infer_interactivity(reg, matched_typo),

@@ -151,6 +151,8 @@ def decompose_image(
     counter = {"n": 0}
     flat_regions: list[dict[str, Any]] = []
 
+    seen_bboxes: set[tuple[int, int, int, int]] = set()
+
     def next_id(prefix: str) -> str:
         counter["n"] += 1
         return f"{prefix}_{counter['n']:04d}"
@@ -165,6 +167,7 @@ def decompose_image(
         z_order: int,
         confidence: float,
     ) -> dict[str, Any]:
+        seen_bboxes.add((global_bbox.x, global_bbox.y, global_bbox.width, global_bbox.height))
         patch = rgba[global_bbox.y : global_bbox.y2, global_bbox.x : global_bbox.x2]
         bg_rgba = _dominant_bg_color(patch)
         has_trans = bool(np.any(patch[:, :, 3] < 255))
@@ -189,6 +192,12 @@ def decompose_image(
                 clamped_dict = clamp_bbox(raw_global.x, raw_global.y, raw_global.width, raw_global.height, img_w, img_h)
                 sub_global = BoundingBox.from_dict(clamped_dict)
                 if not contains(global_bbox, sub_global, tolerance=1):
+                    continue
+                # Hierarchy-aware deduplication: skip near-identical parent clones and exact duplicate boxes
+                if iou(sub_global, global_bbox) >= 0.88:
+                    continue
+                box_key = (sub_global.x, sub_global.y, sub_global.width, sub_global.height)
+                if box_key in seen_bboxes:
                     continue
                 sub_local = BoundingBox(
                     sub_global.x - global_bbox.x,

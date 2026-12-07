@@ -119,6 +119,15 @@ def _sample_stops_along_axis(
     return simplified
 
 
+def _format_css_stops(stops: list[dict[str, Any]]) -> str:
+    """Format gradient stops for CSS without nested f-string quotes (Python 3.10+ compatible)."""
+    parts = []
+    for stop in stops:
+        pct = int(round(float(stop["position"]) * 100))
+        parts.append("{0} {1}%".format(stop["hex"], pct))
+    return ", ".join(parts)
+
+
 def analyze_gradient(rgb: np.ndarray) -> dict[str, Any]:
     """Classify a patch as solid, linear_gradient, or radial_gradient and fit its parameters."""
     h, w, _ = rgb.shape
@@ -155,31 +164,48 @@ def analyze_gradient(rgb: np.ndarray) -> dict[str, Any]:
     linear_mae = float(np.mean(np.abs(rgb.astype(np.float32) - linear_render.astype(np.float32))))
     linear_de = float(np.mean(delta_e_cie76(rgb, linear_render)))
 
-    # Also test radial gradient from center (0.5, 0.5)
-    center_rgb = np.median(rgb[max(0, h // 2 - 2) : min(h, h // 2 + 3), max(0, w // 2 - 2) : min(w, w // 2 + 3)], axis=(0, 1))
+    # Also test radial gradient across candidate centers (center + quadrants)
+    best_radial_mae = 1e9
+    best_radial_de = 1e9
+    best_radial_center = (0.5, 0.5)
+    best_radial_stops: list[dict[str, Any]] = []
     corner_pixels = np.array([rgb[0, 0], rgb[0, w - 1], rgb[h - 1, 0], rgb[h - 1, w - 1]], dtype=np.float32)
     edge_rgb = np.median(corner_pixels, axis=0)
-    radial_stops = [
-        {"position": 0.0, "rgb": [int(round(x)) for x in center_rgb], "hex": rgb_to_hex(center_rgb)},
-        {"position": 1.0, "rgb": [int(round(x)) for x in edge_rgb], "hex": rgb_to_hex(edge_rgb)},
-    ]
-    radial_render = _render_radial_gradient(w, h, (0.5, 0.5), radial_stops)
-    radial_mae = float(np.mean(np.abs(rgb.astype(np.float32) - radial_render.astype(np.float32))))
-    radial_de = float(np.mean(delta_e_cie76(rgb, radial_render)))
 
-    if radial_mae + 1.5 < linear_mae and radial_mae < 18.0:
-        css = f"radial-gradient(circle at 50% 50%, {', '.join(f'{s['hex']} {int(round(s['position']*100))}%' for s in radial_stops)})"
+    for cx, cy in ((0.5, 0.5), (0.25, 0.25), (0.75, 0.25), (0.25, 0.75), (0.75, 0.75)):
+        px = min(w - 1, max(0, int(round(cx * (w - 1)))))
+        py = min(h - 1, max(0, int(round(cy * (h - 1)))))
+        c_patch = rgb[max(0, py - 2) : min(h, py + 3), max(0, px - 2) : min(w, px + 3)]
+        c_rgb = np.median(c_patch, axis=(0, 1))
+        cand_stops = [
+            {"position": 0.0, "rgb": [int(round(x)) for x in c_rgb], "hex": rgb_to_hex(c_rgb)},
+            {"position": 1.0, "rgb": [int(round(x)) for x in edge_rgb], "hex": rgb_to_hex(edge_rgb)},
+        ]
+        cand_render = _render_radial_gradient(w, h, (cx, cy), cand_stops)
+        cand_mae = float(np.mean(np.abs(rgb.astype(np.float32) - cand_render.astype(np.float32))))
+        if cand_mae < best_radial_mae:
+            best_radial_mae = cand_mae
+            best_radial_de = float(np.mean(delta_e_cie76(rgb, cand_render)))
+            best_radial_center = (cx, cy)
+            best_radial_stops = cand_stops
+
+    if best_radial_mae + 1.5 < linear_mae and best_radial_mae < 18.0:
+        cx_pct = int(round(best_radial_center[0] * 100))
+        cy_pct = int(round(best_radial_center[1] * 100))
+        css = "radial-gradient(circle at {0}% {1}%, {2})".format(
+            cx_pct, cy_pct, _format_css_stops(best_radial_stops)
+        )
         return {
             "type": "radial_gradient",
-            "center": [0.5, 0.5],
-            "stops": radial_stops,
+            "center": list(best_radial_center),
+            "stops": best_radial_stops,
             "css": css,
-            "fit_mae": round(radial_mae, 3),
-            "fit_delta_e": round(radial_de, 3),
+            "fit_mae": round(best_radial_mae, 3),
+            "fit_delta_e": round(best_radial_de, 3),
         }
 
     if linear_mae < 20.0:
-        css = f"linear-gradient({angle_deg}deg, {', '.join(f'{s['hex']} {int(round(s['position']*100))}%' for s in linear_stops)})"
+        css = "linear-gradient({0}deg, {1})".format(angle_deg, _format_css_stops(linear_stops))
         return {
             "type": "linear_gradient",
             "angle_deg": angle_deg,
@@ -192,7 +218,7 @@ def analyze_gradient(rgb: np.ndarray) -> dict[str, Any]:
     return {
         "type": "complex_or_textured",
         "linear_candidate_mae": round(linear_mae, 3),
-        "radial_candidate_mae": round(radial_mae, 3),
+        "radial_candidate_mae": round(best_radial_mae, 3),
     }
 
 

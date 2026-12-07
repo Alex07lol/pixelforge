@@ -1,15 +1,22 @@
-# PixelForge Usage Guide
+# PixelForge V2 Usage Guide
 
-## Quick CLI Pipeline
-
-Run the analysis and decomposition pipeline on any reference UI image:
+## Unified Pipeline CLI
 
 ```bash
-python scripts/image_analyzer.py reference.png --out work
-python scripts/image_decomposer.py reference.png --out work --max-depth 3
-python scripts/gradient_analyzer.py work/regions.json --out work/gradients.json
-python scripts/typography_analyzer.py reference.png --out work/typography.json
-python scripts/asset_extractor.py work/regions.json --out work --typography work/typography.json
+# 1. Check dependencies
+python -m pixelforge doctor
+
+# 2. Analyze & decompose reference image (demo | production | improve)
+python -m pixelforge analyze reference.png --out work --mode demo --config pixelforge/examples/pixelforge.config.json
+
+# 3. Capture screenshot at exact reference dimensions (DPR=1)
+python pixelforge/scripts/screenshot.py ./dist/index.html --out work/iter_01.png --width 640 --height 480
+
+# 4. Run Two-Layer Comparison, recursive localization, component mapping & quality gate
+python -m pixelforge verify reference.png work/iter_01.png --out work --project ./dist --config pixelforge/examples/pixelforge.config.json
+
+# 5. Print consolidated report
+python -m pixelforge report work
 ```
 
 ## Verification Loop

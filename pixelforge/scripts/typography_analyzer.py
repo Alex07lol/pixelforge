@@ -20,9 +20,9 @@ except ImportError:  # pragma: no cover
     _HAS_RAPIDOCR = False
 
 
-def discover_system_fonts(limit: int = 80) -> list[dict[str, str]]:
-    """Discover locally installed TrueType/OpenType font files."""
-    font_dirs: list[Path] = []
+def discover_system_fonts(limit: int = 80, extra_dirs: list[str | Path] | None = None) -> list[dict[str, str]]:
+    """Discover locally installed and project-local TrueType/OpenType font files."""
+    font_dirs: list[Path] = [Path(d) for d in (extra_dirs or [])]
     if os.name == "nt":
         win_dir = Path(os.environ.get("WINDIR", r"C:\Windows"))
         font_dirs.append(win_dir / "Fonts")
@@ -109,20 +109,22 @@ def _score_font_candidate(
 def analyze_typography(
     image_path: str | Path,
     output_path: str | Path | None = None,
-    max_font_candidates: int = 12,
+    max_font_candidates: int = 16,
+    project_dir: str | Path | None = None,
 ) -> dict[str, Any]:
-    """Run OCR on the reference image and match text blocks against installed fonts."""
+    """Run OCR on the reference image and match text blocks against installed + project fonts."""
     rgba = load_rgba(image_path)
     rgb = rgba[:, :, :3]
     img_h, img_w, _ = rgb.shape
 
+    extra_dirs = [project_dir] if project_dir else None
     detections: list[dict[str, Any]] = []
     if _HAS_RAPIDOCR:
         ocr = RapidOCR()
         bgr = cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR)
         result, _ = ocr(bgr)
         if result:
-            fonts = discover_system_fonts(limit=max_font_candidates)
+            fonts = discover_system_fonts(limit=max_font_candidates, extra_dirs=extra_dirs)
             for idx, item in enumerate(result):
                 poly, text, ocr_conf = item[0], str(item[1]), float(item[2])
                 xs = [int(round(p[0])) for p in poly]
@@ -138,8 +140,14 @@ def analyze_typography(
                 est_font_size = max(8, int(round(bh * 0.78)))
                 scored_fonts: list[dict[str, Any]] = []
                 for f in fonts:
-                    score = _score_font_candidate(patch_gray, text, f["path"], est_font_size)
-                    scored_fonts.append({"font": f["name"], "path": f["path"], "score": score})
+                    best_f_score = 0.0
+                    best_sz = est_font_size
+                    for sz in (max(6, est_font_size - 2), est_font_size, est_font_size + 2):
+                        score = _score_font_candidate(patch_gray, text, f["path"], sz)
+                        if score > best_f_score:
+                            best_f_score = score
+                            best_sz = sz
+                    scored_fonts.append({"font": f["name"], "path": f["path"], "score": best_f_score, "matched_size_px": best_sz})
                 scored_fonts.sort(key=lambda s: s["score"], reverse=True)
 
                 best_font = scored_fonts[0] if scored_fonts else None
@@ -148,8 +156,9 @@ def analyze_typography(
                     "text": text,
                     "ocr_confidence": round(ocr_conf, 3),
                     "bbox": {"x": x1, "y": y1, "width": bw, "height": bh},
-                    "estimated_font_size_px": est_font_size,
+                    "estimated_font_size_px": best_font["matched_size_px"] if best_font else est_font_size,
                     "estimated_line_height_px": bh,
+                    "estimated_alignment": "left" if x1 < img_w * 0.35 else ("center" if x1 + bw / 2 < img_w * 0.65 else "right"),
                     "color_hex": rgb_to_hex(fg_rgb),
                     "background_hex": rgb_to_hex(bg_rgb),
                     "font_candidates": scored_fonts[:5],

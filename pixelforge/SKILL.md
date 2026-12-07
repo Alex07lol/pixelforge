@@ -45,43 +45,28 @@ PixelForge supports **3 explicit modes** depending on whether you are making an 
    - **`production`** — Clean Product Build Mode (no copied people or raster photos; builds clean CSS/SVG UI)
    - **`improve`** — Final Product Critique & Improvement Mode (clean CSS/SVG build + UX, contrast, and accessibility improvement suggestions)
 
-1. **Analyze Reference Image** (see [agents/analyzer.md](./agents/analyzer.md))
+1. **Analyze, Decompose & Extract Properties** (see [agents/analyzer.md](./agents/analyzer.md), [agents/decomposer.md](./agents/decomposer.md))
+   Run the unified V2 pipeline (or individual scripts in `scripts/`):
    ```bash
-   python scripts/image_analyzer.py <reference_image> --out <work_dir>
+   python -m pixelforge analyze <reference_image> --out <work_dir> --mode <demo|production|improve>
    ```
-   Produces `image-metadata.json`, `colour-palette.json`, and `working_copy.<ext>`.
+   Produces `image-metadata.json`, `colour-palette.json`, `regions.json`, `gradients.json`, `typography.json`, `elements.json`, `measurements.json`, `asset-manifest.json`, and `pipeline-manifest.json`.
 
-2. **Recursively Decompose Regions** (see [agents/decomposer.md](./agents/decomposer.md))
-   ```bash
-   python scripts/image_decomposer.py <reference_image> --out <work_dir> --max-depth 3
-   ```
-   Produces `regions.json` and cropped region PNGs in `<work_dir>/crops/` while preserving global coordinates via [scripts/coordinate_mapper.py](./scripts/coordinate_mapper.py).
+2. **Generate Reconstruction Plan** (see [agents/reconstruction.md](./agents/reconstruction.md))
+   Before writing UI code, write `<work_dir>/reconstruction-plan.md` mapping every element ID to its target component, exact `x, y, width, height, z_order`, positioning mode, colours/gradients, typography, borders, shadows, and assets.
 
-3. **Extract Visual Properties & Assets**
-   ```bash
-   python scripts/gradient_analyzer.py <work_dir>/regions.json --out <work_dir>/gradients.json
-   python scripts/typography_analyzer.py <reference_image> --out <work_dir>/typography.json
-   python scripts/asset_extractor.py <work_dir>/regions.json --out <work_dir> --typography <work_dir>/typography.json --mode <demo|production|improve>
-   ```
-   Produces `gradients.json`, `typography.json`, `elements.json`, `measurements.json`, and `asset-manifest.json`.
+3. **Detect Target Platform & Implement Natively**
+   Inspect the user's existing project first using `python -m pixelforge detect <project_dir>` (supports Web HTML/CSS/React/Vue/Svelte, Rust Tauri/egui/iced/Slint, Java Swing/JavaFX/Minecraft 1.8.9 Forge & modern Fabric/Forge, and C/C++ Qt/ImGui/SDL). Never force a native desktop, Rust, Java, or Minecraft project into HTML/CSS. Consume `<work_dir>/ui-ir.json` via the matching adapter in `adapters/`, tag elements with `data-pf-id="<element_id>"` (or `// pf_id=<element_id>` in native code), and wire interactive controls while keeping the default idle render visually identical to the reference.
 
-4. **Generate Reconstruction Plan** (see [agents/reconstruction.md](./agents/reconstruction.md))
-   Before writing UI code, write `<work_dir>/reconstruction-plan.md` mapping every element ID to its target component, exact `x, y, width, height, z_order`, positioning mode, colours/gradients, typography, borders, and assets.
-
-5. **Implement Components & Clickable Interactivity**
-   Inspect the user's existing project first (HTML/CSS, React, Vue, Svelte, Tauri, etc.). Do not replace their framework. Implement each region/element preserving exact measured coordinates and dimensions. Every element that should be clickable (`button`, `icon_button`, `nav_item`, `link`, `checkbox`, `input` in `elements.json`) must be built as a real interactive HTML/framework control (`<button>`, `<a>`, `<input>`) with `cursor: pointer` and working click/state handlers, while keeping the default idle render visually identical to the reference image.
-
-6. **Capture, Compare & Recursively Debug** (see [agents/verifier.md](./agents/verifier.md))
+4. **Capture, Recursively Diagnose & Repair** (see [agents/verifier.md](./agents/verifier.md), [agents/repairer.md](./agents/repairer.md))
    ```bash
    python scripts/screenshot.py <entry_url_or_html> --out <work_dir>/iter_01.png --width <W> --height <H>
-   python scripts/layer_comparator.py <reference_image> <work_dir>/iter_01.png --out <work_dir>/cmp_01 --regions <work_dir>/regions.json
-   python scripts/difference_heatmap.py <reference_image> <work_dir>/iter_01.png --out <work_dir>/heatmap_01.png
-   python scripts/regression_tracker.py <work_dir>/reconstruction.json --report <work_dir>/cmp_01/comparison-report.json --screenshot <work_dir>/iter_01.png --heatmap <work_dir>/heatmap_01.png
+   python -m pixelforge verify <reference_image> <work_dir>/iter_01.png --out <work_dir> --project <project_dir>
    ```
-   For each faulty region in `comparison-report.json`:
-   - Crop both reference and reconstruction regions, inspect which specific property differs (position, size, background, gradient, typography, border, radius, shadow).
-   - Apply the smallest targeted fix to only that property.
-   - Re-render, re-compare, and record the new iteration. If `status == "regressed"`, revert immediately.
+   Inspect `<work_dir>/verification-summary.json` and `<work_dir>/diagnostics.json`:
+   - Apply the smallest targeted fix to the mapped `source_file` and `selector` for each diagnosed mismatch.
+   - Re-render and re-run `python -m pixelforge verify ...` until `quality_gate.status == "PASS"` or iteration limits are reached.
+   - If an iteration regresses, invoke `rollback_to_best` to restore tracked source files cleanly.
 
 ## Final Report Requirements
 
