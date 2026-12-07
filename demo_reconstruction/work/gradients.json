@@ -1,0 +1,1937 @@
+{
+  "schema_version": "1.0.0",
+  "regions": {
+    "reg_0002": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 60.69,
+      "radial_candidate_mae": 65.101
+    },
+    "reg_0004": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 43.188,
+      "radial_candidate_mae": 70.728
+    },
+    "reg_0003": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 68.718,
+      "radial_candidate_mae": 120.761
+    },
+    "reg_0006": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 57.283,
+      "radial_candidate_mae": 79.233
+    },
+    "reg_0005": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 46.725,
+      "radial_candidate_mae": 61.121
+    },
+    "reg_0007": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 53.202,
+      "radial_candidate_mae": 91.465
+    },
+    "reg_0008": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 60.633,
+      "radial_candidate_mae": 95.45
+    },
+    "reg_0009": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 85.061,
+      "radial_candidate_mae": 107.149
+    },
+    "reg_0011": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 32.574,
+      "radial_candidate_mae": 83.75
+    },
+    "reg_0012": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 38.446,
+      "radial_candidate_mae": 83.527
+    },
+    "reg_0010": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 84.882,
+      "radial_candidate_mae": 105.475
+    },
+    "reg_0014": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 47.172,
+      "radial_candidate_mae": 86.576
+    },
+    "reg_0013": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 50.075,
+      "radial_candidate_mae": 130.583
+    },
+    "reg_0015": {
+      "type": "linear_gradient",
+      "angle_deg": 273.3,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            192,
+            255,
+            255
+          ],
+          "hex": "#C0FFFF"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            33,
+            37,
+            114
+          ],
+          "hex": "#212572"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        },
+        {
+          "position": 0.611,
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            157,
+            77,
+            41
+          ],
+          "hex": "#9D4D29"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            228
+          ],
+          "hex": "#FFFFE4"
+        }
+      ],
+      "css": "linear-gradient(273.3deg, #C0FFFF 0%, #212572 17%, #212529 28%, #212529 39%, #212529 50%, #212529 61%, #212529 72%, #9D4D29 83%, #FFFFE4 100%)",
+      "fit_mae": 10.225,
+      "fit_delta_e": 5.349
+    },
+    "reg_0016": {
+      "type": "solid",
+      "color_hex": "#DFDFDF",
+      "rgb": [
+        223,
+        223,
+        223
+      ],
+      "fit_mae": 0.0
+    },
+    "reg_0017": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 54.919,
+      "radial_candidate_mae": 60.241
+    },
+    "reg_0018": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 58.346,
+      "radial_candidate_mae": 59.558
+    },
+    "reg_0019": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 58.865,
+      "radial_candidate_mae": 59.6
+    },
+    "reg_0020": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 55.17,
+      "radial_candidate_mae": 61.039
+    },
+    "reg_0021": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 57.842,
+      "radial_candidate_mae": 61.884
+    },
+    "reg_0022": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 62.562,
+      "radial_candidate_mae": 73.672
+    },
+    "reg_0023": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 52.019,
+      "radial_candidate_mae": 54.516
+    },
+    "reg_0024": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 36.651,
+      "radial_candidate_mae": 73.439
+    },
+    "reg_0025": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 41.632,
+      "radial_candidate_mae": 58.049
+    },
+    "reg_0026": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 63.739,
+      "radial_candidate_mae": 67.126
+    },
+    "reg_0027": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 58.818,
+      "radial_candidate_mae": 72.75
+    },
+    "reg_0028": {
+      "type": "linear_gradient",
+      "angle_deg": 90.0,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            206,
+            212,
+            218
+          ],
+          "hex": "#CED4DA"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(90.0deg, #CED4DA 0%, #FFFFFF 50%, #FFFFFF 100%)",
+      "fit_mae": 3.895,
+      "fit_delta_e": 1.446
+    },
+    "reg_0029": {
+      "type": "solid",
+      "color_hex": "#D6DBE0",
+      "rgb": [
+        214,
+        219,
+        224
+      ],
+      "fit_mae": 0.0
+    },
+    "reg_0031": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 22.597,
+      "radial_candidate_mae": 69.255
+    },
+    "reg_0030": {
+      "type": "linear_gradient",
+      "angle_deg": 89.5,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            233,
+            236,
+            239
+          ],
+          "hex": "#E9ECEF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            233,
+            236,
+            239
+          ],
+          "hex": "#E9ECEF"
+        }
+      ],
+      "css": "linear-gradient(89.5deg, #E9ECEF 0%, #E9ECEF 100%)",
+      "fit_mae": 18.963,
+      "fit_delta_e": 7.658
+    },
+    "reg_0032": {
+      "type": "linear_gradient",
+      "angle_deg": 93.2,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            255,
+            255,
+            228
+          ],
+          "hex": "#FFFFE4"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            190,
+            167,
+            162
+          ],
+          "hex": "#BEA7A2"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            190,
+            167,
+            162
+          ],
+          "hex": "#BEA7A2"
+        },
+        {
+          "position": 0.611,
+          "rgb": [
+            160,
+            195,
+            228
+          ],
+          "hex": "#A0C3E4"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            160,
+            195,
+            228
+          ],
+          "hex": "#A0C3E4"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(93.2deg, #FFFFE4 0%, #BEA7A2 28%, #BEA7A2 39%, #A0C3E4 61%, #A0C3E4 72%, #FFFFFF 100%)",
+      "fit_mae": 9.224,
+      "fit_delta_e": 4.847
+    },
+    "reg_0033": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 23.918,
+      "radial_candidate_mae": 35.143
+    },
+    "reg_0034": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 33.285,
+      "radial_candidate_mae": 37.434
+    },
+    "reg_0035": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 31.99,
+      "radial_candidate_mae": 36.468
+    },
+    "reg_0036": {
+      "type": "solid",
+      "color_hex": "#D6DBE0",
+      "rgb": [
+        214,
+        219,
+        224
+      ],
+      "fit_mae": 0.0
+    },
+    "reg_0037": {
+      "type": "linear_gradient",
+      "angle_deg": 90.0,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            206,
+            212,
+            218
+          ],
+          "hex": "#CED4DA"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(90.0deg, #CED4DA 0%, #FFFFFF 50%, #FFFFFF 100%)",
+      "fit_mae": 3.895,
+      "fit_delta_e": 1.446
+    },
+    "reg_0038": {
+      "type": "solid",
+      "color_hex": "#D6DBE0",
+      "rgb": [
+        214,
+        219,
+        224
+      ],
+      "fit_mae": 0.0
+    },
+    "reg_0040": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 39.477,
+      "radial_candidate_mae": 64.401
+    },
+    "reg_0039": {
+      "type": "linear_gradient",
+      "angle_deg": 355.3,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            233,
+            236,
+            239
+          ],
+          "hex": "#E9ECEF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            233,
+            236,
+            239
+          ],
+          "hex": "#E9ECEF"
+        }
+      ],
+      "css": "linear-gradient(355.3deg, #E9ECEF 0%, #E9ECEF 100%)",
+      "fit_mae": 19.18,
+      "fit_delta_e": 7.778
+    },
+    "reg_0041": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 27.633,
+      "radial_candidate_mae": 30.239
+    },
+    "reg_0042": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 27.041,
+      "radial_candidate_mae": 29.691
+    },
+    "reg_0043": {
+      "type": "solid",
+      "color_hex": "#D6DBE0",
+      "rgb": [
+        214,
+        219,
+        224
+      ],
+      "fit_mae": 0.0
+    },
+    "reg_0045": {
+      "type": "linear_gradient",
+      "angle_deg": 315.1,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            12,
+            129,
+            255
+          ],
+          "hex": "#0C81FF"
+        },
+        {
+          "position": 0.611,
+          "rgb": [
+            102,
+            175,
+            255
+          ],
+          "hex": "#66AFFF"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            65,
+            156,
+            255
+          ],
+          "hex": "#419CFF"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            229,
+            241,
+            255
+          ],
+          "hex": "#E5F1FF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(315.1deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #66AFFF 61%, #419CFF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+      "fit_mae": 4.417,
+      "fit_delta_e": 3.369
+    },
+    "reg_0046": {
+      "type": "linear_gradient",
+      "angle_deg": 44.5,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            12,
+            129,
+            255
+          ],
+          "hex": "#0C81FF"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            102,
+            175,
+            255
+          ],
+          "hex": "#66AFFF"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            229,
+            241,
+            255
+          ],
+          "hex": "#E5F1FF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(44.5deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #66AFFF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+      "fit_mae": 4.375,
+      "fit_delta_e": 3.366
+    },
+    "reg_0047": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 38.637,
+      "radial_candidate_mae": 48.083
+    },
+    "reg_0048": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 40.04,
+      "radial_candidate_mae": 51.163
+    },
+    "reg_0049": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 47.464,
+      "radial_candidate_mae": 40.107
+    },
+    "reg_0050": {
+      "type": "linear_gradient",
+      "angle_deg": 224.8,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            12,
+            129,
+            255
+          ],
+          "hex": "#0C81FF"
+        },
+        {
+          "position": 0.611,
+          "rgb": [
+            98,
+            173,
+            255
+          ],
+          "hex": "#62ADFF"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            58,
+            153,
+            255
+          ],
+          "hex": "#3A99FF"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            229,
+            241,
+            255
+          ],
+          "hex": "#E5F1FF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(224.8deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #62ADFF 61%, #3A99FF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+      "fit_mae": 4.646,
+      "fit_delta_e": 3.519
+    },
+    "reg_0051": {
+      "type": "linear_gradient",
+      "angle_deg": 135.1,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            12,
+            129,
+            255
+          ],
+          "hex": "#0C81FF"
+        },
+        {
+          "position": 0.611,
+          "rgb": [
+            96,
+            173,
+            255
+          ],
+          "hex": "#60ADFF"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            56,
+            152,
+            255
+          ],
+          "hex": "#3898FF"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            229,
+            241,
+            255
+          ],
+          "hex": "#E5F1FF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(135.1deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #60ADFF 61%, #3898FF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+      "fit_mae": 4.583,
+      "fit_delta_e": 3.529
+    },
+    "reg_0044": {
+      "type": "linear_gradient",
+      "angle_deg": 195.6,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        }
+      ],
+      "css": "linear-gradient(195.6deg, #007BFF 0%, #007BFF 100%)",
+      "fit_mae": 6.92,
+      "fit_delta_e": 5.079
+    },
+    "reg_0052": {
+      "type": "linear_gradient",
+      "angle_deg": 177.5,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(177.5deg, #FFFFFF 0%, #FFFFFF 100%)",
+      "fit_mae": 8.504,
+      "fit_delta_e": 3.004
+    },
+    "reg_0053": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 61.174,
+      "radial_candidate_mae": 89.376
+    },
+    "reg_0054": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 78.825,
+      "radial_candidate_mae": 84.85
+    },
+    "reg_0056": {
+      "type": "linear_gradient",
+      "angle_deg": 315.1,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            12,
+            129,
+            255
+          ],
+          "hex": "#0C81FF"
+        },
+        {
+          "position": 0.611,
+          "rgb": [
+            102,
+            175,
+            255
+          ],
+          "hex": "#66AFFF"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            65,
+            156,
+            255
+          ],
+          "hex": "#419CFF"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            229,
+            241,
+            255
+          ],
+          "hex": "#E5F1FF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(315.1deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #66AFFF 61%, #419CFF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+      "fit_mae": 4.417,
+      "fit_delta_e": 3.369
+    },
+    "reg_0057": {
+      "type": "linear_gradient",
+      "angle_deg": 44.5,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            12,
+            129,
+            255
+          ],
+          "hex": "#0C81FF"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            102,
+            175,
+            255
+          ],
+          "hex": "#66AFFF"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            229,
+            241,
+            255
+          ],
+          "hex": "#E5F1FF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(44.5deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #66AFFF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+      "fit_mae": 4.375,
+      "fit_delta_e": 3.366
+    },
+    "reg_0058": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 42.597,
+      "radial_candidate_mae": 77.852
+    },
+    "reg_0059": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 39.53,
+      "radial_candidate_mae": 45.279
+    },
+    "reg_0060": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 28.151,
+      "radial_candidate_mae": 52.607
+    },
+    "reg_0061": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 42.66,
+      "radial_candidate_mae": 48.542
+    },
+    "reg_0062": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 45.494,
+      "radial_candidate_mae": 49.069
+    },
+    "reg_0063": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 42.661,
+      "radial_candidate_mae": 50.372
+    },
+    "reg_0064": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 44.25,
+      "radial_candidate_mae": 41.804
+    },
+    "reg_0065": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 34.095,
+      "radial_candidate_mae": 53.534
+    },
+    "reg_0066": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 40.938,
+      "radial_candidate_mae": 53.617
+    },
+    "reg_0067": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 40.729,
+      "radial_candidate_mae": 47.258
+    },
+    "reg_0068": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 44.815,
+      "radial_candidate_mae": 49.235
+    },
+    "reg_0069": {
+      "type": "linear_gradient",
+      "angle_deg": 224.8,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            12,
+            129,
+            255
+          ],
+          "hex": "#0C81FF"
+        },
+        {
+          "position": 0.611,
+          "rgb": [
+            98,
+            173,
+            255
+          ],
+          "hex": "#62ADFF"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            58,
+            153,
+            255
+          ],
+          "hex": "#3A99FF"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            229,
+            241,
+            255
+          ],
+          "hex": "#E5F1FF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(224.8deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #62ADFF 61%, #3A99FF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+      "fit_mae": 4.646,
+      "fit_delta_e": 3.519
+    },
+    "reg_0070": {
+      "type": "linear_gradient",
+      "angle_deg": 135.1,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            12,
+            129,
+            255
+          ],
+          "hex": "#0C81FF"
+        },
+        {
+          "position": 0.611,
+          "rgb": [
+            96,
+            173,
+            255
+          ],
+          "hex": "#60ADFF"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            56,
+            152,
+            255
+          ],
+          "hex": "#3898FF"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            229,
+            241,
+            255
+          ],
+          "hex": "#E5F1FF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(135.1deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #60ADFF 61%, #3898FF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+      "fit_mae": 4.583,
+      "fit_delta_e": 3.529
+    },
+    "reg_0055": {
+      "type": "linear_gradient",
+      "angle_deg": 207.4,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            0,
+            123,
+            255
+          ],
+          "hex": "#007BFF"
+        }
+      ],
+      "css": "linear-gradient(207.4deg, #007BFF 0%, #007BFF 100%)",
+      "fit_mae": 8.239,
+      "fit_delta_e": 6.003
+    },
+    "reg_0072": {
+      "type": "linear_gradient",
+      "angle_deg": 315.3,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            222,
+            62,
+            78
+          ],
+          "hex": "#DE3E4E"
+        },
+        {
+          "position": 0.611,
+          "rgb": [
+            234,
+            133,
+            143
+          ],
+          "hex": "#EA858F"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            228,
+            104,
+            116
+          ],
+          "hex": "#E46874"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            251,
+            234,
+            236
+          ],
+          "hex": "#FBEAEC"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(315.3deg, #DC3545 0%, #DC3545 17%, #DC3545 28%, #DC3545 39%, #DE3E4E 50%, #EA858F 61%, #E46874 72%, #FBEAEC 83%, #FFFFFF 100%)",
+      "fit_mae": 4.875,
+      "fit_delta_e": 3.147
+    },
+    "reg_0073": {
+      "type": "linear_gradient",
+      "angle_deg": 44.5,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            222,
+            62,
+            78
+          ],
+          "hex": "#DE3E4E"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            234,
+            133,
+            143
+          ],
+          "hex": "#EA858F"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            251,
+            234,
+            236
+          ],
+          "hex": "#FBEAEC"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(44.5deg, #DC3545 0%, #DC3545 17%, #DC3545 28%, #DC3545 39%, #DE3E4E 50%, #EA858F 72%, #FBEAEC 83%, #FFFFFF 100%)",
+      "fit_mae": 4.75,
+      "fit_delta_e": 3.088
+    },
+    "reg_0074": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 36.314,
+      "radial_candidate_mae": 56.225
+    },
+    "reg_0075": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 40.83,
+      "radial_candidate_mae": 42.228
+    },
+    "reg_0076": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 46.238,
+      "radial_candidate_mae": 52.944
+    },
+    "reg_0077": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 46.762,
+      "radial_candidate_mae": 56.281
+    },
+    "reg_0078": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 43.175,
+      "radial_candidate_mae": 44.421
+    },
+    "reg_0079": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 44.694,
+      "radial_candidate_mae": 53.335
+    },
+    "reg_0080": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 43.104,
+      "radial_candidate_mae": 57.193
+    },
+    "reg_0081": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 48.398,
+      "radial_candidate_mae": 56.069
+    },
+    "reg_0082": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 46.25,
+      "radial_candidate_mae": 60.87
+    },
+    "reg_0083": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 38.201,
+      "radial_candidate_mae": 53.191
+    },
+    "reg_0084": {
+      "type": "linear_gradient",
+      "angle_deg": 224.8,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            222,
+            62,
+            78
+          ],
+          "hex": "#DE3E4E"
+        },
+        {
+          "position": 0.611,
+          "rgb": [
+            233,
+            130,
+            140
+          ],
+          "hex": "#E9828C"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            227,
+            98,
+            111
+          ],
+          "hex": "#E3626F"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            251,
+            234,
+            236
+          ],
+          "hex": "#FBEAEC"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(224.8deg, #DC3545 0%, #DC3545 17%, #DC3545 28%, #DC3545 39%, #DE3E4E 50%, #E9828C 61%, #E3626F 72%, #FBEAEC 83%, #FFFFFF 100%)",
+      "fit_mae": 5.104,
+      "fit_delta_e": 3.282
+    },
+    "reg_0085": {
+      "type": "linear_gradient",
+      "angle_deg": 135.1,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.167,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.278,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.389,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 0.5,
+          "rgb": [
+            222,
+            62,
+            78
+          ],
+          "hex": "#DE3E4E"
+        },
+        {
+          "position": 0.611,
+          "rgb": [
+            233,
+            129,
+            139
+          ],
+          "hex": "#E9818B"
+        },
+        {
+          "position": 0.722,
+          "rgb": [
+            227,
+            98,
+            110
+          ],
+          "hex": "#E3626E"
+        },
+        {
+          "position": 0.833,
+          "rgb": [
+            251,
+            234,
+            236
+          ],
+          "hex": "#FBEAEC"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "hex": "#FFFFFF"
+        }
+      ],
+      "css": "linear-gradient(135.1deg, #DC3545 0%, #DC3545 17%, #DC3545 28%, #DC3545 39%, #DE3E4E 50%, #E9818B 61%, #E3626E 72%, #FBEAEC 83%, #FFFFFF 100%)",
+      "fit_mae": 5.021,
+      "fit_delta_e": 3.22
+    },
+    "reg_0071": {
+      "type": "linear_gradient",
+      "angle_deg": 210.2,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#DC3545"
+        }
+      ],
+      "css": "linear-gradient(210.2deg, #DC3545 0%, #DC3545 100%)",
+      "fit_mae": 8.723,
+      "fit_delta_e": 6.056
+    },
+    "reg_0086": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 28.615,
+      "radial_candidate_mae": 30.645
+    },
+    "reg_0087": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 33.515,
+      "radial_candidate_mae": 34.897
+    },
+    "reg_0088": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 29.264,
+      "radial_candidate_mae": 34.46
+    },
+    "reg_0089": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 32.772,
+      "radial_candidate_mae": 41.246
+    },
+    "reg_0090": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 39.883,
+      "radial_candidate_mae": 44.235
+    },
+    "reg_0091": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 40.419,
+      "radial_candidate_mae": 41.96
+    },
+    "reg_0092": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 31.878,
+      "radial_candidate_mae": 37.699
+    },
+    "reg_0093": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 33.788,
+      "radial_candidate_mae": 37.25
+    },
+    "reg_0094": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 32.05,
+      "radial_candidate_mae": 36.519
+    },
+    "reg_0095": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 35.863,
+      "radial_candidate_mae": 37.14
+    },
+    "reg_0096": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 26.618,
+      "radial_candidate_mae": 35.979
+    },
+    "reg_0097": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 34.87,
+      "radial_candidate_mae": 40.208
+    },
+    "reg_0098": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 37.187,
+      "radial_candidate_mae": 41.911
+    },
+    "reg_0099": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 36.965,
+      "radial_candidate_mae": 42.824
+    },
+    "reg_0100": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 42.365,
+      "radial_candidate_mae": 44.188
+    },
+    "reg_0101": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 36.936,
+      "radial_candidate_mae": 40.99
+    },
+    "reg_0102": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 31.899,
+      "radial_candidate_mae": 41.628
+    },
+    "reg_0103": {
+      "type": "solid",
+      "color_hex": "#CFD2D4",
+      "rgb": [
+        207,
+        210,
+        212
+      ],
+      "fit_mae": 0.0
+    },
+    "reg_0001": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 29.824,
+      "radial_candidate_mae": 34.579
+    },
+    "reg_0104": {
+      "type": "solid",
+      "color_hex": "#D6D9DC",
+      "rgb": [
+        214,
+        217,
+        220
+      ],
+      "fit_mae": 0.0
+    },
+    "reg_0105": {
+      "type": "solid",
+      "color_hex": "#D6D9DC",
+      "rgb": [
+        214,
+        217,
+        220
+      ],
+      "fit_mae": 0.0
+    },
+    "reg_0106": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 22.597,
+      "radial_candidate_mae": 69.255
+    },
+    "reg_0107": {
+      "type": "complex_or_textured",
+      "linear_candidate_mae": 39.477,
+      "radial_candidate_mae": 64.401
+    },
+    "root": {
+      "type": "linear_gradient",
+      "angle_deg": 354.7,
+      "stops": [
+        {
+          "position": 0.0,
+          "rgb": [
+            233,
+            236,
+            239
+          ],
+          "hex": "#E9ECEF"
+        },
+        {
+          "position": 1.0,
+          "rgb": [
+            233,
+            236,
+            239
+          ],
+          "hex": "#E9ECEF"
+        }
+      ],
+      "css": "linear-gradient(354.7deg, #E9ECEF 0%, #E9ECEF 100%)",
+      "fit_mae": 13.705,
+      "fit_delta_e": 7.594
+    }
+  }
+}

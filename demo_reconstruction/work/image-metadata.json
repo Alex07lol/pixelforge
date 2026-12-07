@@ -1,0 +1,81 @@
+{
+  "original_path": "C:\\Users\\aakas\\OneDrive\\Desktop\\pixel forge\\demo_reconstruction\\reference.png",
+  "working_copy_path": "demo_reconstruction\\work\\working_copy.png",
+  "width": 800,
+  "height": 600,
+  "format": "PNG",
+  "color_mode": "RGB",
+  "alpha": {
+    "has_alpha_channel": false,
+    "has_translucent_pixels": false,
+    "min_alpha": 255,
+    "max_alpha": 255,
+    "transparent_pixel_ratio": 0.0
+  },
+  "pixel_density_dpi": null,
+  "has_icc_profile": false,
+  "icc_profile_bytes": 0,
+  "background": {
+    "type": "solid",
+    "primary_rgba": [
+      233,
+      236,
+      239,
+      255
+    ],
+    "primary_hex": "#E9ECEF",
+    "border_channel_std": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "layout_summary": {
+    "aspect_ratio": 1.3333,
+    "orientation": "landscape",
+    "vertical_divider_candidates": [
+      218,
+      219,
+      220,
+      239,
+      240,
+      241,
+      316,
+      330,
+      351,
+      352,
+      357,
+      358,
+      362,
+      363,
+      397,
+      402,
+      432,
+      463,
+      468,
+      559
+    ],
+    "horizontal_divider_candidates": [
+      66,
+      67,
+      69,
+      70,
+      119,
+      120,
+      172,
+      181,
+      352,
+      360,
+      361,
+      398,
+      399,
+      406,
+      407,
+      444,
+      445,
+      532
+    ],
+    "mean_row_activity": 1.62,
+    "mean_col_activity": 2.11
+  }
+}

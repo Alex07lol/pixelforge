@@ -1,0 +1,5314 @@
+{
+  "schema_version": "1.0.0",
+  "image": {
+    "path": "C:\\Users\\aakas\\OneDrive\\Desktop\\pixel forge\\demo_reconstruction\\reference.png",
+    "working_copy_path": "demo_reconstruction\\work\\working_copy.png",
+    "width": 800,
+    "height": 600
+  },
+  "root": {
+    "id": "root",
+    "kind": "canvas",
+    "depth": 0,
+    "bbox": {
+      "x": 0,
+      "y": 0,
+      "width": 800,
+      "height": 600
+    },
+    "local_bbox": {
+      "x": 0,
+      "y": 0,
+      "width": 800,
+      "height": 600
+    },
+    "parent_id": null,
+    "z_order": 0,
+    "confidence": 1.0,
+    "crop_path": "demo_reconstruction\\work\\crops\\root.png",
+    "is_leaf": false,
+    "has_transparency": false,
+    "background_hex": "#E9ECEF",
+    "children": [
+      {
+        "id": "reg_0001",
+        "kind": "panel",
+        "depth": 1,
+        "bbox": {
+          "x": 219,
+          "y": 67,
+          "width": 362,
+          "height": 468
+        },
+        "local_bbox": {
+          "x": 219,
+          "y": 67,
+          "width": 362,
+          "height": 468
+        },
+        "parent_id": "root",
+        "z_order": 1,
+        "confidence": 0.964,
+        "crop_path": "demo_reconstruction\\work\\crops\\reg_0001.png",
+        "is_leaf": false,
+        "has_transparency": false,
+        "background_hex": "#FFFFFF",
+        "children": [
+          {
+            "id": "reg_0002",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 396,
+              "y": 91,
+              "width": 8,
+              "height": 7
+            },
+            "local_bbox": {
+              "x": 177,
+              "y": 24,
+              "width": 8,
+              "height": 7
+            },
+            "parent_id": "reg_0001",
+            "z_order": 2,
+            "confidence": 0.925,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0002.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#212529",
+            "children": []
+          },
+          {
+            "id": "reg_0003",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 338,
+              "y": 92,
+              "width": 20,
+              "height": 29
+            },
+            "local_bbox": {
+              "x": 119,
+              "y": 25,
+              "width": 20,
+              "height": 29
+            },
+            "parent_id": "reg_0001",
+            "z_order": 3,
+            "confidence": 0.888,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0003.png",
+            "is_leaf": false,
+            "has_transparency": false,
+            "background_hex": "#212529",
+            "children": [
+              {
+                "id": "reg_0004",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 344,
+                  "y": 104,
+                  "width": 9,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 6,
+                  "y": 12,
+                  "width": 9,
+                  "height": 12
+                },
+                "parent_id": "reg_0003",
+                "z_order": 4,
+                "confidence": 0.935,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0004.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#FFFFFF",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "reg_0005",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 431,
+              "y": 93,
+              "width": 17,
+              "height": 27
+            },
+            "local_bbox": {
+              "x": 212,
+              "y": 26,
+              "width": 17,
+              "height": 27
+            },
+            "parent_id": "reg_0001",
+            "z_order": 4,
+            "confidence": 0.813,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0005.png",
+            "is_leaf": false,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": [
+              {
+                "id": "reg_0006",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 443,
+                  "y": 93,
+                  "width": 5,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 12,
+                  "y": 0,
+                  "width": 5,
+                  "height": 4
+                },
+                "parent_id": "reg_0005",
+                "z_order": 5,
+                "confidence": 0.958,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0006.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#212529",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "reg_0007",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 443,
+              "y": 93,
+              "width": 21,
+              "height": 27
+            },
+            "local_bbox": {
+              "x": 224,
+              "y": 26,
+              "width": 21,
+              "height": 27
+            },
+            "parent_id": "reg_0001",
+            "z_order": 5,
+            "confidence": 0.807,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0007.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0008",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 467,
+              "y": 93,
+              "width": 17,
+              "height": 27
+            },
+            "local_bbox": {
+              "x": 248,
+              "y": 26,
+              "width": 17,
+              "height": 27
+            },
+            "parent_id": "reg_0001",
+            "z_order": 6,
+            "confidence": 0.86,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0008.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0009",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 314,
+              "y": 94,
+              "width": 24,
+              "height": 26
+            },
+            "local_bbox": {
+              "x": 95,
+              "y": 27,
+              "width": 24,
+              "height": 26
+            },
+            "parent_id": "reg_0001",
+            "z_order": 7,
+            "confidence": 0.869,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0009.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0010",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 362,
+              "y": 99,
+              "width": 31,
+              "height": 21
+            },
+            "local_bbox": {
+              "x": 143,
+              "y": 32,
+              "width": 31,
+              "height": 21
+            },
+            "parent_id": "reg_0001",
+            "z_order": 8,
+            "confidence": 0.908,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0010.png",
+            "is_leaf": false,
+            "has_transparency": false,
+            "background_hex": "#212529",
+            "children": [
+              {
+                "id": "reg_0011",
+                "kind": "region",
+                "depth": 3,
+                "bbox": {
+                  "x": 368,
+                  "y": 104,
+                  "width": 7,
+                  "height": 16
+                },
+                "local_bbox": {
+                  "x": 6,
+                  "y": 5,
+                  "width": 7,
+                  "height": 16
+                },
+                "parent_id": "reg_0010",
+                "z_order": 9,
+                "confidence": 0.959,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0011.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#FFFFFF",
+                "children": []
+              },
+              {
+                "id": "reg_0012",
+                "kind": "region",
+                "depth": 3,
+                "bbox": {
+                  "x": 380,
+                  "y": 104,
+                  "width": 7,
+                  "height": 16
+                },
+                "local_bbox": {
+                  "x": 18,
+                  "y": 5,
+                  "width": 7,
+                  "height": 16
+                },
+                "parent_id": "reg_0010",
+                "z_order": 10,
+                "confidence": 0.959,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0012.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#FFFFFF",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "reg_0013",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 407,
+              "y": 99,
+              "width": 20,
+              "height": 21
+            },
+            "local_bbox": {
+              "x": 188,
+              "y": 32,
+              "width": 20,
+              "height": 21
+            },
+            "parent_id": "reg_0001",
+            "z_order": 9,
+            "confidence": 0.92,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0013.png",
+            "is_leaf": false,
+            "has_transparency": false,
+            "background_hex": "#212529",
+            "children": [
+              {
+                "id": "reg_0014",
+                "kind": "region",
+                "depth": 3,
+                "bbox": {
+                  "x": 413,
+                  "y": 104,
+                  "width": 8,
+                  "height": 16
+                },
+                "local_bbox": {
+                  "x": 6,
+                  "y": 5,
+                  "width": 8,
+                  "height": 16
+                },
+                "parent_id": "reg_0013",
+                "z_order": 10,
+                "confidence": 0.956,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0014.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#FFFFFF",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "reg_0015",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 396,
+              "y": 100,
+              "width": 8,
+              "height": 20
+            },
+            "local_bbox": {
+              "x": 177,
+              "y": 33,
+              "width": 8,
+              "height": 20
+            },
+            "parent_id": "reg_0001",
+            "z_order": 10,
+            "confidence": 0.97,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0015.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#212529",
+            "children": []
+          },
+          {
+            "id": "reg_0016",
+            "kind": "separator",
+            "depth": 2,
+            "bbox": {
+              "x": 220,
+              "y": 142,
+              "width": 360,
+              "height": 1
+            },
+            "local_bbox": {
+              "x": 1,
+              "y": 75,
+              "width": 360,
+              "height": 1
+            },
+            "parent_id": "reg_0001",
+            "z_order": 11,
+            "confidence": 0.92,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0016.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#DFDFDF",
+            "children": []
+          },
+          {
+            "id": "reg_0017",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 309,
+              "y": 170,
+              "width": 12,
+              "height": 12
+            },
+            "local_bbox": {
+              "x": 90,
+              "y": 103,
+              "width": 12,
+              "height": 12
+            },
+            "parent_id": "reg_0001",
+            "z_order": 12,
+            "confidence": 0.859,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0017.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0018",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 357,
+              "y": 171,
+              "width": 14,
+              "height": 11
+            },
+            "local_bbox": {
+              "x": 138,
+              "y": 104,
+              "width": 14,
+              "height": 11
+            },
+            "parent_id": "reg_0001",
+            "z_order": 13,
+            "confidence": 0.868,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0018.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0019",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 374,
+              "y": 171,
+              "width": 20,
+              "height": 11
+            },
+            "local_bbox": {
+              "x": 155,
+              "y": 104,
+              "width": 20,
+              "height": 11
+            },
+            "parent_id": "reg_0001",
+            "z_order": 14,
+            "confidence": 0.863,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0019.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0020",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 395,
+              "y": 171,
+              "width": 10,
+              "height": 11
+            },
+            "local_bbox": {
+              "x": 176,
+              "y": 104,
+              "width": 10,
+              "height": 11
+            },
+            "parent_id": "reg_0001",
+            "z_order": 15,
+            "confidence": 0.856,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0020.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0021",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 321,
+              "y": 173,
+              "width": 17,
+              "height": 12
+            },
+            "local_bbox": {
+              "x": 102,
+              "y": 106,
+              "width": 17,
+              "height": 12
+            },
+            "parent_id": "reg_0001",
+            "z_order": 16,
+            "confidence": 0.876,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0021.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0022",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 346,
+              "y": 173,
+              "width": 8,
+              "height": 8
+            },
+            "local_bbox": {
+              "x": 127,
+              "y": 106,
+              "width": 8,
+              "height": 8
+            },
+            "parent_id": "reg_0001",
+            "z_order": 17,
+            "confidence": 0.919,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0022.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0023",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 408,
+              "y": 173,
+              "width": 16,
+              "height": 12
+            },
+            "local_bbox": {
+              "x": 189,
+              "y": 106,
+              "width": 16,
+              "height": 12
+            },
+            "parent_id": "reg_0001",
+            "z_order": 18,
+            "confidence": 0.857,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0023.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0024",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 425,
+              "y": 173,
+              "width": 7,
+              "height": 9
+            },
+            "local_bbox": {
+              "x": 206,
+              "y": 106,
+              "width": 7,
+              "height": 9
+            },
+            "parent_id": "reg_0001",
+            "z_order": 19,
+            "confidence": 0.899,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0024.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0025",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 433,
+              "y": 173,
+              "width": 6,
+              "height": 8
+            },
+            "local_bbox": {
+              "x": 214,
+              "y": 106,
+              "width": 6,
+              "height": 8
+            },
+            "parent_id": "reg_0001",
+            "z_order": 20,
+            "confidence": 0.881,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0025.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0026",
+            "kind": "region",
+            "depth": 2,
+            "bbox": {
+              "x": 441,
+              "y": 173,
+              "width": 41,
+              "height": 9
+            },
+            "local_bbox": {
+              "x": 222,
+              "y": 106,
+              "width": 41,
+              "height": 9
+            },
+            "parent_id": "reg_0001",
+            "z_order": 21,
+            "confidence": 0.888,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0026.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0027",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 483,
+              "y": 173,
+              "width": 8,
+              "height": 8
+            },
+            "local_bbox": {
+              "x": 264,
+              "y": 106,
+              "width": 8,
+              "height": 8
+            },
+            "parent_id": "reg_0001",
+            "z_order": 22,
+            "confidence": 0.915,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0027.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0028",
+            "kind": "separator",
+            "depth": 2,
+            "bbox": {
+              "x": 240,
+              "y": 207,
+              "width": 3,
+              "height": 38
+            },
+            "local_bbox": {
+              "x": 21,
+              "y": 140,
+              "width": 3,
+              "height": 38
+            },
+            "parent_id": "reg_0001",
+            "z_order": 23,
+            "confidence": 0.812,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0028.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0029",
+            "kind": "separator",
+            "depth": 2,
+            "bbox": {
+              "x": 243,
+              "y": 207,
+              "width": 314,
+              "height": 1
+            },
+            "local_bbox": {
+              "x": 24,
+              "y": 140,
+              "width": 314,
+              "height": 1
+            },
+            "parent_id": "reg_0001",
+            "z_order": 24,
+            "confidence": 0.92,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0029.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#D6DBE0",
+            "children": []
+          },
+          {
+            "id": "reg_0030",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 518,
+              "y": 207,
+              "width": 42,
+              "height": 38
+            },
+            "local_bbox": {
+              "x": 299,
+              "y": 140,
+              "width": 42,
+              "height": 38
+            },
+            "parent_id": "reg_0001",
+            "z_order": 25,
+            "confidence": 0.957,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0030.png",
+            "is_leaf": false,
+            "has_transparency": false,
+            "background_hex": "#E9ECEF",
+            "children": [
+              {
+                "id": "reg_0031",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 530,
+                  "y": 220,
+                  "width": 18,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 12,
+                  "y": 13,
+                  "width": 18,
+                  "height": 12
+                },
+                "parent_id": "reg_0030",
+                "z_order": 26,
+                "confidence": 0.963,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0031.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#495057",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "reg_0032",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 287,
+              "y": 220,
+              "width": 4,
+              "height": 13
+            },
+            "local_bbox": {
+              "x": 68,
+              "y": 153,
+              "width": 4,
+              "height": 13
+            },
+            "parent_id": "reg_0001",
+            "z_order": 26,
+            "confidence": 0.893,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0032.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0033",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 254,
+              "y": 221,
+              "width": 7,
+              "height": 11
+            },
+            "local_bbox": {
+              "x": 35,
+              "y": 154,
+              "width": 7,
+              "height": 11
+            },
+            "parent_id": "reg_0001",
+            "z_order": 27,
+            "confidence": 0.892,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0033.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0034",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 262,
+              "y": 224,
+              "width": 12,
+              "height": 8
+            },
+            "local_bbox": {
+              "x": 43,
+              "y": 157,
+              "width": 12,
+              "height": 8
+            },
+            "parent_id": "reg_0001",
+            "z_order": 28,
+            "confidence": 0.923,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0034.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0035",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 275,
+              "y": 224,
+              "width": 11,
+              "height": 9
+            },
+            "local_bbox": {
+              "x": 56,
+              "y": 157,
+              "width": 11,
+              "height": 9
+            },
+            "parent_id": "reg_0001",
+            "z_order": 29,
+            "confidence": 0.912,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0035.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0036",
+            "kind": "separator",
+            "depth": 2,
+            "bbox": {
+              "x": 243,
+              "y": 244,
+              "width": 314,
+              "height": 1
+            },
+            "local_bbox": {
+              "x": 24,
+              "y": 177,
+              "width": 314,
+              "height": 1
+            },
+            "parent_id": "reg_0001",
+            "z_order": 30,
+            "confidence": 0.92,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0036.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#D6DBE0",
+            "children": []
+          },
+          {
+            "id": "reg_0037",
+            "kind": "separator",
+            "depth": 2,
+            "bbox": {
+              "x": 240,
+              "y": 261,
+              "width": 3,
+              "height": 38
+            },
+            "local_bbox": {
+              "x": 21,
+              "y": 194,
+              "width": 3,
+              "height": 38
+            },
+            "parent_id": "reg_0001",
+            "z_order": 31,
+            "confidence": 0.812,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0037.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0038",
+            "kind": "separator",
+            "depth": 2,
+            "bbox": {
+              "x": 243,
+              "y": 261,
+              "width": 314,
+              "height": 1
+            },
+            "local_bbox": {
+              "x": 24,
+              "y": 194,
+              "width": 314,
+              "height": 1
+            },
+            "parent_id": "reg_0001",
+            "z_order": 32,
+            "confidence": 0.92,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0038.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#D6DBE0",
+            "children": []
+          },
+          {
+            "id": "reg_0039",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 520,
+              "y": 261,
+              "width": 40,
+              "height": 38
+            },
+            "local_bbox": {
+              "x": 301,
+              "y": 194,
+              "width": 40,
+              "height": 38
+            },
+            "parent_id": "reg_0001",
+            "z_order": 33,
+            "confidence": 0.957,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0039.png",
+            "is_leaf": false,
+            "has_transparency": false,
+            "background_hex": "#E9ECEF",
+            "children": [
+              {
+                "id": "reg_0040",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 532,
+                  "y": 272,
+                  "width": 16,
+                  "height": 16
+                },
+                "local_bbox": {
+                  "x": 12,
+                  "y": 11,
+                  "width": 16,
+                  "height": 16
+                },
+                "parent_id": "reg_0039",
+                "z_order": 34,
+                "confidence": 0.915,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0040.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#495057",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "reg_0041",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 304,
+              "y": 274,
+              "width": 13,
+              "height": 13
+            },
+            "local_bbox": {
+              "x": 85,
+              "y": 207,
+              "width": 13,
+              "height": 13
+            },
+            "parent_id": "reg_0001",
+            "z_order": 34,
+            "confidence": 0.853,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0041.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0042",
+            "kind": "region",
+            "depth": 2,
+            "bbox": {
+              "x": 254,
+              "y": 275,
+              "width": 49,
+              "height": 12
+            },
+            "local_bbox": {
+              "x": 35,
+              "y": 208,
+              "width": 49,
+              "height": 12
+            },
+            "parent_id": "reg_0001",
+            "z_order": 35,
+            "confidence": 0.854,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0042.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0043",
+            "kind": "separator",
+            "depth": 2,
+            "bbox": {
+              "x": 243,
+              "y": 298,
+              "width": 314,
+              "height": 1
+            },
+            "local_bbox": {
+              "x": 24,
+              "y": 231,
+              "width": 314,
+              "height": 1
+            },
+            "parent_id": "reg_0001",
+            "z_order": 36,
+            "confidence": 0.92,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0043.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#D6DBE0",
+            "children": []
+          },
+          {
+            "id": "reg_0044",
+            "kind": "button_or_bar",
+            "depth": 2,
+            "bbox": {
+              "x": 463,
+              "y": 315,
+              "width": 97,
+              "height": 38
+            },
+            "local_bbox": {
+              "x": 244,
+              "y": 248,
+              "width": 97,
+              "height": 38
+            },
+            "parent_id": "reg_0001",
+            "z_order": 37,
+            "confidence": 0.967,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0044.png",
+            "is_leaf": false,
+            "has_transparency": false,
+            "background_hex": "#007BFF",
+            "children": [
+              {
+                "id": "reg_0045",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 463,
+                  "y": 315,
+                  "width": 4,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 4,
+                  "height": 4
+                },
+                "parent_id": "reg_0044",
+                "z_order": 38,
+                "confidence": 0.845,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0045.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0046",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 556,
+                  "y": 315,
+                  "width": 4,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 93,
+                  "y": 0,
+                  "width": 4,
+                  "height": 4
+                },
+                "parent_id": "reg_0044",
+                "z_order": 39,
+                "confidence": 0.845,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0046.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0047",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 489,
+                  "y": 329,
+                  "width": 12,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 26,
+                  "y": 14,
+                  "width": 12,
+                  "height": 12
+                },
+                "parent_id": "reg_0044",
+                "z_order": 40,
+                "confidence": 0.862,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0047.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0048",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 502,
+                  "y": 332,
+                  "width": 16,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 39,
+                  "y": 17,
+                  "width": 16,
+                  "height": 12
+                },
+                "parent_id": "reg_0044",
+                "z_order": 41,
+                "confidence": 0.887,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0048.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0049",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 527,
+                  "y": 332,
+                  "width": 7,
+                  "height": 8
+                },
+                "local_bbox": {
+                  "x": 64,
+                  "y": 17,
+                  "width": 7,
+                  "height": 8
+                },
+                "parent_id": "reg_0044",
+                "z_order": 42,
+                "confidence": 0.894,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0049.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0050",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 463,
+                  "y": 349,
+                  "width": 4,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 0,
+                  "y": 34,
+                  "width": 4,
+                  "height": 4
+                },
+                "parent_id": "reg_0044",
+                "z_order": 43,
+                "confidence": 0.845,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0050.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0051",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 556,
+                  "y": 349,
+                  "width": 4,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 93,
+                  "y": 34,
+                  "width": 4,
+                  "height": 4
+                },
+                "parent_id": "reg_0044",
+                "z_order": 44,
+                "confidence": 0.845,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0051.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "reg_0052",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 240,
+              "y": 321,
+              "width": 22,
+              "height": 22
+            },
+            "local_bbox": {
+              "x": 21,
+              "y": 254,
+              "width": 22,
+              "height": 22
+            },
+            "parent_id": "reg_0001",
+            "z_order": 38,
+            "confidence": 0.763,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0052.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0053",
+            "kind": "button_or_bar",
+            "depth": 2,
+            "bbox": {
+              "x": 269,
+              "y": 326,
+              "width": 78,
+              "height": 13
+            },
+            "local_bbox": {
+              "x": 50,
+              "y": 259,
+              "width": 78,
+              "height": 13
+            },
+            "parent_id": "reg_0001",
+            "z_order": 39,
+            "confidence": 0.867,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0053.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0054",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 350,
+              "y": 327,
+              "width": 20,
+              "height": 12
+            },
+            "local_bbox": {
+              "x": 131,
+              "y": 260,
+              "width": 20,
+              "height": 12
+            },
+            "parent_id": "reg_0001",
+            "z_order": 40,
+            "confidence": 0.906,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0054.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0055",
+            "kind": "button_or_bar",
+            "depth": 2,
+            "bbox": {
+              "x": 240,
+              "y": 361,
+              "width": 320,
+              "height": 38
+            },
+            "local_bbox": {
+              "x": 21,
+              "y": 294,
+              "width": 320,
+              "height": 38
+            },
+            "parent_id": "reg_0001",
+            "z_order": 41,
+            "confidence": 0.964,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0055.png",
+            "is_leaf": false,
+            "has_transparency": false,
+            "background_hex": "#007BFF",
+            "children": [
+              {
+                "id": "reg_0056",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 240,
+                  "y": 361,
+                  "width": 4,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 4,
+                  "height": 4
+                },
+                "parent_id": "reg_0055",
+                "z_order": 42,
+                "confidence": 0.845,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0056.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0057",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 556,
+                  "y": 361,
+                  "width": 4,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 316,
+                  "y": 0,
+                  "width": 4,
+                  "height": 4
+                },
+                "parent_id": "reg_0055",
+                "z_order": 43,
+                "confidence": 0.845,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0057.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0058",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 310,
+                  "y": 372,
+                  "width": 17,
+                  "height": 16
+                },
+                "local_bbox": {
+                  "x": 70,
+                  "y": 11,
+                  "width": 17,
+                  "height": 16
+                },
+                "parent_id": "reg_0055",
+                "z_order": 44,
+                "confidence": 0.907,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0058.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#FFFFFF",
+                "children": []
+              },
+              {
+                "id": "reg_0059",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 441,
+                  "y": 374,
+                  "width": 23,
+                  "height": 13
+                },
+                "local_bbox": {
+                  "x": 201,
+                  "y": 13,
+                  "width": 23,
+                  "height": 13
+                },
+                "parent_id": "reg_0055",
+                "z_order": 45,
+                "confidence": 0.852,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0059.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0060",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 483,
+                  "y": 374,
+                  "width": 7,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 243,
+                  "y": 13,
+                  "width": 7,
+                  "height": 12
+                },
+                "parent_id": "reg_0055",
+                "z_order": 46,
+                "confidence": 0.866,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0060.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0061",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 338,
+                  "y": 375,
+                  "width": 8,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 98,
+                  "y": 14,
+                  "width": 8,
+                  "height": 12
+                },
+                "parent_id": "reg_0055",
+                "z_order": 47,
+                "confidence": 0.884,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0061.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0062",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 426,
+                  "y": 375,
+                  "width": 14,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 186,
+                  "y": 14,
+                  "width": 14,
+                  "height": 12
+                },
+                "parent_id": "reg_0055",
+                "z_order": 48,
+                "confidence": 0.87,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0062.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0063",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 350,
+                  "y": 378,
+                  "width": 16,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 110,
+                  "y": 17,
+                  "width": 16,
+                  "height": 12
+                },
+                "parent_id": "reg_0055",
+                "z_order": 49,
+                "confidence": 0.868,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0063.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0064",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 375,
+                  "y": 378,
+                  "width": 7,
+                  "height": 8
+                },
+                "local_bbox": {
+                  "x": 135,
+                  "y": 17,
+                  "width": 7,
+                  "height": 8
+                },
+                "parent_id": "reg_0055",
+                "z_order": 50,
+                "confidence": 0.894,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0064.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0065",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 387,
+                  "y": 378,
+                  "width": 7,
+                  "height": 9
+                },
+                "local_bbox": {
+                  "x": 147,
+                  "y": 17,
+                  "width": 7,
+                  "height": 9
+                },
+                "parent_id": "reg_0055",
+                "z_order": 51,
+                "confidence": 0.883,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0065.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0066",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 395,
+                  "y": 378,
+                  "width": 6,
+                  "height": 9
+                },
+                "local_bbox": {
+                  "x": 155,
+                  "y": 17,
+                  "width": 6,
+                  "height": 9
+                },
+                "parent_id": "reg_0055",
+                "z_order": 52,
+                "confidence": 0.901,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0066.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0067",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 406,
+                  "y": 378,
+                  "width": 17,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 166,
+                  "y": 17,
+                  "width": 17,
+                  "height": 12
+                },
+                "parent_id": "reg_0055",
+                "z_order": 53,
+                "confidence": 0.874,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0067.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0068",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 465,
+                  "y": 378,
+                  "width": 17,
+                  "height": 9
+                },
+                "local_bbox": {
+                  "x": 225,
+                  "y": 17,
+                  "width": 17,
+                  "height": 9
+                },
+                "parent_id": "reg_0055",
+                "z_order": 54,
+                "confidence": 0.887,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0068.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0069",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 240,
+                  "y": 395,
+                  "width": 4,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 0,
+                  "y": 34,
+                  "width": 4,
+                  "height": 4
+                },
+                "parent_id": "reg_0055",
+                "z_order": 55,
+                "confidence": 0.845,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0069.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              },
+              {
+                "id": "reg_0070",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 556,
+                  "y": 395,
+                  "width": 4,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 316,
+                  "y": 34,
+                  "width": 4,
+                  "height": 4
+                },
+                "parent_id": "reg_0055",
+                "z_order": 56,
+                "confidence": 0.845,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0070.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#007BFF",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "reg_0071",
+            "kind": "button_or_bar",
+            "depth": 2,
+            "bbox": {
+              "x": 240,
+              "y": 407,
+              "width": 320,
+              "height": 38
+            },
+            "local_bbox": {
+              "x": 21,
+              "y": 340,
+              "width": 320,
+              "height": 38
+            },
+            "parent_id": "reg_0001",
+            "z_order": 42,
+            "confidence": 0.965,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0071.png",
+            "is_leaf": false,
+            "has_transparency": false,
+            "background_hex": "#DC3545",
+            "children": [
+              {
+                "id": "reg_0072",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 240,
+                  "y": 407,
+                  "width": 4,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 4,
+                  "height": 4
+                },
+                "parent_id": "reg_0071",
+                "z_order": 43,
+                "confidence": 0.845,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0072.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              },
+              {
+                "id": "reg_0073",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 556,
+                  "y": 407,
+                  "width": 4,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 316,
+                  "y": 0,
+                  "width": 4,
+                  "height": 4
+                },
+                "parent_id": "reg_0071",
+                "z_order": 44,
+                "confidence": 0.845,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0073.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              },
+              {
+                "id": "reg_0074",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 314,
+                  "y": 418,
+                  "width": 17,
+                  "height": 16
+                },
+                "local_bbox": {
+                  "x": 74,
+                  "y": 11,
+                  "width": 17,
+                  "height": 16
+                },
+                "parent_id": "reg_0071",
+                "z_order": 45,
+                "confidence": 0.921,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0074.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#FFFFFF",
+                "children": []
+              },
+              {
+                "id": "reg_0075",
+                "kind": "region",
+                "depth": 3,
+                "bbox": {
+                  "x": 440,
+                  "y": 420,
+                  "width": 29,
+                  "height": 16
+                },
+                "local_bbox": {
+                  "x": 200,
+                  "y": 13,
+                  "width": 29,
+                  "height": 16
+                },
+                "parent_id": "reg_0071",
+                "z_order": 46,
+                "confidence": 0.833,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0075.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              },
+              {
+                "id": "reg_0076",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 342,
+                  "y": 421,
+                  "width": 12,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 102,
+                  "y": 14,
+                  "width": 12,
+                  "height": 12
+                },
+                "parent_id": "reg_0071",
+                "z_order": 47,
+                "confidence": 0.868,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0076.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              },
+              {
+                "id": "reg_0077",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 430,
+                  "y": 421,
+                  "width": 9,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 190,
+                  "y": 14,
+                  "width": 9,
+                  "height": 12
+                },
+                "parent_id": "reg_0071",
+                "z_order": 48,
+                "confidence": 0.877,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0077.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              },
+              {
+                "id": "reg_0078",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 469,
+                  "y": 423,
+                  "width": 16,
+                  "height": 10
+                },
+                "local_bbox": {
+                  "x": 229,
+                  "y": 16,
+                  "width": 16,
+                  "height": 10
+                },
+                "parent_id": "reg_0071",
+                "z_order": 49,
+                "confidence": 0.853,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0078.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              },
+              {
+                "id": "reg_0079",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 354,
+                  "y": 424,
+                  "width": 17,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 114,
+                  "y": 17,
+                  "width": 17,
+                  "height": 12
+                },
+                "parent_id": "reg_0071",
+                "z_order": 50,
+                "confidence": 0.876,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0079.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              },
+              {
+                "id": "reg_0080",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 379,
+                  "y": 424,
+                  "width": 8,
+                  "height": 8
+                },
+                "local_bbox": {
+                  "x": 139,
+                  "y": 17,
+                  "width": 8,
+                  "height": 8
+                },
+                "parent_id": "reg_0071",
+                "z_order": 51,
+                "confidence": 0.919,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0080.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              },
+              {
+                "id": "reg_0081",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 391,
+                  "y": 424,
+                  "width": 15,
+                  "height": 9
+                },
+                "local_bbox": {
+                  "x": 151,
+                  "y": 17,
+                  "width": 15,
+                  "height": 9
+                },
+                "parent_id": "reg_0071",
+                "z_order": 52,
+                "confidence": 0.9,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0081.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              },
+              {
+                "id": "reg_0082",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 410,
+                  "y": 424,
+                  "width": 8,
+                  "height": 8
+                },
+                "local_bbox": {
+                  "x": 170,
+                  "y": 17,
+                  "width": 8,
+                  "height": 8
+                },
+                "parent_id": "reg_0071",
+                "z_order": 53,
+                "confidence": 0.919,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0082.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              },
+              {
+                "id": "reg_0083",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 418,
+                  "y": 424,
+                  "width": 9,
+                  "height": 12
+                },
+                "local_bbox": {
+                  "x": 178,
+                  "y": 17,
+                  "width": 9,
+                  "height": 12
+                },
+                "parent_id": "reg_0071",
+                "z_order": 54,
+                "confidence": 0.896,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0083.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              },
+              {
+                "id": "reg_0084",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 240,
+                  "y": 441,
+                  "width": 4,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 0,
+                  "y": 34,
+                  "width": 4,
+                  "height": 4
+                },
+                "parent_id": "reg_0071",
+                "z_order": 55,
+                "confidence": 0.845,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0084.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              },
+              {
+                "id": "reg_0085",
+                "kind": "icon_or_badge",
+                "depth": 3,
+                "bbox": {
+                  "x": 556,
+                  "y": 441,
+                  "width": 4,
+                  "height": 4
+                },
+                "local_bbox": {
+                  "x": 316,
+                  "y": 34,
+                  "width": 4,
+                  "height": 4
+                },
+                "parent_id": "reg_0071",
+                "z_order": 56,
+                "confidence": 0.845,
+                "crop_path": "demo_reconstruction\\work\\crops\\reg_0085.png",
+                "is_leaf": true,
+                "has_transparency": false,
+                "background_hex": "#DC3545",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "reg_0086",
+            "kind": "region",
+            "depth": 2,
+            "bbox": {
+              "x": 248,
+              "y": 467,
+              "width": 40,
+              "height": 16
+            },
+            "local_bbox": {
+              "x": 29,
+              "y": 400,
+              "width": 40,
+              "height": 16
+            },
+            "parent_id": "reg_0001",
+            "z_order": 43,
+            "confidence": 0.82,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0086.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0087",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 366,
+              "y": 467,
+              "width": 13,
+              "height": 13
+            },
+            "local_bbox": {
+              "x": 147,
+              "y": 400,
+              "width": 13,
+              "height": 13
+            },
+            "parent_id": "reg_0001",
+            "z_order": 44,
+            "confidence": 0.846,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0087.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0088",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 292,
+              "y": 471,
+              "width": 20,
+              "height": 12
+            },
+            "local_bbox": {
+              "x": 73,
+              "y": 404,
+              "width": 20,
+              "height": 12
+            },
+            "parent_id": "reg_0001",
+            "z_order": 45,
+            "confidence": 0.842,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0088.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0089",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 316,
+              "y": 471,
+              "width": 15,
+              "height": 12
+            },
+            "local_bbox": {
+              "x": 97,
+              "y": 404,
+              "width": 15,
+              "height": 12
+            },
+            "parent_id": "reg_0001",
+            "z_order": 46,
+            "confidence": 0.857,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0089.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0090",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 332,
+              "y": 471,
+              "width": 6,
+              "height": 9
+            },
+            "local_bbox": {
+              "x": 113,
+              "y": 404,
+              "width": 6,
+              "height": 9
+            },
+            "parent_id": "reg_0001",
+            "z_order": 47,
+            "confidence": 0.887,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0090.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0091",
+            "kind": "region",
+            "depth": 2,
+            "bbox": {
+              "x": 339,
+              "y": 471,
+              "width": 26,
+              "height": 9
+            },
+            "local_bbox": {
+              "x": 120,
+              "y": 404,
+              "width": 26,
+              "height": 9
+            },
+            "parent_id": "reg_0001",
+            "z_order": 48,
+            "confidence": 0.874,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0091.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0092",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 375,
+              "y": 495,
+              "width": 16,
+              "height": 13
+            },
+            "local_bbox": {
+              "x": 156,
+              "y": 428,
+              "width": 16,
+              "height": 13
+            },
+            "parent_id": "reg_0001",
+            "z_order": 49,
+            "confidence": 0.851,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0092.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0093",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 404,
+              "y": 495,
+              "width": 8,
+              "height": 12
+            },
+            "local_bbox": {
+              "x": 185,
+              "y": 428,
+              "width": 8,
+              "height": 12
+            },
+            "parent_id": "reg_0001",
+            "z_order": 50,
+            "confidence": 0.881,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0093.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0094",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 241,
+              "y": 496,
+              "width": 24,
+              "height": 15
+            },
+            "local_bbox": {
+              "x": 22,
+              "y": 429,
+              "width": 24,
+              "height": 15
+            },
+            "parent_id": "reg_0001",
+            "z_order": 51,
+            "confidence": 0.844,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0094.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0095",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 269,
+              "y": 497,
+              "width": 19,
+              "height": 11
+            },
+            "local_bbox": {
+              "x": 50,
+              "y": 430,
+              "width": 19,
+              "height": 11
+            },
+            "parent_id": "reg_0001",
+            "z_order": 52,
+            "confidence": 0.861,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0095.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0096",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 289,
+              "y": 499,
+              "width": 6,
+              "height": 8
+            },
+            "local_bbox": {
+              "x": 70,
+              "y": 432,
+              "width": 6,
+              "height": 8
+            },
+            "parent_id": "reg_0001",
+            "z_order": 53,
+            "confidence": 0.871,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0096.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0097",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 297,
+              "y": 499,
+              "width": 8,
+              "height": 9
+            },
+            "local_bbox": {
+              "x": 78,
+              "y": 432,
+              "width": 8,
+              "height": 9
+            },
+            "parent_id": "reg_0001",
+            "z_order": 54,
+            "confidence": 0.89,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0097.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0098",
+            "kind": "region",
+            "depth": 2,
+            "bbox": {
+              "x": 309,
+              "y": 499,
+              "width": 28,
+              "height": 9
+            },
+            "local_bbox": {
+              "x": 90,
+              "y": 432,
+              "width": 28,
+              "height": 9
+            },
+            "parent_id": "reg_0001",
+            "z_order": 55,
+            "confidence": 0.879,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0098.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0099",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 341,
+              "y": 499,
+              "width": 20,
+              "height": 9
+            },
+            "local_bbox": {
+              "x": 122,
+              "y": 432,
+              "width": 20,
+              "height": 9
+            },
+            "parent_id": "reg_0001",
+            "z_order": 56,
+            "confidence": 0.88,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0099.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0100",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 362,
+              "y": 499,
+              "width": 12,
+              "height": 8
+            },
+            "local_bbox": {
+              "x": 143,
+              "y": 432,
+              "width": 12,
+              "height": 8
+            },
+            "parent_id": "reg_0001",
+            "z_order": 57,
+            "confidence": 0.887,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0100.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0101",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 392,
+              "y": 499,
+              "width": 11,
+              "height": 9
+            },
+            "local_bbox": {
+              "x": 173,
+              "y": 432,
+              "width": 11,
+              "height": 9
+            },
+            "parent_id": "reg_0001",
+            "z_order": 58,
+            "confidence": 0.869,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0101.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0102",
+            "kind": "icon_or_badge",
+            "depth": 2,
+            "bbox": {
+              "x": 417,
+              "y": 499,
+              "width": 8,
+              "height": 12
+            },
+            "local_bbox": {
+              "x": 198,
+              "y": 432,
+              "width": 8,
+              "height": 12
+            },
+            "parent_id": "reg_0001",
+            "z_order": 59,
+            "confidence": 0.866,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0102.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#FFFFFF",
+            "children": []
+          },
+          {
+            "id": "reg_0103",
+            "kind": "separator",
+            "depth": 2,
+            "bbox": {
+              "x": 222,
+              "y": 533,
+              "width": 356,
+              "height": 1
+            },
+            "local_bbox": {
+              "x": 3,
+              "y": 466,
+              "width": 356,
+              "height": 1
+            },
+            "parent_id": "reg_0001",
+            "z_order": 60,
+            "confidence": 0.92,
+            "crop_path": "demo_reconstruction\\work\\crops\\reg_0103.png",
+            "is_leaf": true,
+            "has_transparency": false,
+            "background_hex": "#CFD2D4",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "reg_0104",
+        "kind": "separator",
+        "depth": 1,
+        "bbox": {
+          "x": 219,
+          "y": 72,
+          "width": 1,
+          "height": 458
+        },
+        "local_bbox": {
+          "x": 219,
+          "y": 72,
+          "width": 1,
+          "height": 458
+        },
+        "parent_id": "root",
+        "z_order": 2,
+        "confidence": 0.92,
+        "crop_path": "demo_reconstruction\\work\\crops\\reg_0104.png",
+        "is_leaf": true,
+        "has_transparency": false,
+        "background_hex": "#D6D9DC",
+        "children": []
+      },
+      {
+        "id": "reg_0105",
+        "kind": "separator",
+        "depth": 1,
+        "bbox": {
+          "x": 580,
+          "y": 72,
+          "width": 1,
+          "height": 458
+        },
+        "local_bbox": {
+          "x": 580,
+          "y": 72,
+          "width": 1,
+          "height": 458
+        },
+        "parent_id": "root",
+        "z_order": 3,
+        "confidence": 0.92,
+        "crop_path": "demo_reconstruction\\work\\crops\\reg_0105.png",
+        "is_leaf": true,
+        "has_transparency": false,
+        "background_hex": "#D6D9DC",
+        "children": []
+      },
+      {
+        "id": "reg_0106",
+        "kind": "icon_or_badge",
+        "depth": 1,
+        "bbox": {
+          "x": 530,
+          "y": 220,
+          "width": 18,
+          "height": 12
+        },
+        "local_bbox": {
+          "x": 530,
+          "y": 220,
+          "width": 18,
+          "height": 12
+        },
+        "parent_id": "root",
+        "z_order": 4,
+        "confidence": 0.963,
+        "crop_path": "demo_reconstruction\\work\\crops\\reg_0106.png",
+        "is_leaf": true,
+        "has_transparency": false,
+        "background_hex": "#495057",
+        "children": []
+      },
+      {
+        "id": "reg_0107",
+        "kind": "icon_or_badge",
+        "depth": 1,
+        "bbox": {
+          "x": 532,
+          "y": 272,
+          "width": 16,
+          "height": 16
+        },
+        "local_bbox": {
+          "x": 532,
+          "y": 272,
+          "width": 16,
+          "height": 16
+        },
+        "parent_id": "root",
+        "z_order": 5,
+        "confidence": 0.915,
+        "crop_path": "demo_reconstruction\\work\\crops\\reg_0107.png",
+        "is_leaf": true,
+        "has_transparency": false,
+        "background_hex": "#495057",
+        "children": []
+      }
+    ]
+  },
+  "flat_regions": [
+    {
+      "id": "reg_0002",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 396,
+        "y": 91,
+        "width": 8,
+        "height": 7
+      },
+      "local_bbox": {
+        "x": 177,
+        "y": 24,
+        "width": 8,
+        "height": 7
+      },
+      "parent_id": "reg_0001",
+      "z_order": 2,
+      "confidence": 0.925,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0002.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#212529"
+    },
+    {
+      "id": "reg_0004",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 344,
+        "y": 104,
+        "width": 9,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 6,
+        "y": 12,
+        "width": 9,
+        "height": 12
+      },
+      "parent_id": "reg_0003",
+      "z_order": 4,
+      "confidence": 0.935,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0004.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0003",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 338,
+        "y": 92,
+        "width": 20,
+        "height": 29
+      },
+      "local_bbox": {
+        "x": 119,
+        "y": 25,
+        "width": 20,
+        "height": 29
+      },
+      "parent_id": "reg_0001",
+      "z_order": 3,
+      "confidence": 0.888,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0003.png",
+      "is_leaf": false,
+      "has_transparency": false,
+      "background_hex": "#212529"
+    },
+    {
+      "id": "reg_0006",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 443,
+        "y": 93,
+        "width": 5,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 12,
+        "y": 0,
+        "width": 5,
+        "height": 4
+      },
+      "parent_id": "reg_0005",
+      "z_order": 5,
+      "confidence": 0.958,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0006.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#212529"
+    },
+    {
+      "id": "reg_0005",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 431,
+        "y": 93,
+        "width": 17,
+        "height": 27
+      },
+      "local_bbox": {
+        "x": 212,
+        "y": 26,
+        "width": 17,
+        "height": 27
+      },
+      "parent_id": "reg_0001",
+      "z_order": 4,
+      "confidence": 0.813,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0005.png",
+      "is_leaf": false,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0007",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 443,
+        "y": 93,
+        "width": 21,
+        "height": 27
+      },
+      "local_bbox": {
+        "x": 224,
+        "y": 26,
+        "width": 21,
+        "height": 27
+      },
+      "parent_id": "reg_0001",
+      "z_order": 5,
+      "confidence": 0.807,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0007.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0008",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 467,
+        "y": 93,
+        "width": 17,
+        "height": 27
+      },
+      "local_bbox": {
+        "x": 248,
+        "y": 26,
+        "width": 17,
+        "height": 27
+      },
+      "parent_id": "reg_0001",
+      "z_order": 6,
+      "confidence": 0.86,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0008.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0009",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 314,
+        "y": 94,
+        "width": 24,
+        "height": 26
+      },
+      "local_bbox": {
+        "x": 95,
+        "y": 27,
+        "width": 24,
+        "height": 26
+      },
+      "parent_id": "reg_0001",
+      "z_order": 7,
+      "confidence": 0.869,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0009.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0011",
+      "kind": "region",
+      "depth": 3,
+      "bbox": {
+        "x": 368,
+        "y": 104,
+        "width": 7,
+        "height": 16
+      },
+      "local_bbox": {
+        "x": 6,
+        "y": 5,
+        "width": 7,
+        "height": 16
+      },
+      "parent_id": "reg_0010",
+      "z_order": 9,
+      "confidence": 0.959,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0011.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0012",
+      "kind": "region",
+      "depth": 3,
+      "bbox": {
+        "x": 380,
+        "y": 104,
+        "width": 7,
+        "height": 16
+      },
+      "local_bbox": {
+        "x": 18,
+        "y": 5,
+        "width": 7,
+        "height": 16
+      },
+      "parent_id": "reg_0010",
+      "z_order": 10,
+      "confidence": 0.959,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0012.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0010",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 362,
+        "y": 99,
+        "width": 31,
+        "height": 21
+      },
+      "local_bbox": {
+        "x": 143,
+        "y": 32,
+        "width": 31,
+        "height": 21
+      },
+      "parent_id": "reg_0001",
+      "z_order": 8,
+      "confidence": 0.908,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0010.png",
+      "is_leaf": false,
+      "has_transparency": false,
+      "background_hex": "#212529"
+    },
+    {
+      "id": "reg_0014",
+      "kind": "region",
+      "depth": 3,
+      "bbox": {
+        "x": 413,
+        "y": 104,
+        "width": 8,
+        "height": 16
+      },
+      "local_bbox": {
+        "x": 6,
+        "y": 5,
+        "width": 8,
+        "height": 16
+      },
+      "parent_id": "reg_0013",
+      "z_order": 10,
+      "confidence": 0.956,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0014.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0013",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 407,
+        "y": 99,
+        "width": 20,
+        "height": 21
+      },
+      "local_bbox": {
+        "x": 188,
+        "y": 32,
+        "width": 20,
+        "height": 21
+      },
+      "parent_id": "reg_0001",
+      "z_order": 9,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0013.png",
+      "is_leaf": false,
+      "has_transparency": false,
+      "background_hex": "#212529"
+    },
+    {
+      "id": "reg_0015",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 396,
+        "y": 100,
+        "width": 8,
+        "height": 20
+      },
+      "local_bbox": {
+        "x": 177,
+        "y": 33,
+        "width": 8,
+        "height": 20
+      },
+      "parent_id": "reg_0001",
+      "z_order": 10,
+      "confidence": 0.97,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0015.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#212529"
+    },
+    {
+      "id": "reg_0016",
+      "kind": "separator",
+      "depth": 2,
+      "bbox": {
+        "x": 220,
+        "y": 142,
+        "width": 360,
+        "height": 1
+      },
+      "local_bbox": {
+        "x": 1,
+        "y": 75,
+        "width": 360,
+        "height": 1
+      },
+      "parent_id": "reg_0001",
+      "z_order": 11,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0016.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DFDFDF"
+    },
+    {
+      "id": "reg_0017",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 309,
+        "y": 170,
+        "width": 12,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 90,
+        "y": 103,
+        "width": 12,
+        "height": 12
+      },
+      "parent_id": "reg_0001",
+      "z_order": 12,
+      "confidence": 0.859,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0017.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0018",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 357,
+        "y": 171,
+        "width": 14,
+        "height": 11
+      },
+      "local_bbox": {
+        "x": 138,
+        "y": 104,
+        "width": 14,
+        "height": 11
+      },
+      "parent_id": "reg_0001",
+      "z_order": 13,
+      "confidence": 0.868,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0018.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0019",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 374,
+        "y": 171,
+        "width": 20,
+        "height": 11
+      },
+      "local_bbox": {
+        "x": 155,
+        "y": 104,
+        "width": 20,
+        "height": 11
+      },
+      "parent_id": "reg_0001",
+      "z_order": 14,
+      "confidence": 0.863,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0019.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0020",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 395,
+        "y": 171,
+        "width": 10,
+        "height": 11
+      },
+      "local_bbox": {
+        "x": 176,
+        "y": 104,
+        "width": 10,
+        "height": 11
+      },
+      "parent_id": "reg_0001",
+      "z_order": 15,
+      "confidence": 0.856,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0020.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0021",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 321,
+        "y": 173,
+        "width": 17,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 102,
+        "y": 106,
+        "width": 17,
+        "height": 12
+      },
+      "parent_id": "reg_0001",
+      "z_order": 16,
+      "confidence": 0.876,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0021.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0022",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 346,
+        "y": 173,
+        "width": 8,
+        "height": 8
+      },
+      "local_bbox": {
+        "x": 127,
+        "y": 106,
+        "width": 8,
+        "height": 8
+      },
+      "parent_id": "reg_0001",
+      "z_order": 17,
+      "confidence": 0.919,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0022.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0023",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 408,
+        "y": 173,
+        "width": 16,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 189,
+        "y": 106,
+        "width": 16,
+        "height": 12
+      },
+      "parent_id": "reg_0001",
+      "z_order": 18,
+      "confidence": 0.857,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0023.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0024",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 425,
+        "y": 173,
+        "width": 7,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 206,
+        "y": 106,
+        "width": 7,
+        "height": 9
+      },
+      "parent_id": "reg_0001",
+      "z_order": 19,
+      "confidence": 0.899,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0024.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0025",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 433,
+        "y": 173,
+        "width": 6,
+        "height": 8
+      },
+      "local_bbox": {
+        "x": 214,
+        "y": 106,
+        "width": 6,
+        "height": 8
+      },
+      "parent_id": "reg_0001",
+      "z_order": 20,
+      "confidence": 0.881,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0025.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0026",
+      "kind": "region",
+      "depth": 2,
+      "bbox": {
+        "x": 441,
+        "y": 173,
+        "width": 41,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 222,
+        "y": 106,
+        "width": 41,
+        "height": 9
+      },
+      "parent_id": "reg_0001",
+      "z_order": 21,
+      "confidence": 0.888,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0026.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0027",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 483,
+        "y": 173,
+        "width": 8,
+        "height": 8
+      },
+      "local_bbox": {
+        "x": 264,
+        "y": 106,
+        "width": 8,
+        "height": 8
+      },
+      "parent_id": "reg_0001",
+      "z_order": 22,
+      "confidence": 0.915,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0027.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0028",
+      "kind": "separator",
+      "depth": 2,
+      "bbox": {
+        "x": 240,
+        "y": 207,
+        "width": 3,
+        "height": 38
+      },
+      "local_bbox": {
+        "x": 21,
+        "y": 140,
+        "width": 3,
+        "height": 38
+      },
+      "parent_id": "reg_0001",
+      "z_order": 23,
+      "confidence": 0.812,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0028.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0029",
+      "kind": "separator",
+      "depth": 2,
+      "bbox": {
+        "x": 243,
+        "y": 207,
+        "width": 314,
+        "height": 1
+      },
+      "local_bbox": {
+        "x": 24,
+        "y": 140,
+        "width": 314,
+        "height": 1
+      },
+      "parent_id": "reg_0001",
+      "z_order": 24,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0029.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#D6DBE0"
+    },
+    {
+      "id": "reg_0031",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 530,
+        "y": 220,
+        "width": 18,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 12,
+        "y": 13,
+        "width": 18,
+        "height": 12
+      },
+      "parent_id": "reg_0030",
+      "z_order": 26,
+      "confidence": 0.963,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0031.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#495057"
+    },
+    {
+      "id": "reg_0030",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 518,
+        "y": 207,
+        "width": 42,
+        "height": 38
+      },
+      "local_bbox": {
+        "x": 299,
+        "y": 140,
+        "width": 42,
+        "height": 38
+      },
+      "parent_id": "reg_0001",
+      "z_order": 25,
+      "confidence": 0.957,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0030.png",
+      "is_leaf": false,
+      "has_transparency": false,
+      "background_hex": "#E9ECEF"
+    },
+    {
+      "id": "reg_0032",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 287,
+        "y": 220,
+        "width": 4,
+        "height": 13
+      },
+      "local_bbox": {
+        "x": 68,
+        "y": 153,
+        "width": 4,
+        "height": 13
+      },
+      "parent_id": "reg_0001",
+      "z_order": 26,
+      "confidence": 0.893,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0032.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0033",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 254,
+        "y": 221,
+        "width": 7,
+        "height": 11
+      },
+      "local_bbox": {
+        "x": 35,
+        "y": 154,
+        "width": 7,
+        "height": 11
+      },
+      "parent_id": "reg_0001",
+      "z_order": 27,
+      "confidence": 0.892,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0033.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0034",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 262,
+        "y": 224,
+        "width": 12,
+        "height": 8
+      },
+      "local_bbox": {
+        "x": 43,
+        "y": 157,
+        "width": 12,
+        "height": 8
+      },
+      "parent_id": "reg_0001",
+      "z_order": 28,
+      "confidence": 0.923,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0034.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0035",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 275,
+        "y": 224,
+        "width": 11,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 56,
+        "y": 157,
+        "width": 11,
+        "height": 9
+      },
+      "parent_id": "reg_0001",
+      "z_order": 29,
+      "confidence": 0.912,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0035.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0036",
+      "kind": "separator",
+      "depth": 2,
+      "bbox": {
+        "x": 243,
+        "y": 244,
+        "width": 314,
+        "height": 1
+      },
+      "local_bbox": {
+        "x": 24,
+        "y": 177,
+        "width": 314,
+        "height": 1
+      },
+      "parent_id": "reg_0001",
+      "z_order": 30,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0036.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#D6DBE0"
+    },
+    {
+      "id": "reg_0037",
+      "kind": "separator",
+      "depth": 2,
+      "bbox": {
+        "x": 240,
+        "y": 261,
+        "width": 3,
+        "height": 38
+      },
+      "local_bbox": {
+        "x": 21,
+        "y": 194,
+        "width": 3,
+        "height": 38
+      },
+      "parent_id": "reg_0001",
+      "z_order": 31,
+      "confidence": 0.812,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0037.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0038",
+      "kind": "separator",
+      "depth": 2,
+      "bbox": {
+        "x": 243,
+        "y": 261,
+        "width": 314,
+        "height": 1
+      },
+      "local_bbox": {
+        "x": 24,
+        "y": 194,
+        "width": 314,
+        "height": 1
+      },
+      "parent_id": "reg_0001",
+      "z_order": 32,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0038.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#D6DBE0"
+    },
+    {
+      "id": "reg_0040",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 532,
+        "y": 272,
+        "width": 16,
+        "height": 16
+      },
+      "local_bbox": {
+        "x": 12,
+        "y": 11,
+        "width": 16,
+        "height": 16
+      },
+      "parent_id": "reg_0039",
+      "z_order": 34,
+      "confidence": 0.915,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0040.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#495057"
+    },
+    {
+      "id": "reg_0039",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 520,
+        "y": 261,
+        "width": 40,
+        "height": 38
+      },
+      "local_bbox": {
+        "x": 301,
+        "y": 194,
+        "width": 40,
+        "height": 38
+      },
+      "parent_id": "reg_0001",
+      "z_order": 33,
+      "confidence": 0.957,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0039.png",
+      "is_leaf": false,
+      "has_transparency": false,
+      "background_hex": "#E9ECEF"
+    },
+    {
+      "id": "reg_0041",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 304,
+        "y": 274,
+        "width": 13,
+        "height": 13
+      },
+      "local_bbox": {
+        "x": 85,
+        "y": 207,
+        "width": 13,
+        "height": 13
+      },
+      "parent_id": "reg_0001",
+      "z_order": 34,
+      "confidence": 0.853,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0041.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0042",
+      "kind": "region",
+      "depth": 2,
+      "bbox": {
+        "x": 254,
+        "y": 275,
+        "width": 49,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 35,
+        "y": 208,
+        "width": 49,
+        "height": 12
+      },
+      "parent_id": "reg_0001",
+      "z_order": 35,
+      "confidence": 0.854,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0042.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0043",
+      "kind": "separator",
+      "depth": 2,
+      "bbox": {
+        "x": 243,
+        "y": 298,
+        "width": 314,
+        "height": 1
+      },
+      "local_bbox": {
+        "x": 24,
+        "y": 231,
+        "width": 314,
+        "height": 1
+      },
+      "parent_id": "reg_0001",
+      "z_order": 36,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0043.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#D6DBE0"
+    },
+    {
+      "id": "reg_0045",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 463,
+        "y": 315,
+        "width": 4,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 4,
+        "height": 4
+      },
+      "parent_id": "reg_0044",
+      "z_order": 38,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0045.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0046",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 556,
+        "y": 315,
+        "width": 4,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 93,
+        "y": 0,
+        "width": 4,
+        "height": 4
+      },
+      "parent_id": "reg_0044",
+      "z_order": 39,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0046.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0047",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 489,
+        "y": 329,
+        "width": 12,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 26,
+        "y": 14,
+        "width": 12,
+        "height": 12
+      },
+      "parent_id": "reg_0044",
+      "z_order": 40,
+      "confidence": 0.862,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0047.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0048",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 502,
+        "y": 332,
+        "width": 16,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 39,
+        "y": 17,
+        "width": 16,
+        "height": 12
+      },
+      "parent_id": "reg_0044",
+      "z_order": 41,
+      "confidence": 0.887,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0048.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0049",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 527,
+        "y": 332,
+        "width": 7,
+        "height": 8
+      },
+      "local_bbox": {
+        "x": 64,
+        "y": 17,
+        "width": 7,
+        "height": 8
+      },
+      "parent_id": "reg_0044",
+      "z_order": 42,
+      "confidence": 0.894,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0049.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0050",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 463,
+        "y": 349,
+        "width": 4,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 0,
+        "y": 34,
+        "width": 4,
+        "height": 4
+      },
+      "parent_id": "reg_0044",
+      "z_order": 43,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0050.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0051",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 556,
+        "y": 349,
+        "width": 4,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 93,
+        "y": 34,
+        "width": 4,
+        "height": 4
+      },
+      "parent_id": "reg_0044",
+      "z_order": 44,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0051.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0044",
+      "kind": "button_or_bar",
+      "depth": 2,
+      "bbox": {
+        "x": 463,
+        "y": 315,
+        "width": 97,
+        "height": 38
+      },
+      "local_bbox": {
+        "x": 244,
+        "y": 248,
+        "width": 97,
+        "height": 38
+      },
+      "parent_id": "reg_0001",
+      "z_order": 37,
+      "confidence": 0.967,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0044.png",
+      "is_leaf": false,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0052",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 240,
+        "y": 321,
+        "width": 22,
+        "height": 22
+      },
+      "local_bbox": {
+        "x": 21,
+        "y": 254,
+        "width": 22,
+        "height": 22
+      },
+      "parent_id": "reg_0001",
+      "z_order": 38,
+      "confidence": 0.763,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0052.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0053",
+      "kind": "button_or_bar",
+      "depth": 2,
+      "bbox": {
+        "x": 269,
+        "y": 326,
+        "width": 78,
+        "height": 13
+      },
+      "local_bbox": {
+        "x": 50,
+        "y": 259,
+        "width": 78,
+        "height": 13
+      },
+      "parent_id": "reg_0001",
+      "z_order": 39,
+      "confidence": 0.867,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0053.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0054",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 350,
+        "y": 327,
+        "width": 20,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 131,
+        "y": 260,
+        "width": 20,
+        "height": 12
+      },
+      "parent_id": "reg_0001",
+      "z_order": 40,
+      "confidence": 0.906,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0054.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0056",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 240,
+        "y": 361,
+        "width": 4,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 4,
+        "height": 4
+      },
+      "parent_id": "reg_0055",
+      "z_order": 42,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0056.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0057",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 556,
+        "y": 361,
+        "width": 4,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 316,
+        "y": 0,
+        "width": 4,
+        "height": 4
+      },
+      "parent_id": "reg_0055",
+      "z_order": 43,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0057.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0058",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 310,
+        "y": 372,
+        "width": 17,
+        "height": 16
+      },
+      "local_bbox": {
+        "x": 70,
+        "y": 11,
+        "width": 17,
+        "height": 16
+      },
+      "parent_id": "reg_0055",
+      "z_order": 44,
+      "confidence": 0.907,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0058.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0059",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 441,
+        "y": 374,
+        "width": 23,
+        "height": 13
+      },
+      "local_bbox": {
+        "x": 201,
+        "y": 13,
+        "width": 23,
+        "height": 13
+      },
+      "parent_id": "reg_0055",
+      "z_order": 45,
+      "confidence": 0.852,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0059.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0060",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 483,
+        "y": 374,
+        "width": 7,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 243,
+        "y": 13,
+        "width": 7,
+        "height": 12
+      },
+      "parent_id": "reg_0055",
+      "z_order": 46,
+      "confidence": 0.866,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0060.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0061",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 338,
+        "y": 375,
+        "width": 8,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 98,
+        "y": 14,
+        "width": 8,
+        "height": 12
+      },
+      "parent_id": "reg_0055",
+      "z_order": 47,
+      "confidence": 0.884,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0061.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0062",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 426,
+        "y": 375,
+        "width": 14,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 186,
+        "y": 14,
+        "width": 14,
+        "height": 12
+      },
+      "parent_id": "reg_0055",
+      "z_order": 48,
+      "confidence": 0.87,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0062.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0063",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 350,
+        "y": 378,
+        "width": 16,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 110,
+        "y": 17,
+        "width": 16,
+        "height": 12
+      },
+      "parent_id": "reg_0055",
+      "z_order": 49,
+      "confidence": 0.868,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0063.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0064",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 375,
+        "y": 378,
+        "width": 7,
+        "height": 8
+      },
+      "local_bbox": {
+        "x": 135,
+        "y": 17,
+        "width": 7,
+        "height": 8
+      },
+      "parent_id": "reg_0055",
+      "z_order": 50,
+      "confidence": 0.894,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0064.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0065",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 387,
+        "y": 378,
+        "width": 7,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 147,
+        "y": 17,
+        "width": 7,
+        "height": 9
+      },
+      "parent_id": "reg_0055",
+      "z_order": 51,
+      "confidence": 0.883,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0065.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0066",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 395,
+        "y": 378,
+        "width": 6,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 155,
+        "y": 17,
+        "width": 6,
+        "height": 9
+      },
+      "parent_id": "reg_0055",
+      "z_order": 52,
+      "confidence": 0.901,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0066.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0067",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 406,
+        "y": 378,
+        "width": 17,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 166,
+        "y": 17,
+        "width": 17,
+        "height": 12
+      },
+      "parent_id": "reg_0055",
+      "z_order": 53,
+      "confidence": 0.874,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0067.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0068",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 465,
+        "y": 378,
+        "width": 17,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 225,
+        "y": 17,
+        "width": 17,
+        "height": 9
+      },
+      "parent_id": "reg_0055",
+      "z_order": 54,
+      "confidence": 0.887,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0068.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0069",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 240,
+        "y": 395,
+        "width": 4,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 0,
+        "y": 34,
+        "width": 4,
+        "height": 4
+      },
+      "parent_id": "reg_0055",
+      "z_order": 55,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0069.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0070",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 556,
+        "y": 395,
+        "width": 4,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 316,
+        "y": 34,
+        "width": 4,
+        "height": 4
+      },
+      "parent_id": "reg_0055",
+      "z_order": 56,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0070.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0055",
+      "kind": "button_or_bar",
+      "depth": 2,
+      "bbox": {
+        "x": 240,
+        "y": 361,
+        "width": 320,
+        "height": 38
+      },
+      "local_bbox": {
+        "x": 21,
+        "y": 294,
+        "width": 320,
+        "height": 38
+      },
+      "parent_id": "reg_0001",
+      "z_order": 41,
+      "confidence": 0.964,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0055.png",
+      "is_leaf": false,
+      "has_transparency": false,
+      "background_hex": "#007BFF"
+    },
+    {
+      "id": "reg_0072",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 240,
+        "y": 407,
+        "width": 4,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 4,
+        "height": 4
+      },
+      "parent_id": "reg_0071",
+      "z_order": 43,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0072.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0073",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 556,
+        "y": 407,
+        "width": 4,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 316,
+        "y": 0,
+        "width": 4,
+        "height": 4
+      },
+      "parent_id": "reg_0071",
+      "z_order": 44,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0073.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0074",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 314,
+        "y": 418,
+        "width": 17,
+        "height": 16
+      },
+      "local_bbox": {
+        "x": 74,
+        "y": 11,
+        "width": 17,
+        "height": 16
+      },
+      "parent_id": "reg_0071",
+      "z_order": 45,
+      "confidence": 0.921,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0074.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0075",
+      "kind": "region",
+      "depth": 3,
+      "bbox": {
+        "x": 440,
+        "y": 420,
+        "width": 29,
+        "height": 16
+      },
+      "local_bbox": {
+        "x": 200,
+        "y": 13,
+        "width": 29,
+        "height": 16
+      },
+      "parent_id": "reg_0071",
+      "z_order": 46,
+      "confidence": 0.833,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0075.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0076",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 342,
+        "y": 421,
+        "width": 12,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 102,
+        "y": 14,
+        "width": 12,
+        "height": 12
+      },
+      "parent_id": "reg_0071",
+      "z_order": 47,
+      "confidence": 0.868,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0076.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0077",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 430,
+        "y": 421,
+        "width": 9,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 190,
+        "y": 14,
+        "width": 9,
+        "height": 12
+      },
+      "parent_id": "reg_0071",
+      "z_order": 48,
+      "confidence": 0.877,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0077.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0078",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 469,
+        "y": 423,
+        "width": 16,
+        "height": 10
+      },
+      "local_bbox": {
+        "x": 229,
+        "y": 16,
+        "width": 16,
+        "height": 10
+      },
+      "parent_id": "reg_0071",
+      "z_order": 49,
+      "confidence": 0.853,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0078.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0079",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 354,
+        "y": 424,
+        "width": 17,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 114,
+        "y": 17,
+        "width": 17,
+        "height": 12
+      },
+      "parent_id": "reg_0071",
+      "z_order": 50,
+      "confidence": 0.876,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0079.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0080",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 379,
+        "y": 424,
+        "width": 8,
+        "height": 8
+      },
+      "local_bbox": {
+        "x": 139,
+        "y": 17,
+        "width": 8,
+        "height": 8
+      },
+      "parent_id": "reg_0071",
+      "z_order": 51,
+      "confidence": 0.919,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0080.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0081",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 391,
+        "y": 424,
+        "width": 15,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 151,
+        "y": 17,
+        "width": 15,
+        "height": 9
+      },
+      "parent_id": "reg_0071",
+      "z_order": 52,
+      "confidence": 0.9,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0081.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0082",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 410,
+        "y": 424,
+        "width": 8,
+        "height": 8
+      },
+      "local_bbox": {
+        "x": 170,
+        "y": 17,
+        "width": 8,
+        "height": 8
+      },
+      "parent_id": "reg_0071",
+      "z_order": 53,
+      "confidence": 0.919,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0082.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0083",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 418,
+        "y": 424,
+        "width": 9,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 178,
+        "y": 17,
+        "width": 9,
+        "height": 12
+      },
+      "parent_id": "reg_0071",
+      "z_order": 54,
+      "confidence": 0.896,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0083.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0084",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 240,
+        "y": 441,
+        "width": 4,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 0,
+        "y": 34,
+        "width": 4,
+        "height": 4
+      },
+      "parent_id": "reg_0071",
+      "z_order": 55,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0084.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0085",
+      "kind": "icon_or_badge",
+      "depth": 3,
+      "bbox": {
+        "x": 556,
+        "y": 441,
+        "width": 4,
+        "height": 4
+      },
+      "local_bbox": {
+        "x": 316,
+        "y": 34,
+        "width": 4,
+        "height": 4
+      },
+      "parent_id": "reg_0071",
+      "z_order": 56,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0085.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0071",
+      "kind": "button_or_bar",
+      "depth": 2,
+      "bbox": {
+        "x": 240,
+        "y": 407,
+        "width": 320,
+        "height": 38
+      },
+      "local_bbox": {
+        "x": 21,
+        "y": 340,
+        "width": 320,
+        "height": 38
+      },
+      "parent_id": "reg_0001",
+      "z_order": 42,
+      "confidence": 0.965,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0071.png",
+      "is_leaf": false,
+      "has_transparency": false,
+      "background_hex": "#DC3545"
+    },
+    {
+      "id": "reg_0086",
+      "kind": "region",
+      "depth": 2,
+      "bbox": {
+        "x": 248,
+        "y": 467,
+        "width": 40,
+        "height": 16
+      },
+      "local_bbox": {
+        "x": 29,
+        "y": 400,
+        "width": 40,
+        "height": 16
+      },
+      "parent_id": "reg_0001",
+      "z_order": 43,
+      "confidence": 0.82,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0086.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0087",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 366,
+        "y": 467,
+        "width": 13,
+        "height": 13
+      },
+      "local_bbox": {
+        "x": 147,
+        "y": 400,
+        "width": 13,
+        "height": 13
+      },
+      "parent_id": "reg_0001",
+      "z_order": 44,
+      "confidence": 0.846,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0087.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0088",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 292,
+        "y": 471,
+        "width": 20,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 73,
+        "y": 404,
+        "width": 20,
+        "height": 12
+      },
+      "parent_id": "reg_0001",
+      "z_order": 45,
+      "confidence": 0.842,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0088.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0089",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 316,
+        "y": 471,
+        "width": 15,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 97,
+        "y": 404,
+        "width": 15,
+        "height": 12
+      },
+      "parent_id": "reg_0001",
+      "z_order": 46,
+      "confidence": 0.857,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0089.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0090",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 332,
+        "y": 471,
+        "width": 6,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 113,
+        "y": 404,
+        "width": 6,
+        "height": 9
+      },
+      "parent_id": "reg_0001",
+      "z_order": 47,
+      "confidence": 0.887,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0090.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0091",
+      "kind": "region",
+      "depth": 2,
+      "bbox": {
+        "x": 339,
+        "y": 471,
+        "width": 26,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 120,
+        "y": 404,
+        "width": 26,
+        "height": 9
+      },
+      "parent_id": "reg_0001",
+      "z_order": 48,
+      "confidence": 0.874,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0091.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0092",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 375,
+        "y": 495,
+        "width": 16,
+        "height": 13
+      },
+      "local_bbox": {
+        "x": 156,
+        "y": 428,
+        "width": 16,
+        "height": 13
+      },
+      "parent_id": "reg_0001",
+      "z_order": 49,
+      "confidence": 0.851,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0092.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0093",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 404,
+        "y": 495,
+        "width": 8,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 185,
+        "y": 428,
+        "width": 8,
+        "height": 12
+      },
+      "parent_id": "reg_0001",
+      "z_order": 50,
+      "confidence": 0.881,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0093.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0094",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 241,
+        "y": 496,
+        "width": 24,
+        "height": 15
+      },
+      "local_bbox": {
+        "x": 22,
+        "y": 429,
+        "width": 24,
+        "height": 15
+      },
+      "parent_id": "reg_0001",
+      "z_order": 51,
+      "confidence": 0.844,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0094.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0095",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 269,
+        "y": 497,
+        "width": 19,
+        "height": 11
+      },
+      "local_bbox": {
+        "x": 50,
+        "y": 430,
+        "width": 19,
+        "height": 11
+      },
+      "parent_id": "reg_0001",
+      "z_order": 52,
+      "confidence": 0.861,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0095.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0096",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 289,
+        "y": 499,
+        "width": 6,
+        "height": 8
+      },
+      "local_bbox": {
+        "x": 70,
+        "y": 432,
+        "width": 6,
+        "height": 8
+      },
+      "parent_id": "reg_0001",
+      "z_order": 53,
+      "confidence": 0.871,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0096.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0097",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 297,
+        "y": 499,
+        "width": 8,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 78,
+        "y": 432,
+        "width": 8,
+        "height": 9
+      },
+      "parent_id": "reg_0001",
+      "z_order": 54,
+      "confidence": 0.89,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0097.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0098",
+      "kind": "region",
+      "depth": 2,
+      "bbox": {
+        "x": 309,
+        "y": 499,
+        "width": 28,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 90,
+        "y": 432,
+        "width": 28,
+        "height": 9
+      },
+      "parent_id": "reg_0001",
+      "z_order": 55,
+      "confidence": 0.879,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0098.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0099",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 341,
+        "y": 499,
+        "width": 20,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 122,
+        "y": 432,
+        "width": 20,
+        "height": 9
+      },
+      "parent_id": "reg_0001",
+      "z_order": 56,
+      "confidence": 0.88,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0099.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0100",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 362,
+        "y": 499,
+        "width": 12,
+        "height": 8
+      },
+      "local_bbox": {
+        "x": 143,
+        "y": 432,
+        "width": 12,
+        "height": 8
+      },
+      "parent_id": "reg_0001",
+      "z_order": 57,
+      "confidence": 0.887,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0100.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0101",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 392,
+        "y": 499,
+        "width": 11,
+        "height": 9
+      },
+      "local_bbox": {
+        "x": 173,
+        "y": 432,
+        "width": 11,
+        "height": 9
+      },
+      "parent_id": "reg_0001",
+      "z_order": 58,
+      "confidence": 0.869,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0101.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0102",
+      "kind": "icon_or_badge",
+      "depth": 2,
+      "bbox": {
+        "x": 417,
+        "y": 499,
+        "width": 8,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 198,
+        "y": 432,
+        "width": 8,
+        "height": 12
+      },
+      "parent_id": "reg_0001",
+      "z_order": 59,
+      "confidence": 0.866,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0102.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0103",
+      "kind": "separator",
+      "depth": 2,
+      "bbox": {
+        "x": 222,
+        "y": 533,
+        "width": 356,
+        "height": 1
+      },
+      "local_bbox": {
+        "x": 3,
+        "y": 466,
+        "width": 356,
+        "height": 1
+      },
+      "parent_id": "reg_0001",
+      "z_order": 60,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0103.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#CFD2D4"
+    },
+    {
+      "id": "reg_0001",
+      "kind": "panel",
+      "depth": 1,
+      "bbox": {
+        "x": 219,
+        "y": 67,
+        "width": 362,
+        "height": 468
+      },
+      "local_bbox": {
+        "x": 219,
+        "y": 67,
+        "width": 362,
+        "height": 468
+      },
+      "parent_id": "root",
+      "z_order": 1,
+      "confidence": 0.964,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0001.png",
+      "is_leaf": false,
+      "has_transparency": false,
+      "background_hex": "#FFFFFF"
+    },
+    {
+      "id": "reg_0104",
+      "kind": "separator",
+      "depth": 1,
+      "bbox": {
+        "x": 219,
+        "y": 72,
+        "width": 1,
+        "height": 458
+      },
+      "local_bbox": {
+        "x": 219,
+        "y": 72,
+        "width": 1,
+        "height": 458
+      },
+      "parent_id": "root",
+      "z_order": 2,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0104.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#D6D9DC"
+    },
+    {
+      "id": "reg_0105",
+      "kind": "separator",
+      "depth": 1,
+      "bbox": {
+        "x": 580,
+        "y": 72,
+        "width": 1,
+        "height": 458
+      },
+      "local_bbox": {
+        "x": 580,
+        "y": 72,
+        "width": 1,
+        "height": 458
+      },
+      "parent_id": "root",
+      "z_order": 3,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0105.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#D6D9DC"
+    },
+    {
+      "id": "reg_0106",
+      "kind": "icon_or_badge",
+      "depth": 1,
+      "bbox": {
+        "x": 530,
+        "y": 220,
+        "width": 18,
+        "height": 12
+      },
+      "local_bbox": {
+        "x": 530,
+        "y": 220,
+        "width": 18,
+        "height": 12
+      },
+      "parent_id": "root",
+      "z_order": 4,
+      "confidence": 0.963,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0106.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#495057"
+    },
+    {
+      "id": "reg_0107",
+      "kind": "icon_or_badge",
+      "depth": 1,
+      "bbox": {
+        "x": 532,
+        "y": 272,
+        "width": 16,
+        "height": 16
+      },
+      "local_bbox": {
+        "x": 532,
+        "y": 272,
+        "width": 16,
+        "height": 16
+      },
+      "parent_id": "root",
+      "z_order": 5,
+      "confidence": 0.915,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0107.png",
+      "is_leaf": true,
+      "has_transparency": false,
+      "background_hex": "#495057"
+    },
+    {
+      "id": "root",
+      "kind": "canvas",
+      "depth": 0,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 800,
+        "height": 600
+      },
+      "local_bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 800,
+        "height": 600
+      },
+      "parent_id": null,
+      "z_order": 0,
+      "confidence": 1.0,
+      "crop_path": "demo_reconstruction\\work\\crops\\root.png",
+      "is_leaf": false,
+      "has_transparency": false,
+      "background_hex": "#E9ECEF"
+    }
+  ]
+}

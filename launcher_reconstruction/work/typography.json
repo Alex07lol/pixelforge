@@ -1,0 +1,922 @@
+{
+  "schema_version": "1.0.0",
+  "ocr_engine": "rapidocr_onnxruntime",
+  "canvas": {
+    "width": 1371,
+    "height": 867
+  },
+  "text_elements": [
+    {
+      "id": "text_001",
+      "text": "8#",
+      "ocr_confidence": 0.6,
+      "bbox": {
+        "x": 46,
+        "y": 38,
+        "width": 28,
+        "height": 26
+      },
+      "estimated_font_size_px": 20,
+      "estimated_line_height_px": 26,
+      "color_hex": "#C4C4C6",
+      "background_hex": "#0D1112",
+      "font_candidates": [
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7972
+        },
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.779
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.779
+        },
+        {
+          "font": "ALGER",
+          "path": "C:\\WINDOWS\\Fonts\\ALGER.TTF",
+          "score": 0.7742
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.7734
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+        "score": 0.7972
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_002",
+      "text": "skibbidigooner",
+      "ocr_confidence": 0.996,
+      "bbox": {
+        "x": 147,
+        "y": 39,
+        "width": 129,
+        "height": 26
+      },
+      "estimated_font_size_px": 20,
+      "estimated_line_height_px": 26,
+      "color_hex": "#EBECEE",
+      "background_hex": "#0C1011",
+      "font_candidates": [
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.7702
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7685
+        },
+        {
+          "font": "ARIALNB",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+          "score": 0.7582
+        },
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.7562
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.7543
+        }
+      ],
+      "best_candidate": {
+        "font": "ariali",
+        "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+        "score": 0.7702
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_003",
+      "text": "HOME",
+      "ocr_confidence": 0.989,
+      "bbox": {
+        "x": 432,
+        "y": 39,
+        "width": 62,
+        "height": 24
+      },
+      "estimated_font_size_px": 19,
+      "estimated_line_height_px": 24,
+      "color_hex": "#F4F8F1",
+      "background_hex": "#080C0F",
+      "font_candidates": [
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7539
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.7478
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7469
+        },
+        {
+          "font": "arialbi",
+          "path": "C:\\WINDOWS\\Fonts\\arialbi.ttf",
+          "score": 0.7421
+        },
+        {
+          "font": "ALGER",
+          "path": "C:\\WINDOWS\\Fonts\\ALGER.TTF",
+          "score": 0.7403
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+        "score": 0.7539
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_004",
+      "text": "SERVERS",
+      "ocr_confidence": 0.986,
+      "bbox": {
+        "x": 528,
+        "y": 39,
+        "width": 84,
+        "height": 24
+      },
+      "estimated_font_size_px": 19,
+      "estimated_line_height_px": 24,
+      "color_hex": "#CACED2",
+      "background_hex": "#0C1218",
+      "font_candidates": [
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.7528
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7371
+        },
+        {
+          "font": "ALGER",
+          "path": "C:\\WINDOWS\\Fonts\\ALGER.TTF",
+          "score": 0.7337
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.7332
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7288
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAB",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+        "score": 0.7528
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_005",
+      "text": "SETTINGS",
+      "ocr_confidence": 0.987,
+      "bbox": {
+        "x": 750,
+        "y": 39,
+        "width": 92,
+        "height": 24
+      },
+      "estimated_font_size_px": 19,
+      "estimated_line_height_px": 24,
+      "color_hex": "#C3CFD7",
+      "background_hex": "#173141",
+      "font_candidates": [
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.722
+        },
+        {
+          "font": "ALGER",
+          "path": "C:\\WINDOWS\\Fonts\\ALGER.TTF",
+          "score": 0.6954
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.6912
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.6861
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.6847
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAB",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+        "score": 0.722
+      },
+      "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+    },
+    {
+      "id": "text_006",
+      "text": "ABOUT",
+      "ocr_confidence": 0.994,
+      "bbox": {
+        "x": 878,
+        "y": 38,
+        "width": 67,
+        "height": 24
+      },
+      "estimated_font_size_px": 19,
+      "estimated_line_height_px": 24,
+      "color_hex": "#C6CED0",
+      "background_hex": "#0C171B",
+      "font_candidates": [
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7449
+        },
+        {
+          "font": "ALGER",
+          "path": "C:\\WINDOWS\\Fonts\\ALGER.TTF",
+          "score": 0.7448
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.7299
+        },
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.729
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.7208
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+        "score": 0.7449
+      },
+      "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+    },
+    {
+      "id": "text_007",
+      "text": ":CONNECTING",
+      "ocr_confidence": 0.941,
+      "bbox": {
+        "x": 571,
+        "y": 158,
+        "width": 233,
+        "height": 27
+      },
+      "estimated_font_size_px": 21,
+      "estimated_line_height_px": 27,
+      "color_hex": "#FEFFFF",
+      "background_hex": "#6E6F71",
+      "font_candidates": [
+        {
+          "font": "arialbd",
+          "path": "C:\\WINDOWS\\Fonts\\arialbd.ttf",
+          "score": 0.5452
+        },
+        {
+          "font": "arialbi",
+          "path": "C:\\WINDOWS\\Fonts\\arialbi.ttf",
+          "score": 0.5435
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.5413
+        },
+        {
+          "font": "ALGER",
+          "path": "C:\\WINDOWS\\Fonts\\ALGER.TTF",
+          "score": 0.5409
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.5399
+        }
+      ],
+      "best_candidate": {
+        "font": "arialbd",
+        "path": "C:\\WINDOWS\\Fonts\\arialbd.ttf",
+        "score": 0.5452
+      },
+      "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+    },
+    {
+      "id": "text_008",
+      "text": "Online Friends",
+      "ocr_confidence": 0.94,
+      "bbox": {
+        "x": 1025,
+        "y": 307,
+        "width": 167,
+        "height": 29
+      },
+      "estimated_font_size_px": 23,
+      "estimated_line_height_px": 29,
+      "color_hex": "#D6DADC",
+      "background_hex": "#1C1D21",
+      "font_candidates": [
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7562
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.7538
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7517
+        },
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.7442
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.743
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+        "score": 0.7562
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_009",
+      "text": "Launchgametoviewdetails.",
+      "ocr_confidence": 0.989,
+      "bbox": {
+        "x": 47,
+        "y": 318,
+        "width": 278,
+        "height": 27
+      },
+      "estimated_font_size_px": 21,
+      "estimated_line_height_px": 27,
+      "color_hex": "#D0D4D3",
+      "background_hex": "#1C1D21",
+      "font_candidates": [
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.7563
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7563
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.751
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.7488
+        },
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.7446
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAB",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+        "score": 0.7563
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_010",
+      "text": "中",
+      "ocr_confidence": 0.626,
+      "bbox": {
+        "x": 932,
+        "y": 319,
+        "width": 24,
+        "height": 23
+      },
+      "estimated_font_size_px": 18,
+      "estimated_line_height_px": 23,
+      "color_hex": "#E8E9ED",
+      "background_hex": "#1C1D21",
+      "font_candidates": [
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.7342
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7342
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7342
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.7299
+        },
+        {
+          "font": "arialbd",
+          "path": "C:\\WINDOWS\\Fonts\\arialbd.ttf",
+          "score": 0.7299
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAB",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+        "score": 0.7342
+      },
+      "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+    },
+    {
+      "id": "text_011",
+      "text": " Nobody is currently online.",
+      "ocr_confidence": 0.959,
+      "bbox": {
+        "x": 1027,
+        "y": 345,
+        "width": 241,
+        "height": 27
+      },
+      "estimated_font_size_px": 21,
+      "estimated_line_height_px": 27,
+      "color_hex": "#737478",
+      "background_hex": "#1C1D21",
+      "font_candidates": [
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7606
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7577
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.7541
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.7468
+        },
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.7414
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+        "score": 0.7606
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_012",
+      "text": "23OCT2026",
+      "ocr_confidence": 0.976,
+      "bbox": {
+        "x": 856,
+        "y": 399,
+        "width": 116,
+        "height": 23
+      },
+      "estimated_font_size_px": 18,
+      "estimated_line_height_px": 23,
+      "color_hex": "#98A0A0",
+      "background_hex": "#162020",
+      "font_candidates": [
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.6979
+        },
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.6973
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.6954
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.6932
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.6932
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+        "score": 0.6979
+      },
+      "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+    },
+    {
+      "id": "text_013",
+      "text": "Launcherv2026.10",
+      "ocr_confidence": 0.991,
+      "bbox": {
+        "x": 57,
+        "y": 412,
+        "width": 223,
+        "height": 28
+      },
+      "estimated_font_size_px": 22,
+      "estimated_line_height_px": 28,
+      "color_hex": "#FFF9F4",
+      "background_hex": "#3C2415",
+      "font_candidates": [
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.6779
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.6731
+        },
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.6697
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.6692
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.6691
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUABI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+        "score": 0.6779
+      },
+      "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+    },
+    {
+      "id": "text_014",
+      "text": "Welcometolauncherv2026.10!",
+      "ocr_confidence": 0.97,
+      "bbox": {
+        "x": 56,
+        "y": 459,
+        "width": 257,
+        "height": 23
+      },
+      "estimated_font_size_px": 18,
+      "estimated_line_height_px": 23,
+      "color_hex": "#C0BFB7",
+      "background_hex": "#1D1808",
+      "font_candidates": [
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.7505
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7503
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7497
+        },
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.746
+        },
+        {
+          "font": "arialbi",
+          "path": "C:\\WINDOWS\\Fonts\\arialbi.ttf",
+          "score": 0.7393
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAB",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+        "score": 0.7505
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_015",
+      "text": "Thisupdateincludesafewbug&visual fixes.",
+      "ocr_confidence": 0.979,
+      "bbox": {
+        "x": 55,
+        "y": 506,
+        "width": 359,
+        "height": 25
+      },
+      "estimated_font_size_px": 20,
+      "estimated_line_height_px": 25,
+      "color_hex": "#BBB8AF",
+      "background_hex": "#1F1909",
+      "font_candidates": [
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.7534
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7512
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.7512
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.747
+        },
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.7435
+        }
+      ],
+      "best_candidate": {
+        "font": "ariali",
+        "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+        "score": 0.7534
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_016",
+      "text": "Please visit ourwebsite for thefull listof changes and improvements in thisrelease.",
+      "ocr_confidence": 0.94,
+      "bbox": {
+        "x": 55,
+        "y": 554,
+        "width": 657,
+        "height": 25
+      },
+      "estimated_font_size_px": 20,
+      "estimated_line_height_px": 25,
+      "color_hex": "#BEBAB7",
+      "background_hex": "#2B1E12",
+      "font_candidates": [
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7222
+        },
+        {
+          "font": "ARIALNB",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+          "score": 0.7128
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7125
+        },
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.7112
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.7041
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+        "score": 0.7222
+      },
+      "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+    },
+    {
+      "id": "text_017",
+      "text": "PostedbyShonP40",
+      "ocr_confidence": 0.993,
+      "bbox": {
+        "x": 94,
+        "y": 682,
+        "width": 164,
+        "height": 25
+      },
+      "estimated_font_size_px": 20,
+      "estimated_line_height_px": 25,
+      "color_hex": "#D3CFCA",
+      "background_hex": "#22160B",
+      "font_candidates": [
+        {
+          "font": "ARIALNB",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+          "score": 0.7519
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7517
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7482
+        },
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.7383
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.7341
+        }
+      ],
+      "best_candidate": {
+        "font": "ARIALNB",
+        "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+        "score": 0.7519
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_018",
+      "text": "CB2026.11.0",
+      "ocr_confidence": 0.855,
+      "bbox": {
+        "x": 15,
+        "y": 831,
+        "width": 118,
+        "height": 24
+      },
+      "estimated_font_size_px": 19,
+      "estimated_line_height_px": 24,
+      "color_hex": "#58595D",
+      "background_hex": "#111216",
+      "font_candidates": [
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.6841
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.6834
+        },
+        {
+          "font": "ALGER",
+          "path": "C:\\WINDOWS\\Fonts\\ALGER.TTF",
+          "score": 0.6804
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.6751
+        },
+        {
+          "font": "arialbi",
+          "path": "C:\\WINDOWS\\Fonts\\arialbi.ttf",
+          "score": 0.6743
+        }
+      ],
+      "best_candidate": {
+        "font": "arial",
+        "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+        "score": 0.6841
+      },
+      "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+    },
+    {
+      "id": "text_019",
+      "text": "Not affliated with Mojang Studios or CheatBreaker,LLC.",
+      "ocr_confidence": 0.932,
+      "bbox": {
+        "x": 915,
+        "y": 832,
+        "width": 445,
+        "height": 24
+      },
+      "estimated_font_size_px": 19,
+      "estimated_line_height_px": 24,
+      "color_hex": "#515256",
+      "background_hex": "#111216",
+      "font_candidates": [
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.7301
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7265
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.7265
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7206
+        },
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.7152
+        }
+      ],
+      "best_candidate": {
+        "font": "arial",
+        "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+        "score": 0.7301
+      },
+      "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+    }
+  ]
+}

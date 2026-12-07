@@ -1,0 +1,2212 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "framework": "html_css",
+    "entry_url": null,
+    "output_dir": "demo_reconstruction"
+  },
+  "reference": {
+    "path": "demo_reconstruction/reference.png",
+    "width": 800,
+    "height": 600
+  },
+  "components": [],
+  "iterations": [
+    {
+      "iteration": 1,
+      "timestamp": "2026-12-07T11:01:13.744124+00:00",
+      "screenshot_path": "demo_reconstruction/work/iter_01.png",
+      "diff_path": "demo_reconstruction\\work\\cmp_01\\pixel_diff.png",
+      "heatmap_path": "demo_reconstruction/work/heatmap_01.png",
+      "metrics": {
+        "mae": 2.3185,
+        "ssim": 0.959065,
+        "psnr": 22.183,
+        "delta_e_mean": 1.3676,
+        "delta_e_p95": 0.0,
+        "delta_e_max": 113.9833,
+        "perceptual_mismatch_ratio": 0.0255,
+        "edge_f1": 0.9134,
+        "changed_pixel_ratio": 0.0256
+      },
+      "mismatches": [
+        {
+          "region_id": "reg_0015",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 396,
+            "y": 100,
+            "width": 8,
+            "height": 20
+          },
+          "metrics": {
+            "mae": 162.4187,
+            "ssim": -0.375267,
+            "psnr": 3.077,
+            "delta_e_mean": 76.4799,
+            "delta_e_p95": 90.816,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 1.0,
+            "edge_f1": 0.9268,
+            "changed_pixel_ratio": 1.0
+          }
+        },
+        {
+          "region_id": "reg_0002",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 396,
+            "y": 91,
+            "width": 8,
+            "height": 7
+          },
+          "metrics": {
+            "mae": 132.2024,
+            "ssim": -0.080662,
+            "psnr": 3.977,
+            "delta_e_mean": 58.8797,
+            "delta_e_p95": 85.7566,
+            "delta_e_max": 91.618,
+            "perceptual_mismatch_ratio": 0.9107,
+            "edge_f1": 0.5625,
+            "changed_pixel_ratio": 0.9107
+          }
+        },
+        {
+          "region_id": "reg_0012",
+          "kind": "region",
+          "bbox": {
+            "x": 380,
+            "y": 104,
+            "width": 7,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 126.9613,
+            "ssim": -0.053259,
+            "psnr": 4.212,
+            "delta_e_mean": 60.2127,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 87.2221,
+            "perceptual_mismatch_ratio": 0.8393,
+            "edge_f1": 0.3341,
+            "changed_pixel_ratio": 0.8393
+          }
+        },
+        {
+          "region_id": "reg_0011",
+          "kind": "region",
+          "bbox": {
+            "x": 368,
+            "y": 104,
+            "width": 7,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 117.6071,
+            "ssim": -0.068695,
+            "psnr": 4.613,
+            "delta_e_mean": 56.4948,
+            "delta_e_p95": 86.1775,
+            "delta_e_max": 86.1775,
+            "perceptual_mismatch_ratio": 0.8393,
+            "edge_f1": 0.2222,
+            "changed_pixel_ratio": 0.8393
+          }
+        },
+        {
+          "region_id": "reg_0009",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 314,
+            "y": 94,
+            "width": 24,
+            "height": 26
+          },
+          "metrics": {
+            "mae": 114.5876,
+            "ssim": 0.033102,
+            "psnr": 4.448,
+            "delta_e_mean": 49.7868,
+            "delta_e_p95": 85.6958,
+            "delta_e_max": 106.2006,
+            "perceptual_mismatch_ratio": 0.6843,
+            "edge_f1": 0.2934,
+            "changed_pixel_ratio": 0.6843
+          }
+        },
+        {
+          "region_id": "reg_0010",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 362,
+            "y": 99,
+            "width": 31,
+            "height": 21
+          },
+          "metrics": {
+            "mae": 108.1423,
+            "ssim": 0.041925,
+            "psnr": 4.934,
+            "delta_e_mean": 50.8988,
+            "delta_e_p95": 85.6834,
+            "delta_e_max": 90.816,
+            "perceptual_mismatch_ratio": 0.7542,
+            "edge_f1": 0.5936,
+            "changed_pixel_ratio": 0.7542
+          }
+        },
+        {
+          "region_id": "reg_0027",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 483,
+            "y": 173,
+            "width": 8,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 98.401,
+            "ssim": -0.349863,
+            "psnr": 6.503,
+            "delta_e_mean": 57.1922,
+            "delta_e_p95": 95.603,
+            "delta_e_max": 101.3622,
+            "perceptual_mismatch_ratio": 0.9531,
+            "edge_f1": 0.9697,
+            "changed_pixel_ratio": 0.9531
+          }
+        },
+        {
+          "region_id": "reg_0054",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 350,
+            "y": 327,
+            "width": 20,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 97.2972,
+            "ssim": 0.022249,
+            "psnr": 5.825,
+            "delta_e_mean": 51.4748,
+            "delta_e_p95": 94.5796,
+            "delta_e_max": 109.0604,
+            "perceptual_mismatch_ratio": 0.825,
+            "edge_f1": 0.8243,
+            "changed_pixel_ratio": 0.825
+          }
+        },
+        {
+          "region_id": "reg_0013",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 407,
+            "y": 99,
+            "width": 20,
+            "height": 21
+          },
+          "metrics": {
+            "mae": 93.7484,
+            "ssim": 0.080828,
+            "psnr": 5.669,
+            "delta_e_mean": 46.6676,
+            "delta_e_p95": 86.6151,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.7167,
+            "edge_f1": 0.4836,
+            "changed_pixel_ratio": 0.7167
+          }
+        },
+        {
+          "region_id": "reg_0022",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 346,
+            "y": 173,
+            "width": 8,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 89.3385,
+            "ssim": -0.250692,
+            "psnr": 6.739,
+            "delta_e_mean": 50.307,
+            "delta_e_p95": 95.603,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.9844,
+            "edge_f1": 0.7636,
+            "changed_pixel_ratio": 0.9844
+          }
+        },
+        {
+          "region_id": "reg_0014",
+          "kind": "region",
+          "bbox": {
+            "x": 413,
+            "y": 104,
+            "width": 8,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 87.4661,
+            "ssim": 0.06902,
+            "psnr": 6.028,
+            "delta_e_mean": 44.12,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.7344,
+            "edge_f1": 0.3555,
+            "changed_pixel_ratio": 0.7344
+          }
+        },
+        {
+          "region_id": "reg_0053",
+          "kind": "button_or_bar",
+          "bbox": {
+            "x": 269,
+            "y": 326,
+            "width": 78,
+            "height": 13
+          },
+          "metrics": {
+            "mae": 87.1295,
+            "ssim": -0.01509,
+            "psnr": 6.157,
+            "delta_e_mean": 44.3001,
+            "delta_e_p95": 89.4167,
+            "delta_e_max": 113.9833,
+            "perceptual_mismatch_ratio": 0.7051,
+            "edge_f1": 0.9012,
+            "changed_pixel_ratio": 0.7051
+          }
+        },
+        {
+          "region_id": "reg_0024",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 425,
+            "y": 173,
+            "width": 7,
+            "height": 9
+          },
+          "metrics": {
+            "mae": 84.3968,
+            "ssim": -0.114452,
+            "psnr": 7.331,
+            "delta_e_mean": 47.3382,
+            "delta_e_p95": 83.0941,
+            "delta_e_max": 87.0682,
+            "perceptual_mismatch_ratio": 0.9206,
+            "edge_f1": 0.9831,
+            "changed_pixel_ratio": 0.9206
+          }
+        },
+        {
+          "region_id": "reg_0003",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 338,
+            "y": 92,
+            "width": 20,
+            "height": 29
+          },
+          "metrics": {
+            "mae": 83.9477,
+            "ssim": 0.188228,
+            "psnr": 6.053,
+            "delta_e_mean": 39.0061,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 92.9305,
+            "perceptual_mismatch_ratio": 0.6052,
+            "edge_f1": 0.6981,
+            "changed_pixel_ratio": 0.6052
+          }
+        },
+        {
+          "region_id": "reg_0008",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 467,
+            "y": 93,
+            "width": 17,
+            "height": 27
+          },
+          "metrics": {
+            "mae": 78.2593,
+            "ssim": 0.083257,
+            "psnr": 6.373,
+            "delta_e_mean": 33.1202,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 88.7149,
+            "perceptual_mismatch_ratio": 0.5468,
+            "edge_f1": 0.3914,
+            "changed_pixel_ratio": 0.5468
+          }
+        },
+        {
+          "region_id": "reg_0080",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 379,
+            "y": 424,
+            "width": 8,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 75.7708,
+            "ssim": -0.092518,
+            "psnr": 7.591,
+            "delta_e_mean": 57.0466,
+            "delta_e_p95": 91.9465,
+            "delta_e_max": 91.9465,
+            "perceptual_mismatch_ratio": 0.8125,
+            "edge_f1": 0.8966,
+            "changed_pixel_ratio": 0.8125
+          }
+        },
+        {
+          "region_id": "reg_0007",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 443,
+            "y": 93,
+            "width": 21,
+            "height": 27
+          },
+          "metrics": {
+            "mae": 74.2898,
+            "ssim": 0.046882,
+            "psnr": 6.693,
+            "delta_e_mean": 34.9737,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 90.816,
+            "perceptual_mismatch_ratio": 0.5855,
+            "edge_f1": 0.5459,
+            "changed_pixel_ratio": 0.5855
+          }
+        },
+        {
+          "region_id": "reg_0026",
+          "kind": "region",
+          "bbox": {
+            "x": 441,
+            "y": 173,
+            "width": 41,
+            "height": 9
+          },
+          "metrics": {
+            "mae": 74.2855,
+            "ssim": -0.023924,
+            "psnr": 7.974,
+            "delta_e_mean": 38.8405,
+            "delta_e_p95": 82.2405,
+            "delta_e_max": 96.0732,
+            "perceptual_mismatch_ratio": 0.8374,
+            "edge_f1": 0.945,
+            "changed_pixel_ratio": 0.8374
+          }
+        },
+        {
+          "region_id": "reg_0065",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 387,
+            "y": 378,
+            "width": 7,
+            "height": 9
+          },
+          "metrics": {
+            "mae": 72.8836,
+            "ssim": 0.16393,
+            "psnr": 7.123,
+            "delta_e_mean": 52.8962,
+            "delta_e_p95": 88.7279,
+            "delta_e_max": 89.0574,
+            "perceptual_mismatch_ratio": 0.8413,
+            "edge_f1": 0.9268,
+            "changed_pixel_ratio": 0.8413
+          }
+        },
+        {
+          "region_id": "reg_0074",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 314,
+            "y": 418,
+            "width": 17,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 71.0564,
+            "ssim": 0.038132,
+            "psnr": 7.78,
+            "delta_e_mean": 47.4061,
+            "delta_e_p95": 87.2556,
+            "delta_e_max": 92.2376,
+            "perceptual_mismatch_ratio": 0.7574,
+            "edge_f1": 0.6714,
+            "changed_pixel_ratio": 0.7757
+          }
+        },
+        {
+          "region_id": "reg_0023",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 408,
+            "y": 173,
+            "width": 16,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 70.2014,
+            "ssim": -0.141706,
+            "psnr": 8.065,
+            "delta_e_mean": 37.5999,
+            "delta_e_p95": 84.0721,
+            "delta_e_max": 92.8147,
+            "perceptual_mismatch_ratio": 0.7604,
+            "edge_f1": 0.8835,
+            "changed_pixel_ratio": 0.7604
+          }
+        },
+        {
+          "region_id": "reg_0018",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 357,
+            "y": 171,
+            "width": 14,
+            "height": 11
+          },
+          "metrics": {
+            "mae": 69.7229,
+            "ssim": 0.024157,
+            "psnr": 8.23,
+            "delta_e_mean": 37.6911,
+            "delta_e_p95": 83.1437,
+            "delta_e_max": 84.8537,
+            "perceptual_mismatch_ratio": 0.7532,
+            "edge_f1": 1.0,
+            "changed_pixel_ratio": 0.7532
+          }
+        },
+        {
+          "region_id": "reg_0017",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 309,
+            "y": 170,
+            "width": 12,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 69.6528,
+            "ssim": -0.007835,
+            "psnr": 8.303,
+            "delta_e_mean": 36.5177,
+            "delta_e_p95": 84.8537,
+            "delta_e_max": 88.3117,
+            "perceptual_mismatch_ratio": 0.8056,
+            "edge_f1": 0.9431,
+            "changed_pixel_ratio": 0.8056
+          }
+        },
+        {
+          "region_id": "reg_0004",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 344,
+            "y": 104,
+            "width": 9,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 68.9105,
+            "ssim": 0.33754,
+            "psnr": 7.522,
+            "delta_e_mean": 37.3536,
+            "delta_e_p95": 85.9826,
+            "delta_e_max": 87.2221,
+            "perceptual_mismatch_ratio": 0.7037,
+            "edge_f1": 0.9032,
+            "changed_pixel_ratio": 0.7037
+          }
+        },
+        {
+          "region_id": "reg_0006",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 443,
+            "y": 93,
+            "width": 5,
+            "height": 4
+          },
+          "metrics": {
+            "mae": 66.6667,
+            "ssim": 0.221309,
+            "psnr": 7.298,
+            "delta_e_mean": 30.042,
+            "delta_e_p95": 85.7181,
+            "delta_e_max": 86.6151,
+            "perceptual_mismatch_ratio": 0.65,
+            "edge_f1": 0.8333,
+            "changed_pixel_ratio": 0.65
+          }
+        }
+      ],
+      "changes_made": [
+        "Initial baseline reconstruction"
+      ],
+      "status": "baseline"
+    },
+    {
+      "iteration": 2,
+      "timestamp": "2026-12-07T11:01:53.159204+00:00",
+      "screenshot_path": "demo_reconstruction/work/iter_02.png",
+      "diff_path": "demo_reconstruction\\work\\cmp_02\\pixel_diff.png",
+      "heatmap_path": "demo_reconstruction/work/heatmap_02.png",
+      "metrics": {
+        "mae": 2.5716,
+        "ssim": 0.952187,
+        "psnr": 21.724,
+        "delta_e_mean": 1.5303,
+        "delta_e_p95": 0.0,
+        "delta_e_max": 113.9833,
+        "perceptual_mismatch_ratio": 0.0276,
+        "edge_f1": 0.9004,
+        "changed_pixel_ratio": 0.0277
+      },
+      "mismatches": [
+        {
+          "region_id": "reg_0013",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 407,
+            "y": 99,
+            "width": 20,
+            "height": 21
+          },
+          "metrics": {
+            "mae": 139.0437,
+            "ssim": -0.20382,
+            "psnr": 3.714,
+            "delta_e_mean": 64.6388,
+            "delta_e_p95": 95.603,
+            "delta_e_max": 113.1471,
+            "perceptual_mismatch_ratio": 0.8833,
+            "edge_f1": 0.6939,
+            "changed_pixel_ratio": 0.8833
+          }
+        },
+        {
+          "region_id": "reg_0014",
+          "kind": "region",
+          "bbox": {
+            "x": 413,
+            "y": 104,
+            "width": 8,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 116.2266,
+            "ssim": -0.071823,
+            "psnr": 4.589,
+            "delta_e_mean": 56.2628,
+            "delta_e_p95": 95.603,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.8281,
+            "edge_f1": 0.2264,
+            "changed_pixel_ratio": 0.8281
+          }
+        },
+        {
+          "region_id": "reg_0015",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 396,
+            "y": 100,
+            "width": 8,
+            "height": 20
+          },
+          "metrics": {
+            "mae": 110.7438,
+            "ssim": 0.006952,
+            "psnr": 4.829,
+            "delta_e_mean": 53.6198,
+            "delta_e_p95": 95.603,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.7875,
+            "edge_f1": 0.1818,
+            "changed_pixel_ratio": 0.7875
+          }
+        },
+        {
+          "region_id": "reg_0006",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 443,
+            "y": 93,
+            "width": 5,
+            "height": 4
+          },
+          "metrics": {
+            "mae": 102.8667,
+            "ssim": 0.160595,
+            "psnr": 5.437,
+            "delta_e_mean": 44.7226,
+            "delta_e_p95": 86.6151,
+            "delta_e_max": 86.6151,
+            "perceptual_mismatch_ratio": 0.7,
+            "edge_f1": 0.7547,
+            "changed_pixel_ratio": 0.7
+          }
+        },
+        {
+          "region_id": "reg_0004",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 344,
+            "y": 104,
+            "width": 9,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 102.4444,
+            "ssim": 0.052437,
+            "psnr": 5.277,
+            "delta_e_mean": 49.3579,
+            "delta_e_p95": 85.7966,
+            "delta_e_max": 97.3912,
+            "perceptual_mismatch_ratio": 0.8056,
+            "edge_f1": 0.4704,
+            "changed_pixel_ratio": 0.8056
+          }
+        },
+        {
+          "region_id": "reg_0009",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 314,
+            "y": 94,
+            "width": 24,
+            "height": 26
+          },
+          "metrics": {
+            "mae": 95.5059,
+            "ssim": 0.020393,
+            "psnr": 5.377,
+            "delta_e_mean": 44.2329,
+            "delta_e_p95": 86.2036,
+            "delta_e_max": 103.1225,
+            "perceptual_mismatch_ratio": 0.6314,
+            "edge_f1": 0.467,
+            "changed_pixel_ratio": 0.6314
+          }
+        },
+        {
+          "region_id": "reg_0022",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 346,
+            "y": 173,
+            "width": 8,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 93.9427,
+            "ssim": -0.279108,
+            "psnr": 6.273,
+            "delta_e_mean": 52.8657,
+            "delta_e_p95": 95.603,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.9219,
+            "edge_f1": 0.6667,
+            "changed_pixel_ratio": 0.9219
+          }
+        },
+        {
+          "region_id": "reg_0002",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 396,
+            "y": 91,
+            "width": 8,
+            "height": 7
+          },
+          "metrics": {
+            "mae": 92.8988,
+            "ssim": 0.226738,
+            "psnr": 5.669,
+            "delta_e_mean": 42.4475,
+            "delta_e_p95": 86.1179,
+            "delta_e_max": 93.8974,
+            "perceptual_mismatch_ratio": 0.7321,
+            "edge_f1": 0.6154,
+            "changed_pixel_ratio": 0.7321
+          }
+        },
+        {
+          "region_id": "reg_0003",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 338,
+            "y": 92,
+            "width": 20,
+            "height": 29
+          },
+          "metrics": {
+            "mae": 88.9075,
+            "ssim": 0.103919,
+            "psnr": 5.8,
+            "delta_e_mean": 42.0631,
+            "delta_e_p95": 86.0217,
+            "delta_e_max": 102.4051,
+            "perceptual_mismatch_ratio": 0.6328,
+            "edge_f1": 0.6364,
+            "changed_pixel_ratio": 0.6328
+          }
+        },
+        {
+          "region_id": "reg_0019",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 374,
+            "y": 171,
+            "width": 20,
+            "height": 11
+          },
+          "metrics": {
+            "mae": 86.1682,
+            "ssim": -0.005803,
+            "psnr": 6.664,
+            "delta_e_mean": 45.1207,
+            "delta_e_p95": 88.7311,
+            "delta_e_max": 106.0419,
+            "perceptual_mismatch_ratio": 0.8136,
+            "edge_f1": 0.9203,
+            "changed_pixel_ratio": 0.8136
+          }
+        },
+        {
+          "region_id": "reg_0054",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 350,
+            "y": 327,
+            "width": 20,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 85.6292,
+            "ssim": 0.229895,
+            "psnr": 6.509,
+            "delta_e_mean": 44.4251,
+            "delta_e_p95": 88.7149,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.8167,
+            "edge_f1": 0.7985,
+            "changed_pixel_ratio": 0.8167
+          }
+        },
+        {
+          "region_id": "reg_0017",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 309,
+            "y": 170,
+            "width": 12,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 84.8241,
+            "ssim": -0.029987,
+            "psnr": 6.766,
+            "delta_e_mean": 45.8348,
+            "delta_e_p95": 86.7122,
+            "delta_e_max": 106.1969,
+            "perceptual_mismatch_ratio": 0.8056,
+            "edge_f1": 0.9516,
+            "changed_pixel_ratio": 0.8056
+          }
+        },
+        {
+          "region_id": "reg_0018",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 357,
+            "y": 171,
+            "width": 14,
+            "height": 11
+          },
+          "metrics": {
+            "mae": 80.7619,
+            "ssim": -0.028594,
+            "psnr": 6.922,
+            "delta_e_mean": 43.7876,
+            "delta_e_p95": 88.7149,
+            "delta_e_max": 111.5047,
+            "perceptual_mismatch_ratio": 0.8052,
+            "edge_f1": 0.9106,
+            "changed_pixel_ratio": 0.8052
+          }
+        },
+        {
+          "region_id": "reg_0053",
+          "kind": "button_or_bar",
+          "bbox": {
+            "x": 269,
+            "y": 326,
+            "width": 78,
+            "height": 13
+          },
+          "metrics": {
+            "mae": 79.6098,
+            "ssim": 0.163984,
+            "psnr": 6.66,
+            "delta_e_mean": 41.0964,
+            "delta_e_p95": 86.5235,
+            "delta_e_max": 113.9833,
+            "perceptual_mismatch_ratio": 0.7179,
+            "edge_f1": 0.913,
+            "changed_pixel_ratio": 0.7179
+          }
+        },
+        {
+          "region_id": "reg_0021",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 321,
+            "y": 173,
+            "width": 17,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 77.665,
+            "ssim": -0.14932,
+            "psnr": 7.158,
+            "delta_e_mean": 42.0726,
+            "delta_e_p95": 88.5889,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.7353,
+            "edge_f1": 0.8333,
+            "changed_pixel_ratio": 0.7353
+          }
+        },
+        {
+          "region_id": "reg_0049",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 527,
+            "y": 332,
+            "width": 7,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 77.2857,
+            "ssim": 0.165626,
+            "psnr": 6.592,
+            "delta_e_mean": 52.7548,
+            "delta_e_p95": 89.7486,
+            "delta_e_max": 89.7486,
+            "perceptual_mismatch_ratio": 0.875,
+            "edge_f1": 0.9184,
+            "changed_pixel_ratio": 0.875
+          }
+        },
+        {
+          "region_id": "reg_0007",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 443,
+            "y": 93,
+            "width": 21,
+            "height": 27
+          },
+          "metrics": {
+            "mae": 77.2234,
+            "ssim": -0.028738,
+            "psnr": 6.36,
+            "delta_e_mean": 35.7848,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 105.3936,
+            "perceptual_mismatch_ratio": 0.4762,
+            "edge_f1": 0.5112,
+            "changed_pixel_ratio": 0.4762
+          }
+        },
+        {
+          "region_id": "reg_0026",
+          "kind": "region",
+          "bbox": {
+            "x": 441,
+            "y": 173,
+            "width": 41,
+            "height": 9
+          },
+          "metrics": {
+            "mae": 76.8654,
+            "ssim": 0.049786,
+            "psnr": 7.194,
+            "delta_e_mean": 41.5011,
+            "delta_e_p95": 90.3048,
+            "delta_e_max": 108.0819,
+            "perceptual_mismatch_ratio": 0.7886,
+            "edge_f1": 0.9024,
+            "changed_pixel_ratio": 0.7886
+          }
+        },
+        {
+          "region_id": "reg_0027",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 483,
+            "y": 173,
+            "width": 8,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 75.9688,
+            "ssim": 0.164697,
+            "psnr": 7.636,
+            "delta_e_mean": 51.5339,
+            "delta_e_p95": 107.873,
+            "delta_e_max": 110.4895,
+            "perceptual_mismatch_ratio": 0.875,
+            "edge_f1": 0.9697,
+            "changed_pixel_ratio": 0.875
+          }
+        },
+        {
+          "region_id": "reg_0082",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 410,
+            "y": 424,
+            "width": 8,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 75.8802,
+            "ssim": -0.228738,
+            "psnr": 7.719,
+            "delta_e_mean": 63.9563,
+            "delta_e_p95": 87.8755,
+            "delta_e_max": 98.7846,
+            "perceptual_mismatch_ratio": 0.9688,
+            "edge_f1": 0.8094,
+            "changed_pixel_ratio": 0.9688
+          }
+        },
+        {
+          "region_id": "reg_0008",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 467,
+            "y": 93,
+            "width": 17,
+            "height": 27
+          },
+          "metrics": {
+            "mae": 74.3036,
+            "ssim": 0.212533,
+            "psnr": 6.567,
+            "delta_e_mean": 32.0843,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.4946,
+            "edge_f1": 0.761,
+            "changed_pixel_ratio": 0.4946
+          }
+        },
+        {
+          "region_id": "reg_0058",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 310,
+            "y": 372,
+            "width": 17,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 71.4387,
+            "ssim": 0.249425,
+            "psnr": 6.839,
+            "delta_e_mean": 50.2999,
+            "delta_e_p95": 89.7486,
+            "delta_e_max": 89.7486,
+            "perceptual_mismatch_ratio": 0.7904,
+            "edge_f1": 0.6059,
+            "changed_pixel_ratio": 0.7941
+          }
+        },
+        {
+          "region_id": "reg_0074",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 314,
+            "y": 418,
+            "width": 17,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 70.2941,
+            "ssim": 0.082962,
+            "psnr": 7.854,
+            "delta_e_mean": 46.7299,
+            "delta_e_p95": 87.2556,
+            "delta_e_max": 89.2785,
+            "perceptual_mismatch_ratio": 0.7684,
+            "edge_f1": 0.7046,
+            "changed_pixel_ratio": 0.7904
+          }
+        },
+        {
+          "region_id": "reg_0079",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 354,
+            "y": 424,
+            "width": 17,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 66.3317,
+            "ssim": -0.130933,
+            "psnr": 8.195,
+            "delta_e_mean": 49.9243,
+            "delta_e_p95": 88.826,
+            "delta_e_max": 89.3416,
+            "perceptual_mismatch_ratio": 0.7353,
+            "edge_f1": 0.8507,
+            "changed_pixel_ratio": 0.7402
+          }
+        },
+        {
+          "region_id": "reg_0024",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 425,
+            "y": 173,
+            "width": 7,
+            "height": 9
+          },
+          "metrics": {
+            "mae": 66.254,
+            "ssim": 0.296276,
+            "psnr": 8.19,
+            "delta_e_mean": 36.1698,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 109.5521,
+            "perceptual_mismatch_ratio": 0.7619,
+            "edge_f1": 0.8889,
+            "changed_pixel_ratio": 0.7619
+          }
+        }
+      ],
+      "changes_made": [
+        "Matched password addon 40px width, subtitle #212529, Arial fallback, brand sizing"
+      ],
+      "status": "reverted"
+    },
+    {
+      "iteration": 3,
+      "timestamp": "2026-12-07T11:02:20.240936+00:00",
+      "screenshot_path": "demo_reconstruction/work/iter_03.png",
+      "diff_path": "demo_reconstruction\\work\\cmp_03\\pixel_diff.png",
+      "heatmap_path": "demo_reconstruction/work/heatmap_03.png",
+      "metrics": {
+        "mae": 2.3754,
+        "ssim": 0.957986,
+        "psnr": 21.998,
+        "delta_e_mean": 1.3969,
+        "delta_e_p95": 0.0,
+        "delta_e_max": 113.9833,
+        "perceptual_mismatch_ratio": 0.0254,
+        "edge_f1": 0.9178,
+        "changed_pixel_ratio": 0.0255
+      },
+      "mismatches": [
+        {
+          "region_id": "reg_0015",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 396,
+            "y": 100,
+            "width": 8,
+            "height": 20
+          },
+          "metrics": {
+            "mae": 162.4187,
+            "ssim": -0.375267,
+            "psnr": 3.077,
+            "delta_e_mean": 76.4799,
+            "delta_e_p95": 90.816,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 1.0,
+            "edge_f1": 0.9268,
+            "changed_pixel_ratio": 1.0
+          }
+        },
+        {
+          "region_id": "reg_0002",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 396,
+            "y": 91,
+            "width": 8,
+            "height": 7
+          },
+          "metrics": {
+            "mae": 132.2024,
+            "ssim": -0.080662,
+            "psnr": 3.977,
+            "delta_e_mean": 58.8797,
+            "delta_e_p95": 85.7566,
+            "delta_e_max": 91.618,
+            "perceptual_mismatch_ratio": 0.9107,
+            "edge_f1": 0.5625,
+            "changed_pixel_ratio": 0.9107
+          }
+        },
+        {
+          "region_id": "reg_0012",
+          "kind": "region",
+          "bbox": {
+            "x": 380,
+            "y": 104,
+            "width": 7,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 126.9613,
+            "ssim": -0.053259,
+            "psnr": 4.212,
+            "delta_e_mean": 60.2127,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 87.2221,
+            "perceptual_mismatch_ratio": 0.8393,
+            "edge_f1": 0.3341,
+            "changed_pixel_ratio": 0.8393
+          }
+        },
+        {
+          "region_id": "reg_0025",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 433,
+            "y": 173,
+            "width": 6,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 122.8681,
+            "ssim": -0.481734,
+            "psnr": 4.92,
+            "delta_e_mean": 67.1726,
+            "delta_e_p95": 95.603,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 1.0,
+            "edge_f1": 0.878,
+            "changed_pixel_ratio": 1.0
+          }
+        },
+        {
+          "region_id": "reg_0011",
+          "kind": "region",
+          "bbox": {
+            "x": 368,
+            "y": 104,
+            "width": 7,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 117.6071,
+            "ssim": -0.068695,
+            "psnr": 4.613,
+            "delta_e_mean": 56.4948,
+            "delta_e_p95": 86.1775,
+            "delta_e_max": 86.1775,
+            "perceptual_mismatch_ratio": 0.8393,
+            "edge_f1": 0.2222,
+            "changed_pixel_ratio": 0.8393
+          }
+        },
+        {
+          "region_id": "reg_0009",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 314,
+            "y": 94,
+            "width": 24,
+            "height": 26
+          },
+          "metrics": {
+            "mae": 114.5876,
+            "ssim": 0.033102,
+            "psnr": 4.448,
+            "delta_e_mean": 49.7868,
+            "delta_e_p95": 85.6958,
+            "delta_e_max": 106.2006,
+            "perceptual_mismatch_ratio": 0.6843,
+            "edge_f1": 0.2934,
+            "changed_pixel_ratio": 0.6843
+          }
+        },
+        {
+          "region_id": "reg_0024",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 425,
+            "y": 173,
+            "width": 7,
+            "height": 9
+          },
+          "metrics": {
+            "mae": 110.9365,
+            "ssim": -0.354514,
+            "psnr": 5.464,
+            "delta_e_mean": 62.4157,
+            "delta_e_p95": 102.5252,
+            "delta_e_max": 106.1969,
+            "perceptual_mismatch_ratio": 0.9365,
+            "edge_f1": 0.9655,
+            "changed_pixel_ratio": 0.9365
+          }
+        },
+        {
+          "region_id": "reg_0010",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 362,
+            "y": 99,
+            "width": 31,
+            "height": 21
+          },
+          "metrics": {
+            "mae": 108.1423,
+            "ssim": 0.041925,
+            "psnr": 4.934,
+            "delta_e_mean": 50.8988,
+            "delta_e_p95": 85.6834,
+            "delta_e_max": 90.816,
+            "perceptual_mismatch_ratio": 0.7542,
+            "edge_f1": 0.5936,
+            "changed_pixel_ratio": 0.7542
+          }
+        },
+        {
+          "region_id": "reg_0022",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 346,
+            "y": 173,
+            "width": 8,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 100.5521,
+            "ssim": -0.281777,
+            "psnr": 5.925,
+            "delta_e_mean": 57.8113,
+            "delta_e_p95": 95.603,
+            "delta_e_max": 110.4895,
+            "perceptual_mismatch_ratio": 0.9844,
+            "edge_f1": 0.8852,
+            "changed_pixel_ratio": 0.9844
+          }
+        },
+        {
+          "region_id": "reg_0054",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 350,
+            "y": 327,
+            "width": 20,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 97.2972,
+            "ssim": 0.022249,
+            "psnr": 5.825,
+            "delta_e_mean": 51.4748,
+            "delta_e_p95": 94.5796,
+            "delta_e_max": 109.0604,
+            "perceptual_mismatch_ratio": 0.825,
+            "edge_f1": 0.8243,
+            "changed_pixel_ratio": 0.825
+          }
+        },
+        {
+          "region_id": "reg_0013",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 407,
+            "y": 99,
+            "width": 20,
+            "height": 21
+          },
+          "metrics": {
+            "mae": 93.7484,
+            "ssim": 0.080828,
+            "psnr": 5.669,
+            "delta_e_mean": 46.6676,
+            "delta_e_p95": 86.6151,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.7167,
+            "edge_f1": 0.4836,
+            "changed_pixel_ratio": 0.7167
+          }
+        },
+        {
+          "region_id": "reg_0027",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 483,
+            "y": 173,
+            "width": 8,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 90.3542,
+            "ssim": -0.052998,
+            "psnr": 6.553,
+            "delta_e_mean": 50.9708,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 106.9324,
+            "perceptual_mismatch_ratio": 0.9531,
+            "edge_f1": 0.9375,
+            "changed_pixel_ratio": 0.9531
+          }
+        },
+        {
+          "region_id": "reg_0014",
+          "kind": "region",
+          "bbox": {
+            "x": 413,
+            "y": 104,
+            "width": 8,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 87.4661,
+            "ssim": 0.06902,
+            "psnr": 6.028,
+            "delta_e_mean": 44.12,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.7344,
+            "edge_f1": 0.3555,
+            "changed_pixel_ratio": 0.7344
+          }
+        },
+        {
+          "region_id": "reg_0026",
+          "kind": "region",
+          "bbox": {
+            "x": 441,
+            "y": 173,
+            "width": 41,
+            "height": 9
+          },
+          "metrics": {
+            "mae": 87.2764,
+            "ssim": 0.021652,
+            "psnr": 6.56,
+            "delta_e_mean": 45.4485,
+            "delta_e_p95": 86.6151,
+            "delta_e_max": 102.0616,
+            "perceptual_mismatch_ratio": 0.8753,
+            "edge_f1": 0.9585,
+            "changed_pixel_ratio": 0.8753
+          }
+        },
+        {
+          "region_id": "reg_0053",
+          "kind": "button_or_bar",
+          "bbox": {
+            "x": 269,
+            "y": 326,
+            "width": 78,
+            "height": 13
+          },
+          "metrics": {
+            "mae": 87.1295,
+            "ssim": -0.01509,
+            "psnr": 6.157,
+            "delta_e_mean": 44.3001,
+            "delta_e_p95": 89.4167,
+            "delta_e_max": 113.9833,
+            "perceptual_mismatch_ratio": 0.7051,
+            "edge_f1": 0.9012,
+            "changed_pixel_ratio": 0.7051
+          }
+        },
+        {
+          "region_id": "reg_0021",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 321,
+            "y": 173,
+            "width": 17,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 84.402,
+            "ssim": -0.156213,
+            "psnr": 6.756,
+            "delta_e_mean": 46.3124,
+            "delta_e_p95": 95.603,
+            "delta_e_max": 103.9093,
+            "perceptual_mismatch_ratio": 0.799,
+            "edge_f1": 0.9161,
+            "changed_pixel_ratio": 0.799
+          }
+        },
+        {
+          "region_id": "reg_0003",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 338,
+            "y": 92,
+            "width": 20,
+            "height": 29
+          },
+          "metrics": {
+            "mae": 83.9477,
+            "ssim": 0.188228,
+            "psnr": 6.053,
+            "delta_e_mean": 39.0061,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 92.9305,
+            "perceptual_mismatch_ratio": 0.6052,
+            "edge_f1": 0.6981,
+            "changed_pixel_ratio": 0.6052
+          }
+        },
+        {
+          "region_id": "reg_0019",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 374,
+            "y": 171,
+            "width": 20,
+            "height": 11
+          },
+          "metrics": {
+            "mae": 81.1939,
+            "ssim": 0.016669,
+            "psnr": 6.875,
+            "delta_e_mean": 44.652,
+            "delta_e_p95": 102.4852,
+            "delta_e_max": 112.8275,
+            "perceptual_mismatch_ratio": 0.7318,
+            "edge_f1": 1.0,
+            "changed_pixel_ratio": 0.7318
+          }
+        },
+        {
+          "region_id": "reg_0008",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 467,
+            "y": 93,
+            "width": 17,
+            "height": 27
+          },
+          "metrics": {
+            "mae": 78.2593,
+            "ssim": 0.083257,
+            "psnr": 6.373,
+            "delta_e_mean": 33.1202,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 88.7149,
+            "perceptual_mismatch_ratio": 0.5468,
+            "edge_f1": 0.3914,
+            "changed_pixel_ratio": 0.5468
+          }
+        },
+        {
+          "region_id": "reg_0023",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 408,
+            "y": 173,
+            "width": 16,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 78.1944,
+            "ssim": -0.130807,
+            "psnr": 7.068,
+            "delta_e_mean": 43.7957,
+            "delta_e_p95": 91.3287,
+            "delta_e_max": 104.5291,
+            "perceptual_mismatch_ratio": 0.7292,
+            "edge_f1": 0.8836,
+            "changed_pixel_ratio": 0.7292
+          }
+        },
+        {
+          "region_id": "reg_0020",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 395,
+            "y": 171,
+            "width": 10,
+            "height": 11
+          },
+          "metrics": {
+            "mae": 77.8758,
+            "ssim": 0.084351,
+            "psnr": 7.057,
+            "delta_e_mean": 44.6124,
+            "delta_e_p95": 95.3919,
+            "delta_e_max": 102.4426,
+            "perceptual_mismatch_ratio": 0.6909,
+            "edge_f1": 0.988,
+            "changed_pixel_ratio": 0.6909
+          }
+        },
+        {
+          "region_id": "reg_0080",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 379,
+            "y": 424,
+            "width": 8,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 75.7708,
+            "ssim": -0.092518,
+            "psnr": 7.591,
+            "delta_e_mean": 57.0466,
+            "delta_e_p95": 91.9465,
+            "delta_e_max": 91.9465,
+            "perceptual_mismatch_ratio": 0.8125,
+            "edge_f1": 0.8966,
+            "changed_pixel_ratio": 0.8125
+          }
+        },
+        {
+          "region_id": "reg_0007",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 443,
+            "y": 93,
+            "width": 21,
+            "height": 27
+          },
+          "metrics": {
+            "mae": 74.2898,
+            "ssim": 0.046882,
+            "psnr": 6.693,
+            "delta_e_mean": 34.9737,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 90.816,
+            "perceptual_mismatch_ratio": 0.5855,
+            "edge_f1": 0.5459,
+            "changed_pixel_ratio": 0.5855
+          }
+        },
+        {
+          "region_id": "reg_0065",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 387,
+            "y": 378,
+            "width": 7,
+            "height": 9
+          },
+          "metrics": {
+            "mae": 72.8836,
+            "ssim": 0.16393,
+            "psnr": 7.123,
+            "delta_e_mean": 52.8962,
+            "delta_e_p95": 88.7279,
+            "delta_e_max": 89.0574,
+            "perceptual_mismatch_ratio": 0.8413,
+            "edge_f1": 0.9268,
+            "changed_pixel_ratio": 0.8413
+          }
+        },
+        {
+          "region_id": "reg_0074",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 314,
+            "y": 418,
+            "width": 17,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 71.0564,
+            "ssim": 0.038132,
+            "psnr": 7.78,
+            "delta_e_mean": 47.4061,
+            "delta_e_p95": 87.2556,
+            "delta_e_max": 92.2376,
+            "perceptual_mismatch_ratio": 0.7574,
+            "edge_f1": 0.6714,
+            "changed_pixel_ratio": 0.7757
+          }
+        }
+      ],
+      "changes_made": [
+        "Reverted Arial fallback; kept 40px password addon and #212529 subtitle"
+      ],
+      "status": "reverted"
+    },
+    {
+      "iteration": 4,
+      "timestamp": "2026-12-07T11:02:51.518299+00:00",
+      "screenshot_path": "demo_reconstruction/work/iter_04.png",
+      "diff_path": "demo_reconstruction\\work\\cmp_04\\pixel_diff.png",
+      "heatmap_path": "demo_reconstruction/work/heatmap_04.png",
+      "metrics": {
+        "mae": 2.3497,
+        "ssim": 0.958861,
+        "psnr": 22.061,
+        "delta_e_mean": 1.3878,
+        "delta_e_p95": 0.0,
+        "delta_e_max": 113.9833,
+        "perceptual_mismatch_ratio": 0.0253,
+        "edge_f1": 0.9158,
+        "changed_pixel_ratio": 0.0255
+      },
+      "mismatches": [
+        {
+          "region_id": "reg_0015",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 396,
+            "y": 100,
+            "width": 8,
+            "height": 20
+          },
+          "metrics": {
+            "mae": 162.4187,
+            "ssim": -0.375267,
+            "psnr": 3.077,
+            "delta_e_mean": 76.4799,
+            "delta_e_p95": 90.816,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 1.0,
+            "edge_f1": 0.9268,
+            "changed_pixel_ratio": 1.0
+          }
+        },
+        {
+          "region_id": "reg_0002",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 396,
+            "y": 91,
+            "width": 8,
+            "height": 7
+          },
+          "metrics": {
+            "mae": 132.2024,
+            "ssim": -0.080662,
+            "psnr": 3.977,
+            "delta_e_mean": 58.8797,
+            "delta_e_p95": 85.7566,
+            "delta_e_max": 91.618,
+            "perceptual_mismatch_ratio": 0.9107,
+            "edge_f1": 0.5625,
+            "changed_pixel_ratio": 0.9107
+          }
+        },
+        {
+          "region_id": "reg_0012",
+          "kind": "region",
+          "bbox": {
+            "x": 380,
+            "y": 104,
+            "width": 7,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 126.9613,
+            "ssim": -0.053259,
+            "psnr": 4.212,
+            "delta_e_mean": 60.2127,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 87.2221,
+            "perceptual_mismatch_ratio": 0.8393,
+            "edge_f1": 0.3341,
+            "changed_pixel_ratio": 0.8393
+          }
+        },
+        {
+          "region_id": "reg_0027",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 483,
+            "y": 173,
+            "width": 8,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 119.2396,
+            "ssim": -0.378924,
+            "psnr": 5.076,
+            "delta_e_mean": 69.7851,
+            "delta_e_p95": 109.0604,
+            "delta_e_max": 109.0604,
+            "perceptual_mismatch_ratio": 0.9531,
+            "edge_f1": 0.9697,
+            "changed_pixel_ratio": 0.9531
+          }
+        },
+        {
+          "region_id": "reg_0011",
+          "kind": "region",
+          "bbox": {
+            "x": 368,
+            "y": 104,
+            "width": 7,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 117.6071,
+            "ssim": -0.068695,
+            "psnr": 4.613,
+            "delta_e_mean": 56.4948,
+            "delta_e_p95": 86.1775,
+            "delta_e_max": 86.1775,
+            "perceptual_mismatch_ratio": 0.8393,
+            "edge_f1": 0.2222,
+            "changed_pixel_ratio": 0.8393
+          }
+        },
+        {
+          "region_id": "reg_0009",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 314,
+            "y": 94,
+            "width": 24,
+            "height": 26
+          },
+          "metrics": {
+            "mae": 114.5876,
+            "ssim": 0.033102,
+            "psnr": 4.448,
+            "delta_e_mean": 49.7868,
+            "delta_e_p95": 85.6958,
+            "delta_e_max": 106.2006,
+            "perceptual_mismatch_ratio": 0.6843,
+            "edge_f1": 0.2934,
+            "changed_pixel_ratio": 0.6843
+          }
+        },
+        {
+          "region_id": "reg_0010",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 362,
+            "y": 99,
+            "width": 31,
+            "height": 21
+          },
+          "metrics": {
+            "mae": 108.1423,
+            "ssim": 0.041925,
+            "psnr": 4.934,
+            "delta_e_mean": 50.8988,
+            "delta_e_p95": 85.6834,
+            "delta_e_max": 90.816,
+            "perceptual_mismatch_ratio": 0.7542,
+            "edge_f1": 0.5936,
+            "changed_pixel_ratio": 0.7542
+          }
+        },
+        {
+          "region_id": "reg_0022",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 346,
+            "y": 173,
+            "width": 8,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 99.625,
+            "ssim": -0.278454,
+            "psnr": 5.958,
+            "delta_e_mean": 56.9684,
+            "delta_e_p95": 95.603,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.9844,
+            "edge_f1": 0.7636,
+            "changed_pixel_ratio": 0.9844
+          }
+        },
+        {
+          "region_id": "reg_0054",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 350,
+            "y": 327,
+            "width": 20,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 97.2972,
+            "ssim": 0.022249,
+            "psnr": 5.825,
+            "delta_e_mean": 51.4748,
+            "delta_e_p95": 94.5796,
+            "delta_e_max": 109.0604,
+            "perceptual_mismatch_ratio": 0.825,
+            "edge_f1": 0.8243,
+            "changed_pixel_ratio": 0.825
+          }
+        },
+        {
+          "region_id": "reg_0024",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 425,
+            "y": 173,
+            "width": 7,
+            "height": 9
+          },
+          "metrics": {
+            "mae": 95.5873,
+            "ssim": -0.129954,
+            "psnr": 6.407,
+            "delta_e_mean": 53.4881,
+            "delta_e_p95": 86.9346,
+            "delta_e_max": 108.962,
+            "perceptual_mismatch_ratio": 0.9206,
+            "edge_f1": 0.9831,
+            "changed_pixel_ratio": 0.9206
+          }
+        },
+        {
+          "region_id": "reg_0013",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 407,
+            "y": 99,
+            "width": 20,
+            "height": 21
+          },
+          "metrics": {
+            "mae": 93.7484,
+            "ssim": 0.080828,
+            "psnr": 5.669,
+            "delta_e_mean": 46.6676,
+            "delta_e_p95": 86.6151,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.7167,
+            "edge_f1": 0.4836,
+            "changed_pixel_ratio": 0.7167
+          }
+        },
+        {
+          "region_id": "reg_0014",
+          "kind": "region",
+          "bbox": {
+            "x": 413,
+            "y": 104,
+            "width": 8,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 87.4661,
+            "ssim": 0.06902,
+            "psnr": 6.028,
+            "delta_e_mean": 44.12,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.7344,
+            "edge_f1": 0.3555,
+            "changed_pixel_ratio": 0.7344
+          }
+        },
+        {
+          "region_id": "reg_0053",
+          "kind": "button_or_bar",
+          "bbox": {
+            "x": 269,
+            "y": 326,
+            "width": 78,
+            "height": 13
+          },
+          "metrics": {
+            "mae": 87.1295,
+            "ssim": -0.01509,
+            "psnr": 6.157,
+            "delta_e_mean": 44.3001,
+            "delta_e_p95": 89.4167,
+            "delta_e_max": 113.9833,
+            "perceptual_mismatch_ratio": 0.7051,
+            "edge_f1": 0.9012,
+            "changed_pixel_ratio": 0.7051
+          }
+        },
+        {
+          "region_id": "reg_0026",
+          "kind": "region",
+          "bbox": {
+            "x": 441,
+            "y": 173,
+            "width": 41,
+            "height": 9
+          },
+          "metrics": {
+            "mae": 85.6287,
+            "ssim": -0.026607,
+            "psnr": 6.72,
+            "delta_e_mean": 46.2049,
+            "delta_e_p95": 87.4158,
+            "delta_e_max": 102.7457,
+            "perceptual_mismatch_ratio": 0.8347,
+            "edge_f1": 0.945,
+            "changed_pixel_ratio": 0.8347
+          }
+        },
+        {
+          "region_id": "reg_0003",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 338,
+            "y": 92,
+            "width": 20,
+            "height": 29
+          },
+          "metrics": {
+            "mae": 83.9477,
+            "ssim": 0.188228,
+            "psnr": 6.053,
+            "delta_e_mean": 39.0061,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 92.9305,
+            "perceptual_mismatch_ratio": 0.6052,
+            "edge_f1": 0.6981,
+            "changed_pixel_ratio": 0.6052
+          }
+        },
+        {
+          "region_id": "reg_0023",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 408,
+            "y": 173,
+            "width": 16,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 81.526,
+            "ssim": -0.159141,
+            "psnr": 6.879,
+            "delta_e_mean": 44.4433,
+            "delta_e_p95": 92.0268,
+            "delta_e_max": 109.6661,
+            "perceptual_mismatch_ratio": 0.7604,
+            "edge_f1": 0.8835,
+            "changed_pixel_ratio": 0.7604
+          }
+        },
+        {
+          "region_id": "reg_0025",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 433,
+            "y": 173,
+            "width": 6,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 80.1042,
+            "ssim": 0.308303,
+            "psnr": 7.565,
+            "delta_e_mean": 48.8366,
+            "delta_e_p95": 95.603,
+            "delta_e_max": 95.603,
+            "perceptual_mismatch_ratio": 0.8958,
+            "edge_f1": 0.9091,
+            "changed_pixel_ratio": 0.8958
+          }
+        },
+        {
+          "region_id": "reg_0018",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 357,
+            "y": 171,
+            "width": 14,
+            "height": 11
+          },
+          "metrics": {
+            "mae": 80.1039,
+            "ssim": 0.032827,
+            "psnr": 6.954,
+            "delta_e_mean": 44.0285,
+            "delta_e_p95": 85.7615,
+            "delta_e_max": 110.4895,
+            "perceptual_mismatch_ratio": 0.7532,
+            "edge_f1": 1.0,
+            "changed_pixel_ratio": 0.7532
+          }
+        },
+        {
+          "region_id": "reg_0017",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 309,
+            "y": 170,
+            "width": 12,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 79.9676,
+            "ssim": -0.012098,
+            "psnr": 7.128,
+            "delta_e_mean": 43.8113,
+            "delta_e_p95": 95.603,
+            "delta_e_max": 101.774,
+            "perceptual_mismatch_ratio": 0.8056,
+            "edge_f1": 0.9431,
+            "changed_pixel_ratio": 0.8056
+          }
+        },
+        {
+          "region_id": "reg_0008",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 467,
+            "y": 93,
+            "width": 17,
+            "height": 27
+          },
+          "metrics": {
+            "mae": 78.2593,
+            "ssim": 0.083257,
+            "psnr": 6.373,
+            "delta_e_mean": 33.1202,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 88.7149,
+            "perceptual_mismatch_ratio": 0.5468,
+            "edge_f1": 0.3914,
+            "changed_pixel_ratio": 0.5468
+          }
+        },
+        {
+          "region_id": "reg_0080",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 379,
+            "y": 424,
+            "width": 8,
+            "height": 8
+          },
+          "metrics": {
+            "mae": 75.7708,
+            "ssim": -0.092518,
+            "psnr": 7.591,
+            "delta_e_mean": 57.0466,
+            "delta_e_p95": 91.9465,
+            "delta_e_max": 91.9465,
+            "perceptual_mismatch_ratio": 0.8125,
+            "edge_f1": 0.8966,
+            "changed_pixel_ratio": 0.8125
+          }
+        },
+        {
+          "region_id": "reg_0007",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 443,
+            "y": 93,
+            "width": 21,
+            "height": 27
+          },
+          "metrics": {
+            "mae": 74.2898,
+            "ssim": 0.046882,
+            "psnr": 6.693,
+            "delta_e_mean": 34.9737,
+            "delta_e_p95": 85.6709,
+            "delta_e_max": 90.816,
+            "perceptual_mismatch_ratio": 0.5855,
+            "edge_f1": 0.5459,
+            "changed_pixel_ratio": 0.5855
+          }
+        },
+        {
+          "region_id": "reg_0065",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 387,
+            "y": 378,
+            "width": 7,
+            "height": 9
+          },
+          "metrics": {
+            "mae": 72.8836,
+            "ssim": 0.16393,
+            "psnr": 7.123,
+            "delta_e_mean": 52.8962,
+            "delta_e_p95": 88.7279,
+            "delta_e_max": 89.0574,
+            "perceptual_mismatch_ratio": 0.8413,
+            "edge_f1": 0.9268,
+            "changed_pixel_ratio": 0.8413
+          }
+        },
+        {
+          "region_id": "reg_0074",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 314,
+            "y": 418,
+            "width": 17,
+            "height": 16
+          },
+          "metrics": {
+            "mae": 71.0564,
+            "ssim": 0.038132,
+            "psnr": 7.78,
+            "delta_e_mean": 47.4061,
+            "delta_e_p95": 87.2556,
+            "delta_e_max": 92.2376,
+            "perceptual_mismatch_ratio": 0.7574,
+            "edge_f1": 0.6714,
+            "changed_pixel_ratio": 0.7757
+          }
+        },
+        {
+          "region_id": "reg_0004",
+          "kind": "icon_or_badge",
+          "bbox": {
+            "x": 344,
+            "y": 104,
+            "width": 9,
+            "height": 12
+          },
+          "metrics": {
+            "mae": 68.9105,
+            "ssim": 0.33754,
+            "psnr": 7.522,
+            "delta_e_mean": 37.3536,
+            "delta_e_p95": 85.9826,
+            "delta_e_max": 87.2221,
+            "perceptual_mismatch_ratio": 0.7037,
+            "edge_f1": 0.9032,
+            "changed_pixel_ratio": 0.7037
+          }
+        }
+      ],
+      "changes_made": [
+        "Restored 16px subtitle at top 164px while keeping #212529 colour and 40px password addon"
+      ],
+      "status": "unchanged"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pixelforge.local/schemas/reconstruction.schema.json",
+  "title": "PixelForge Reconstruction & Iteration Plan",
+  "description": "Schema for reconstruction component mapping, iteration history, and fidelity validation.",
+  "type": "object",
+  "required": ["schema_version", "project", "reference", "components", "iterations"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "project": {
+      "type": "object",
+      "required": ["framework", "entry_url", "output_dir"],
+      "properties": {
+        "framework": { "type": "string" },
+        "entry_url": { "type": ["string", "null"] },
+        "output_dir": { "type": "string" }
+      }
+    },
+    "reference": {
+      "type": "object",
+      "required": ["path", "width", "height"],
+      "properties": {
+        "path": { "type": "string" },
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["element_id", "component_name", "file_path", "positioning", "bbox"],
+        "properties": {
+          "element_id": { "type": "string" },
+          "component_name": { "type": "string" },
+          "file_path": { "type": "string" },
+          "positioning": { "type": "string", "enum": ["absolute", "relative", "fixed", "flex", "grid"] },
+          "bbox": {
+            "type": "object",
+            "required": ["x", "y", "width", "height"],
+            "properties": {
+              "x": { "type": "integer", "minimum": 0 },
+              "y": { "type": "integer", "minimum": 0 },
+              "width": { "type": "integer", "minimum": 1 },
+              "height": { "type": "integer", "minimum": 1 }
+            }
+          }
+        }
+      }
+    },
+    "iterations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["iteration", "timestamp", "screenshot_path", "metrics", "status"],
+        "properties": {
+          "iteration": { "type": "integer", "minimum": 1 },
+          "timestamp": { "type": "string" },
+          "screenshot_path": { "type": "string" },
+          "diff_path": { "type": ["string", "null"] },
+          "heatmap_path": { "type": ["string", "null"] },
+          "metrics": {
+            "type": "object",
+            "required": ["mae", "ssim", "psnr", "delta_e_mean"],
+            "properties": {
+              "mae": { "type": "number", "minimum": 0.0 },
+              "ssim": { "type": "number", "minimum": -1.0, "maximum": 1.0 },
+              "psnr": { "type": "number" },
+              "delta_e_mean": { "type": "number", "minimum": 0.0 }
+            }
+          },
+          "mismatches": { "type": "array", "items": { "type": "object" } },
+          "changes_made": { "type": "array", "items": { "type": "string" } },
+          "status": { "type": "string", "enum": ["baseline", "improved", "regressed", "unchanged", "reverted"] }
+        }
+      }
+    }
+  }
+}

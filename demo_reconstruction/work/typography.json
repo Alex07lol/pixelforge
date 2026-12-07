@@ -1,0 +1,538 @@
+{
+  "schema_version": "1.0.0",
+  "ocr_engine": "rapidocr_onnxruntime",
+  "canvas": {
+    "width": 800,
+    "height": 600
+  },
+  "text_elements": [
+    {
+      "id": "text_001",
+      "text": "AdminLTE",
+      "ocr_confidence": 1.0,
+      "bbox": {
+        "x": 315,
+        "y": 90,
+        "width": 172,
+        "height": 33
+      },
+      "estimated_font_size_px": 26,
+      "estimated_line_height_px": 33,
+      "color_hex": "#000000",
+      "background_hex": "#FFFFFF",
+      "font_candidates": [
+        {
+          "font": "ARIALNB",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+          "score": 0.6924
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.6869
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.685
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.6831
+        },
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.6794
+        }
+      ],
+      "best_candidate": {
+        "font": "ARIALNB",
+        "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+        "score": 0.6924
+      },
+      "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+    },
+    {
+      "id": "text_002",
+      "text": "Sign in to start your session",
+      "ocr_confidence": 0.976,
+      "bbox": {
+        "x": 308,
+        "y": 167,
+        "width": 186,
+        "height": 19
+      },
+      "estimated_font_size_px": 15,
+      "estimated_line_height_px": 19,
+      "color_hex": "#58626B",
+      "background_hex": "#FFFFFF",
+      "font_candidates": [
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.8997
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.8761
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.8273
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.8255
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.8185
+        }
+      ],
+      "best_candidate": {
+        "font": "arial",
+        "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+        "score": 0.8997
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_003",
+      "text": "Email",
+      "ocr_confidence": 0.999,
+      "bbox": {
+        "x": 251,
+        "y": 217,
+        "width": 43,
+        "height": 20
+      },
+      "estimated_font_size_px": 16,
+      "estimated_line_height_px": 20,
+      "color_hex": "#A7ADB2",
+      "background_hex": "#FFFFFF",
+      "font_candidates": [
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.8435
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.8385
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.8366
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.836
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.8346
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAB",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+        "score": 0.8435
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_004",
+      "text": "Password",
+      "ocr_confidence": 0.999,
+      "bbox": {
+        "x": 252,
+        "y": 271,
+        "width": 68,
+        "height": 20
+      },
+      "estimated_font_size_px": 16,
+      "estimated_line_height_px": 20,
+      "color_hex": "#A7B0B0",
+      "background_hex": "#FFFFFF",
+      "font_candidates": [
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.8329
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.8286
+        },
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.8201
+        },
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.8161
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.815
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+        "score": 0.8329
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_005",
+      "text": "Remember Me",
+      "ocr_confidence": 0.986,
+      "bbox": {
+        "x": 268,
+        "y": 324,
+        "width": 105,
+        "height": 18
+      },
+      "estimated_font_size_px": 14,
+      "estimated_line_height_px": 18,
+      "color_hex": "#212529",
+      "background_hex": "#FFFFFF",
+      "font_candidates": [
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7793
+        },
+        {
+          "font": "AGENCYB",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYB.TTF",
+          "score": 0.7786
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.7774
+        },
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.7731
+        },
+        {
+          "font": "ARIALNB",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+          "score": 0.7692
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUABI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+        "score": 0.7793
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_006",
+      "text": " Sign In",
+      "ocr_confidence": 0.918,
+      "bbox": {
+        "x": 486,
+        "y": 324,
+        "width": 53,
+        "height": 23
+      },
+      "estimated_font_size_px": 18,
+      "estimated_line_height_px": 23,
+      "color_hex": "#D7DEFF",
+      "background_hex": "#007BFF",
+      "font_candidates": [
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.8141
+        },
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.8127
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.8119
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.8104
+        },
+        {
+          "font": "ARIALNB",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+          "score": 0.7916
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+        "score": 0.8141
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_007",
+      "text": "f",
+      "ocr_confidence": 0.894,
+      "bbox": {
+        "x": 315,
+        "y": 375,
+        "width": 11,
+        "height": 11
+      },
+      "estimated_font_size_px": 9,
+      "estimated_line_height_px": 11,
+      "color_hex": "#007BFF",
+      "background_hex": "#FFFCFF",
+      "font_candidates": [
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.7256
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7194
+        },
+        {
+          "font": "ALGER",
+          "path": "C:\\WINDOWS\\Fonts\\ALGER.TTF",
+          "score": 0.7125
+        },
+        {
+          "font": "arialbi",
+          "path": "C:\\WINDOWS\\Fonts\\arialbi.ttf",
+          "score": 0.7056
+        },
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.6997
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUABI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+        "score": 0.7256
+      },
+      "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+    },
+    {
+      "id": "text_008",
+      "text": "Sign in using Facebook",
+      "ocr_confidence": 0.988,
+      "bbox": {
+        "x": 326,
+        "y": 373,
+        "width": 166,
+        "height": 18
+      },
+      "estimated_font_size_px": 14,
+      "estimated_line_height_px": 18,
+      "color_hex": "#E7EEFF",
+      "background_hex": "#007BFF",
+      "font_candidates": [
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.7861
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.7793
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.7711
+        },
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.7705
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.7622
+        }
+      ],
+      "best_candidate": {
+        "font": "arial",
+        "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+        "score": 0.7861
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_009",
+      "text": "Sign in using Google+",
+      "ocr_confidence": 0.983,
+      "bbox": {
+        "x": 339,
+        "y": 417,
+        "width": 148,
+        "height": 22
+      },
+      "estimated_font_size_px": 17,
+      "estimated_line_height_px": 22,
+      "color_hex": "#F9DFE1",
+      "background_hex": "#DC3545",
+      "font_candidates": [
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.8209
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.8059
+        },
+        {
+          "font": "ARIALNB",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+          "score": 0.8026
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.8011
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.7972
+        }
+      ],
+      "best_candidate": {
+        "font": "ARIALN",
+        "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+        "score": 0.8209
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_010",
+      "text": "I forgot my password",
+      "ocr_confidence": 0.978,
+      "bbox": {
+        "x": 237,
+        "y": 463,
+        "width": 145,
+        "height": 24
+      },
+      "estimated_font_size_px": 19,
+      "estimated_line_height_px": 24,
+      "color_hex": "#67A4FF",
+      "background_hex": "#FFFFFF",
+      "font_candidates": [
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.8298
+        },
+        {
+          "font": "ARIALN",
+          "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+          "score": 0.8169
+        },
+        {
+          "font": "AGENCYR",
+          "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+          "score": 0.8163
+        },
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.8115
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.8091
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUAI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+        "score": 0.8298
+      },
+      "uncertainty_note": "High-confidence local font match."
+    },
+    {
+      "id": "text_011",
+      "text": "Register a new membership",
+      "ocr_confidence": 0.992,
+      "bbox": {
+        "x": 239,
+        "y": 493,
+        "width": 187,
+        "height": 19
+      },
+      "estimated_font_size_px": 15,
+      "estimated_line_height_px": 19,
+      "color_hex": "#3F93FF",
+      "background_hex": "#FFFFFF",
+      "font_candidates": [
+        {
+          "font": "ANTQUABI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+          "score": 0.8301
+        },
+        {
+          "font": "ANTQUAI",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+          "score": 0.8239
+        },
+        {
+          "font": "ANTQUAB",
+          "path": "C:\\WINDOWS\\Fonts\\ANTQUAB.TTF",
+          "score": 0.809
+        },
+        {
+          "font": "arial",
+          "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+          "score": 0.802
+        },
+        {
+          "font": "ariali",
+          "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+          "score": 0.8014
+        }
+      ],
+      "best_candidate": {
+        "font": "ANTQUABI",
+        "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+        "score": 0.8301
+      },
+      "uncertainty_note": "High-confidence local font match."
+    }
+  ]
+}

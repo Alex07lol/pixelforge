@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Launcher UI Reconstruction</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      min-height: 100vh;
+      background: #0B0C0E;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+    }
+    button {
+      font-family: inherit;
+      background: none;
+      border: none;
+      color: inherit;
+      cursor: pointer;
+    }
+    button:focus-visible, a:focus-visible {
+      outline: 2px solid #E5484D;
+      outline-offset: 2px;
+    }
+    #canvas {
+      position: relative;
+      width: 1371px;
+      height: 867px;
+      background: #121317;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .hero-bg {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1371px;
+      height: 290px;
+      background:
+        linear-gradient(180deg, rgba(18, 19, 23, 0.0) 68%, #121317 100%),
+        url("work/assets/hero_bg.png") no-repeat 0 0 / 1371px 290px;
+      pointer-events: none;
+    }
+    .top-btn {
+      position: absolute;
+      height: 56px;
+      background: rgba(14, 18, 22, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #D2D6DA;
+      transition: background 140ms ease, border-color 140ms ease, transform 80ms ease;
+    }
+    .top-btn:hover {
+      background: rgba(28, 34, 42, 0.85);
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+    .top-btn:active { transform: scale(0.97); }
+    .btn-friends { left: 30px; top: 22px; width: 56px; }
+    .btn-user {
+      left: 100px;
+      top: 22px;
+      width: 188px;
+      justify-content: flex-start;
+      padding: 0 14px;
+      gap: 11px;
+    }
+    .btn-user img {
+      width: 30px;
+      height: 30px;
+      border-radius: 4px;
+      image-rendering: pixelated;
+    }
+    .btn-user span {
+      font-size: 16px;
+      font-weight: 500;
+      color: #EAECEF;
+      letter-spacing: -0.1px;
+    }
+    .nav-item {
+      position: absolute;
+      top: 40px;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      color: #B9BFC6;
+      text-decoration: none;
+      transition: color 140ms ease;
+    }
+    .nav-item:hover { color: #FFFFFF; }
+    .nav-item.active { color: #FFFFFF; font-weight: 700; }
+    .nav-home { left: 432px; }
+    .nav-servers { left: 528px; }
+    .nav-settings { left: 750px; }
+    .nav-about { left: 878px; }
+    .cb-logo-btn {
+      position: absolute;
+      left: 650px;
+      top: 16px;
+      width: 71px;
+      height: 67px;
+      display: block;
+      transition: transform 140ms ease;
+    }
+    .cb-logo-btn:hover { transform: scale(1.05); }
+    .cb-logo-btn img { width: 100%; height: 100%; display: block; }
+
+    .btn-min { left: 1220px; top: 22px; width: 56px; }
+    .btn-close { left: 1290px; top: 21px; width: 57px; height: 57px; }
+    .btn-close:hover {
+      background: rgba(220, 53, 69, 0.35);
+      border-color: rgba(220, 53, 69, 0.65);
+      color: #FFFFFF;
+    }
+
+    .btn-connecting-wrap {
+      position: absolute;
+      left: 437px;
+      top: 117px;
+      width: 498px;
+      height: 107px;
+      border-radius: 10px;
+      border: 2px solid rgba(255, 255, 255, 0.42);
+      background: linear-gradient(180deg, rgba(165, 171, 178, 0.45) 0%, rgba(112, 117, 125, 0.5) 100%);
+      box-shadow: 0 0 28px rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      transition: border-color 150ms ease, box-shadow 150ms ease, transform 80ms ease;
+    }
+    .btn-connecting-wrap:hover {
+      border-color: rgba(255, 255, 255, 0.65);
+      box-shadow: 0 0 34px rgba(255, 255, 255, 0.24);
+    }
+    .btn-connecting-wrap.ready {
+      background: linear-gradient(180deg, rgba(46, 160, 67, 0.72) 0%, rgba(30, 120, 48, 0.82) 100%);
+      border-color: rgba(110, 231, 135, 0.75);
+      box-shadow: 0 0 32px rgba(46, 160, 67, 0.35);
+    }
+    .btn-connecting-wrap.launching {
+      background: linear-gradient(180deg, rgba(217, 56, 67, 0.72) 0%, rgba(155, 32, 42, 0.82) 100%);
+      border-color: rgba(255, 120, 130, 0.75);
+    }
+    .btn-main-action {
+      flex: 1;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      color: #FFFFFF;
+      font-size: 27px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding-left: 36px;
+    }
+    .btn-version-toggle {
+      width: 56px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      transition: background 140ms ease;
+    }
+    .btn-version-toggle:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .spinning { animation: spin 1.2s linear infinite; }
+
+    .panel {
+      position: absolute;
+      background: #18191E;
+      border: 1px solid #2A2C33;
+      border-radius: 8px;
+    }
+    .launch-bar {
+      left: 26px;
+      top: 293px;
+      width: 960px;
+      height: 75px;
+      display: flex;
+      align-items: center;
+      padding: 0 22px;
+      justify-content: space-between;
+    }
+    .launch-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #D4D7DC;
+      font-size: 16.5px;
+      font-weight: 500;
+    }
+    .btn-launch-settings {
+      width: 34px;
+      height: 34px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 140ms ease, transform 200ms ease;
+    }
+    .btn-launch-settings:hover {
+      background: rgba(255, 255, 255, 0.08);
+      transform: rotate(30deg);
+    }
+
+    .news-card {
+      left: 26px;
+      top: 381px;
+      width: 960px;
+      height: 369px;
+      overflow: hidden;
+      background: url("work/assets/news_bg.png") no-repeat 0 0 / 960px 369px;
+      cursor: pointer;
+      text-align: left;
+      transition: border-color 150ms ease;
+    }
+    .news-card:hover { border-color: rgba(255, 255, 255, 0.25); }
+    .news-title {
+      position: absolute;
+      left: 31px;
+      top: 29px;
+      font-size: 25px;
+      font-weight: 700;
+      color: #FFF9F4;
+      letter-spacing: -0.2px;
+    }
+    .news-date {
+      position: absolute;
+      right: 17px;
+      top: 18px;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: #C7CCCF;
+      letter-spacing: 0.2px;
+    }
+    .news-body {
+      position: absolute;
+      left: 30px;
+      top: 76px;
+      color: #D2CFC9;
+      font-size: 16.5px;
+      line-height: 46px;
+    }
+    .news-author {
+      position: absolute;
+      left: 31px;
+      bottom: 43px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #D8D5D0;
+      font-size: 15.5px;
+    }
+    .news-author img {
+      width: 28px;
+      height: 28px;
+      border-radius: 3px;
+      image-rendering: pixelated;
+    }
+
+    .friends-panel {
+      left: 998px;
+      top: 293px;
+      width: 347px;
+      height: 457px;
+      padding: 15px 18px;
+    }
+    .friends-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #D8DCE0;
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .friends-empty {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #77797F;
+      font-size: 15.5px;
+    }
+    .friend-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid #25272E;
+      margin-bottom: 8px;
+      color: #E2E5EA;
+      font-size: 14.5px;
+    }
+    .friend-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #2EA043;
+      margin-right: 8px;
+    }
+
+    .footer {
+      position: absolute;
+      left: 0;
+      top: 814px;
+      width: 1371px;
+      height: 53px;
+      background: #111216;
+      border-top: 1px solid #1C1E24;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px;
+    }
+    .footer-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #5C5E63;
+      font-size: 15px;
+      font-weight: 500;
+    }
+    .footer-right {
+      color: #53555A;
+      font-size: 15.5px;
+    }
+
+    /* Interactive Popovers & Sub-Views (hidden by default so idle render is 100% faithful) */
+    .hidden { display: none !important; }
+    .popover {
+      position: absolute;
+      background: #1B1D24;
+      border: 1px solid #323640;
+      border-radius: 8px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+      z-index: 40;
+      padding: 8px;
+      color: #E6E8EC;
+      font-size: 14px;
+    }
+    .popover-item {
+      width: 100%;
+      text-align: left;
+      padding: 9px 12px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #D8DCE2;
+    }
+    .popover-item:hover { background: rgba(255, 255, 255, 0.08); color: #FFFFFF; }
+    .popover-item.selected { background: rgba(229, 72, 77, 0.22); color: #FFFFFF; }
+
+    .subview-overlay {
+      position: absolute;
+      left: 26px;
+      top: 293px;
+      width: 1319px;
+      height: 457px;
+      background: #18191E;
+      border: 1px solid #2A2C33;
+      border-radius: 8px;
+      z-index: 30;
+      padding: 24px 28px;
+      color: #E6E8EC;
+    }
+    .subview-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #262830;
+      margin-bottom: 18px;
+    }
+    .subview-header h2 { font-size: 20px; font-weight: 700; }
+    .btn-pill {
+      padding: 7px 14px;
+      border-radius: 6px;
+      background: #252832;
+      border: 1px solid #353946;
+      color: #E6E8EC;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    .btn-pill:hover { background: #303442; }
+    .btn-pill.primary { background: #D93843; border-color: #E5484D; color: #FFFFFF; }
+    .server-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      border-radius: 8px;
+      background: #131418;
+      border: 1px solid #25272E;
+      margin-bottom: 10px;
+    }
+    .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      border-bottom: 1px solid #22242B;
+    }
+    .modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(8, 9, 12, 0.72);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 60;
+    }
+    .modal-box {
+      width: 520px;
+      background: #1A1C22;
+      border: 1px solid #323640;
+      border-radius: 10px;
+      padding: 24px;
+      color: #EAECEF;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+    }
+    .toast {
+      position: absolute;
+      bottom: 68px;
+      right: 26px;
+      background: #1E2028;
+      border: 1px solid #383C48;
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      z-index: 70;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas">
+    <div class="hero-bg"></div>
+
+    <button type="button" class="top-btn btn-friends" id="btnFriends" title="Toggle Friends List">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+        <circle cx="9" cy="7" r="4"/>
+        <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+      </svg>
+    </button>
+
+    <button type="button" class="top-btn btn-user" id="btnUser" title="Account Options">
+      <img src="work/assets/user_avatar.png" alt="avatar" />
+      <span id="userDisplay">skibbidigooner</span>
+    </button>
+
+    <button type="button" class="nav-item nav-home active" data-tab="home">HOME</button>
+    <button type="button" class="nav-item nav-servers" data-tab="servers">SERVERS</button>
+    <button type="button" class="cb-logo-btn" id="btnLogo" title="Return to Home">
+      <img src="work/assets/cb_logo.png" alt="CB Logo" />
+    </button>
+    <button type="button" class="nav-item nav-settings" data-tab="settings">SETTINGS</button>
+    <button type="button" class="nav-item nav-about" data-tab="about">ABOUT</button>
+
+    <button type="button" class="top-btn btn-min" id="btnMin" title="Minimize">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="5" y1="12" x2="19" y2="12"/>
+      </svg>
+    </button>
+    <button type="button" class="top-btn btn-close" id="btnClose" title="Close">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="6" y1="6" x2="18" y2="18"/>
+        <line x1="18" y1="6" x2="6" y2="18"/>
+      </svg>
+    </button>
+
+    <div class="btn-connecting-wrap" id="mainCtaWrap">
+      <button type="button" class="btn-main-action" id="btnMainAction">
+        <svg id="ctaSpinner" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <circle cx="12" cy="3" r="2" opacity="1"/>
+          <circle cx="18.36" cy="5.64" r="2" opacity="0.85"/>
+          <circle cx="21" cy="12" r="2" opacity="0.7"/>
+          <circle cx="18.36" cy="18.36" r="2" opacity="0.55"/>
+          <circle cx="12" cy="21" r="2" opacity="0.4"/>
+          <circle cx="5.64" cy="18.36" r="2" opacity="0.28"/>
+          <circle cx="3" cy="12" r="2" opacity="0.18"/>
+          <circle cx="5.64" cy="5.64" r="2" opacity="0.1"/>
+        </svg>
+        <span id="ctaLabel">CONNECTING</span>
+      </button>
+      <button type="button" class="btn-version-toggle" id="btnVersionToggle" title="Select Version">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="panel launch-bar">
+      <div class="launch-left">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9BA0A8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+          <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+          <line x1="12" y1="22.08" x2="12" y2="12"/>
+        </svg>
+        <span id="launchStatusText">Launch game to view details.</span>
+      </div>
+      <button type="button" class="btn-launch-settings" id="btnLaunchSettings" title="Launch Settings">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D2D6DC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3"/>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+        </svg>
+      </button>
+    </div>
+
+    <button type="button" class="panel news-card" id="btnNewsCard" title="Read Release Notes">
+      <div class="news-title">Launcher v2026.10</div>
+      <div class="news-date">23 OCT 2026</div>
+      <div class="news-body">
+        <div>Welcome to launcher v2026.10!</div>
+        <div>This update includes a few bug &amp; visual fixes.</div>
+        <div>Please visit our website for the full list of changes and improvements in this release.</div>
+      </div>
+      <div class="news-author">
+        <img src="work/assets/author_avatar.png" alt="ShonP40" />
+        <span>Posted by <b>ShonP40</b></span>
+      </div>
+    </button>
+
+    <div class="panel friends-panel">
+      <div class="friends-header">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D8DCE0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+        <span>Online Friends</span>
+      </div>
+      <div class="friends-empty" id="friendsEmpty">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#77797F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M16 16s-1.5-2-4-2-4 2-4 2"/>
+          <line x1="9" y1="9" x2="9.01" y2="9"/>
+          <line x1="15" y1="9" x2="15.01" y2="9"/>
+        </svg>
+        <span>Nobody is currently online.</span>
+      </div>
+      <div id="friendsMockList" class="hidden">
+        <div class="friend-row"><span><span class="friend-dot"></span>ShonP40</span><span style="color:#8B909A">In Lobby</span></div>
+        <div class="friend-row"><span><span class="friend-dot"></span>PixelForgeDev</span><span style="color:#8B909A">1.8.9 PvP</span></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="footer-left">
+        <img src="work/assets/cb_footer_logo.png" width="32" height="22" alt="CB" />
+        <span>2026.11.0</span>
+      </div>
+      <div class="footer-right">Not affiliated with Mojang Studios or CheatBreaker, LLC.</div>
+    </div>
+
+    <!-- Popovers & Sub-Views -->
+    <div id="userPopover" class="popover hidden" style="left: 100px; top: 84px; width: 210px;">
+      <button type="button" class="popover-item selected" data-account="skibbidigooner"><span>skibbidigooner</span><span>Active</span></button>
+      <button type="button" class="popover-item" data-account="ShonP40"><span>ShonP40</span><span>Switch</span></button>
+      <button type="button" class="popover-item" id="btnCopyUser"><span>Copy Username</span><span>📋</span></button>
+    </div>
+
+    <div id="versionPopover" class="popover hidden" style="left: 695px; top: 230px; width: 240px;">
+      <button type="button" class="popover-item selected" data-ver="1.8.9"><span>Minecraft 1.8.9</span><span>Selected</span></button>
+      <button type="button" class="popover-item" data-ver="1.12.2"><span>Minecraft 1.12.2</span><span>Select</span></button>
+      <button type="button" class="popover-item" data-ver="1.20.4"><span>Minecraft 1.20.4</span><span>Select</span></button>
+    </div>
+
+    <div id="subviewServers" class="subview-overlay hidden">
+      <div class="subview-header">
+        <h2>Featured Servers</h2>
+        <button type="button" class="btn-pill" data-close-subview>Back to Home</button>
+      </div>
+      <div class="server-row">
+        <div><strong>Minemen Club</strong><div style="color:#8E94A0;font-size:13px">na.minemen.club &bull; 1,420 online</div></div>
+        <button type="button" class="btn-pill primary" data-join="na.minemen.club">Connect</button>
+      </div>
+      <div class="server-row">
+        <div><strong>Hypixel Network</strong><div style="color:#8E94A0;font-size:13px">mc.hypixel.net &bull; 38,210 online</div></div>
+        <button type="button" class="btn-pill primary" data-join="mc.hypixel.net">Connect</button>
+      </div>
+      <div class="server-row">
+        <div><strong>Lunar Network</strong><div style="color:#8E94A0;font-size:13px">lunar.gg &bull; 940 online</div></div>
+        <button type="button" class="btn-pill primary" data-join="lunar.gg">Connect</button>
+      </div>
+    </div>
+
+    <div id="subviewSettings" class="subview-overlay hidden">
+      <div class="subview-header">
+        <h2>Launcher Settings</h2>
+        <button type="button" class="btn-pill" data-close-subview>Back to Home</button>
+      </div>
+      <div class="setting-row">
+        <div><strong>Allocated Memory (RAM)</strong><div style="color:#8E94A0;font-size:13px">JVM heap size for Minecraft</div></div>
+        <div style="display:flex;align-items:center;gap:12px">
+          <input type="range" id="ramSlider" min="2" max="16" value="4" />
+          <span id="ramValue" style="min-width:48px;text-align:right">4 GB</span>
+        </div>
+      </div>
+      <div class="setting-row">
+        <div><strong>Close Launcher on Game Start</strong><div style="color:#8E94A0;font-size:13px">Hide window once client initializes</div></div>
+        <input type="checkbox" id="chkCloseOnLaunch" checked style="width:18px;height:18px;cursor:pointer" />
+      </div>
+    </div>
+
+    <div id="subviewAbout" class="subview-overlay hidden">
+      <div class="subview-header">
+        <h2>About Launcher</h2>
+        <button type="button" class="btn-pill" data-close-subview>Back to Home</button>
+      </div>
+      <p style="line-height:1.7;color:#C5C9D1">
+        <strong>Version:</strong> 2026.11.0 (Release 2026.10)<br/>
+        <strong>Build:</strong> PixelForge Interactive Reconstruction<br/>
+        <strong>Notice:</strong> Not affiliated with Mojang Studios or CheatBreaker, LLC.
+      </p>
+    </div>
+
+    <div id="modalBackdrop" class="modal-backdrop hidden">
+      <div class="modal-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+          <h3 id="modalTitle" style="font-size:19px">Launcher v2026.10 Release Notes</h3>
+          <button type="button" class="btn-pill" id="btnCloseModal">Close</button>
+        </div>
+        <div id="modalBody" style="color:#C5C9D1;font-size:14.5px;line-height:1.65">
+          &bull; Fixed minor visual alignment on the launch status bar.<br/>
+          &bull; Improved connection handshake feedback and version switching.<br/>
+          &bull; Updated social/friends panel responsiveness.
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+  </div>
+
+  <script>
+    (function () {
+      const toastEl = document.getElementById("toast");
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.remove("hidden");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.add("hidden"), 2400);
+      }
+
+      // Navigation tabs
+      const navBtns = document.querySelectorAll(".nav-item");
+      const subviews = {
+        servers: document.getElementById("subviewServers"),
+        settings: document.getElementById("subviewSettings"),
+        about: document.getElementById("subviewAbout"),
+      };
+      function setTab(tab) {
+        navBtns.forEach((b) => b.classList.toggle("active", b.dataset.tab === tab));
+        Object.entries(subviews).forEach(([k, el]) => el.classList.toggle("hidden", k !== tab));
+      }
+      navBtns.forEach((b) => b.addEventListener("click", () => setTab(b.dataset.tab)));
+      document.getElementById("btnLogo").addEventListener("click", () => setTab("home"));
+      document.getElementById("btnLaunchSettings").addEventListener("click", () => setTab("settings"));
+      document.querySelectorAll("[data-close-subview]").forEach((b) =>
+        b.addEventListener("click", () => setTab("home"))
+      );
+
+      // Main CTA button state cycle: CONNECTING -> READY (LAUNCH 1.8.9) -> LAUNCHING
+      let selectedVer = "1.8.9";
+      let ctaState = "connecting"; // connecting | ready | launching
+      const wrap = document.getElementById("mainCtaWrap");
+      const label = document.getElementById("ctaLabel");
+      const spinner = document.getElementById("ctaSpinner");
+      const statusText = document.getElementById("launchStatusText");
+
+      document.getElementById("btnMainAction").addEventListener("click", () => {
+        if (ctaState === "connecting") {
+          ctaState = "ready";
+          wrap.classList.add("ready");
+          wrap.classList.remove("launching");
+          spinner.classList.remove("spinning");
+          label.textContent = "LAUNCH " + selectedVer;
+          statusText.textContent = "Connected! Ready to launch Minecraft " + selectedVer + ".";
+          showToast("Connected to launch servers");
+        } else if (ctaState === "ready") {
+          ctaState = "launching";
+          wrap.classList.remove("ready");
+          wrap.classList.add("launching");
+          spinner.classList.add("spinning");
+          label.textContent = "LAUNCHING...";
+          statusText.textContent = "Starting Minecraft " + selectedVer + " (" + document.getElementById("ramValue").textContent + ")...";
+          showToast("Launching Minecraft " + selectedVer);
+        } else {
+          ctaState = "connecting";
+          wrap.classList.remove("ready", "launching");
+          spinner.classList.remove("spinning");
+          label.textContent = "CONNECTING";
+          statusText.textContent = "Launch game to view details.";
+        }
+      });
+
+      // Popovers
+      const userPopover = document.getElementById("userPopover");
+      const verPopover = document.getElementById("versionPopover");
+      document.getElementById("btnUser").addEventListener("click", (e) => {
+        e.stopPropagation();
+        verPopover.classList.add("hidden");
+        userPopover.classList.toggle("hidden");
+      });
+      document.getElementById("btnVersionToggle").addEventListener("click", (e) => {
+        e.stopPropagation();
+        userPopover.classList.add("hidden");
+        verPopover.classList.toggle("hidden");
+      });
+      document.addEventListener("click", () => {
+        userPopover.classList.add("hidden");
+        verPopover.classList.add("hidden");
+      });
+
+      userPopover.querySelectorAll("[data-account]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.getElementById("userDisplay").textContent = btn.dataset.account;
+          userPopover.querySelectorAll("[data-account]").forEach((b) => {
+            b.classList.toggle("selected", b === btn);
+            b.lastElementChild.textContent = b === btn ? "Active" : "Switch";
+          });
+          showToast("Switched account to " + btn.dataset.account);
+        });
+      });
+      document.getElementById("btnCopyUser").addEventListener("click", () => {
+        const u = document.getElementById("userDisplay").textContent;
+        navigator.clipboard?.writeText(u).catch(() => {});
+        showToast("Copied username: " + u);
+      });
+
+      verPopover.querySelectorAll("[data-ver]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          selectedVer = btn.dataset.ver;
+          verPopover.querySelectorAll("[data-ver]").forEach((b) => {
+            b.classList.toggle("selected", b === btn);
+            b.lastElementChild.textContent = b === btn ? "Selected" : "Select";
+          });
+          if (ctaState === "ready") label.textContent = "LAUNCH " + selectedVer;
+          showToast("Selected profile: Minecraft " + selectedVer);
+        });
+      });
+
+      // Friends toggle
+      let showMockFriends = false;
+      document.getElementById("btnFriends").addEventListener("click", () => {
+        showMockFriends = !showMockFriends;
+        document.getElementById("friendsEmpty").classList.toggle("hidden", showMockFriends);
+        document.getElementById("friendsMockList").classList.toggle("hidden", !showMockFriends);
+        showToast(showMockFriends ? "Showing 2 online friends" : "Friends list refreshed");
+      });
+
+      // Server connect buttons
+      document.querySelectorAll("[data-join]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setTab("home");
+          statusText.textContent = "Queuing connection to " + btn.dataset.join + "...";
+          showToast("Connecting to " + btn.dataset.join);
+        });
+      });
+
+      // Settings RAM slider
+      const ramSlider = document.getElementById("ramSlider");
+      ramSlider.addEventListener("input", () => {
+        document.getElementById("ramValue").textContent = ramSlider.value + " GB";
+      });
+
+      // News modal
+      const modal = document.getElementById("modalBackdrop");
+      document.getElementById("btnNewsCard").addEventListener("click", () => {
+        document.getElementById("modalTitle").textContent = "Launcher v2026.10 Release Notes";
+        modal.classList.remove("hidden");
+      });
+      document.getElementById("btnCloseModal").addEventListener("click", () => modal.classList.add("hidden"));
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) modal.classList.add("hidden");
+      });
+
+      // Window controls
+      document.getElementById("btnMin").addEventListener("click", () => showToast("Launcher minimized"));
+      document.getElementById("btnClose").addEventListener("click", () => showToast("Close requested"));
+    })();
+  </script>
+</body>
+</html>

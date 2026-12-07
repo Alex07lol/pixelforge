@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AdminLTE Login Reconstruction</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 800px;
+      height: 600px;
+      overflow: hidden;
+      background: #E9ECEF;
+      font-family: "Source Sans Pro", "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    #canvas {
+      position: relative;
+      width: 800px;
+      height: 600px;
+      background: #E9ECEF;
+    }
+    .card {
+      position: absolute;
+      left: 220px;
+      top: 67px;
+      width: 360px;
+      height: 466px;
+      background: #FFFFFF;
+      border-top: 3px solid #007BFF;
+      border-radius: 4px;
+      box-shadow: 0 0 1px rgba(0, 0, 0, 0.125), 0 1px 3px rgba(0, 0, 0, 0.2);
+    }
+    .brand {
+      position: absolute;
+      left: 220px;
+      top: 85px;
+      width: 360px;
+      text-align: center;
+      font-size: 33.6px;
+      line-height: 40px;
+      color: #212529;
+      letter-spacing: -0.3px;
+    }
+    .brand b { font-weight: 700; }
+    .brand span { font-weight: 300; }
+    .divider {
+      position: absolute;
+      left: 220px;
+      top: 142px;
+      width: 360px;
+      height: 1px;
+      background: #DFDFDF;
+    }
+    .subtitle {
+      position: absolute;
+      left: 220px;
+      top: 164px;
+      width: 360px;
+      text-align: center;
+      font-size: 16px;
+      color: #212529;
+    }
+    .input-group {
+      position: absolute;
+      left: 240px;
+      width: 320px;
+      height: 38px;
+      border: 1px solid #CED4DA;
+      border-radius: 4px;
+      display: flex;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .input-group.email { top: 207px; }
+    .input-group.password { top: 261px; }
+    .input-text {
+      flex: 1;
+      padding: 0 12px;
+      line-height: 36px;
+      font-size: 16px;
+      color: #939BA2;
+    }
+    .input-addon {
+      width: 42px;
+      height: 36px;
+      background: #E9ECEF;
+      border-left: 1px solid #CED4DA;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .input-group.password .input-addon {
+      width: 40px;
+    }
+    .checkbox {
+      position: absolute;
+      left: 240px;
+      top: 321px;
+      width: 22px;
+      height: 22px;
+      border: 1px solid #B4BDC6;
+      background: #FFFFFF;
+    }
+    .remember-label {
+      position: absolute;
+      left: 270px;
+      top: 323px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #212529;
+    }
+    .btn-signin {
+      position: absolute;
+      left: 463px;
+      top: 315px;
+      width: 97px;
+      height: 38px;
+      background: #007BFF;
+      border: 1px solid #007BFF;
+      border-radius: 4px;
+      color: #FFFFFF;
+      font-size: 16px;
+      line-height: 36px;
+      text-align: center;
+    }
+    .btn-social {
+      position: absolute;
+      left: 240px;
+      width: 320px;
+      height: 38px;
+      border-radius: 4px;
+      color: #FFFFFF;
+      font-size: 16px;
+      line-height: 38px;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+    }
+    .btn-fb { top: 361px; background: #007BFF; }
+    .btn-gp { top: 407px; background: #DC3545; }
+    .social-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .btn-fb .social-badge { color: #007BFF; }
+    .btn-gp .social-badge { color: #DC3545; font-size: 9px; }
+    .link {
+      position: absolute;
+      left: 240px;
+      font-size: 16px;
+      color: #007BFF;
+      text-decoration: none;
+    }
+    .link-forgot { top: 463px; }
+    .link-register { top: 493px; }
+  </style>
+</head>
+<body>
+  <div id="canvas">
+    <div class="card"></div>
+    <div class="brand"><b>Admin</b><span>LTE</span></div>
+    <div class="divider"></div>
+    <div class="subtitle">Sign in to start your session</div>
+
+    <div class="input-group email">
+      <div class="input-text">Email</div>
+      <div class="input-addon">
+        <img src="work/assets/reg_0106.png" width="18" height="12" alt="email" />
+      </div>
+    </div>
+
+    <div class="input-group password">
+      <div class="input-text">Password</div>
+      <div class="input-addon">
+        <img src="work/assets/reg_0107.png" width="16" height="16" alt="password" />
+      </div>
+    </div>
+
+    <div class="checkbox"></div>
+    <div class="remember-label">Remember Me</div>
+    <div class="btn-signin">Sign In</div>
+
+    <div class="btn-social btn-fb">
+      <span class="social-badge">f</span>
+      <span>Sign in using Facebook</span>
+    </div>
+    <div class="btn-social btn-gp">
+      <span class="social-badge">G+</span>
+      <span>Sign in using Google+</span>
+    </div>
+
+    <a class="link link-forgot" href="#">I forgot my password</a>
+    <a class="link link-register" href="#">Register a new membership</a>
+  </div>
+</body>
+</html>

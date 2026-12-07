@@ -1,0 +1,5947 @@
+{
+  "schema_version": "1.0.0",
+  "canvas": {
+    "width": 800,
+    "height": 600
+  },
+  "elements": [
+    {
+      "id": "reg_0002",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 396,
+        "y": 91,
+        "width": 8,
+        "height": 7
+      },
+      "z_order": 2,
+      "confidence": 0.925,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0002.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#212529",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#43504A"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0002.png"
+      }
+    },
+    {
+      "id": "reg_0004",
+      "parent_id": "reg_0003",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 344,
+        "y": 104,
+        "width": 9,
+        "height": 12
+      },
+      "z_order": 4,
+      "confidence": 0.935,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0004.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          33,
+          37,
+          41,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#5F6872"
+        },
+        "border_radius": {
+          "top_left": 2,
+          "top_right": 1,
+          "bottom_right": 1,
+          "bottom_left": 1
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0004.png"
+      }
+    },
+    {
+      "id": "reg_0003",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 338,
+        "y": 92,
+        "width": 20,
+        "height": 29
+      },
+      "z_order": 3,
+      "confidence": 0.888,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0003.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#212529",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 7,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 5,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 5
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0003.png"
+      }
+    },
+    {
+      "id": "reg_0006",
+      "parent_id": "reg_0005",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 443,
+        "y": 93,
+        "width": 5,
+        "height": 4
+      },
+      "z_order": 5,
+      "confidence": 0.958,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0006.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#212529",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0006.png"
+      }
+    },
+    {
+      "id": "reg_0005",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 431,
+        "y": 93,
+        "width": 17,
+        "height": 27
+      },
+      "z_order": 4,
+      "confidence": 0.813,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0005.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0005.png"
+      }
+    },
+    {
+      "id": "reg_0007",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 443,
+        "y": 93,
+        "width": 21,
+        "height": 27
+      },
+      "z_order": 5,
+      "confidence": 0.807,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0007.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#EAEAEA"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 6,
+          "bottom_left": 1
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0007.png"
+      }
+    },
+    {
+      "id": "reg_0008",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 467,
+        "y": 93,
+        "width": 17,
+        "height": 27
+      },
+      "z_order": 6,
+      "confidence": 0.86,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0008.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#EAEAEA"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0008.png"
+      }
+    },
+    {
+      "id": "reg_0009",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 314,
+        "y": 94,
+        "width": 24,
+        "height": 26
+      },
+      "z_order": 7,
+      "confidence": 0.869,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0009.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#214029"
+        },
+        "border_radius": {
+          "top_left": 6,
+          "top_right": 7,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0009.png"
+      }
+    },
+    {
+      "id": "reg_0011",
+      "parent_id": "reg_0010",
+      "kind": "region",
+      "bbox": {
+        "x": 368,
+        "y": 104,
+        "width": 7,
+        "height": 16
+      },
+      "z_order": 9,
+      "confidence": 0.959,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0011.png",
+      "visual": {
+        "fill_type": "mixed",
+        "background_rgba": [
+          33,
+          37,
+          41,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#282F3A"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0012",
+      "parent_id": "reg_0010",
+      "kind": "region",
+      "bbox": {
+        "x": 380,
+        "y": 104,
+        "width": 7,
+        "height": 16
+      },
+      "z_order": 10,
+      "confidence": 0.959,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0012.png",
+      "visual": {
+        "fill_type": "mixed",
+        "background_rgba": [
+          33,
+          37,
+          41,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#2B3636"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0010",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 362,
+        "y": 99,
+        "width": 31,
+        "height": 21
+      },
+      "z_order": 8,
+      "confidence": 0.908,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0010.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#212529",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 4,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0010.png"
+      }
+    },
+    {
+      "id": "reg_0014",
+      "parent_id": "reg_0013",
+      "kind": "region",
+      "bbox": {
+        "x": 413,
+        "y": 104,
+        "width": 8,
+        "height": 16
+      },
+      "z_order": 10,
+      "confidence": 0.956,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0014.png",
+      "visual": {
+        "fill_type": "mixed",
+        "background_rgba": [
+          33,
+          37,
+          41,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#3C363C"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0013",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 407,
+        "y": 99,
+        "width": 20,
+        "height": 21
+      },
+      "z_order": 9,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0013.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#212529",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#FFFFFC"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 4,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0013.png"
+      }
+    },
+    {
+      "id": "reg_0015",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 396,
+        "y": 100,
+        "width": 8,
+        "height": 20
+      },
+      "z_order": 10,
+      "confidence": 0.97,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0015.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          255,
+          255,
+          228,
+          255
+        ],
+        "background_hex": "#212529",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#3C4043"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 273.3,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                192,
+                255,
+                255
+              ],
+              "hex": "#C0FFFF"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                33,
+                37,
+                114
+              ],
+              "hex": "#212572"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                33,
+                37,
+                41
+              ],
+              "hex": "#212529"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                33,
+                37,
+                41
+              ],
+              "hex": "#212529"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                33,
+                37,
+                41
+              ],
+              "hex": "#212529"
+            },
+            {
+              "position": 0.611,
+              "rgb": [
+                33,
+                37,
+                41
+              ],
+              "hex": "#212529"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                33,
+                37,
+                41
+              ],
+              "hex": "#212529"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                157,
+                77,
+                41
+              ],
+              "hex": "#9D4D29"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                228
+              ],
+              "hex": "#FFFFE4"
+            }
+          ],
+          "css": "linear-gradient(273.3deg, #C0FFFF 0%, #212572 17%, #212529 28%, #212529 39%, #212529 50%, #212529 61%, #212529 72%, #9D4D29 83%, #FFFFE4 100%)",
+          "fit_mae": 10.225,
+          "fit_delta_e": 5.349
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0015.png"
+      }
+    },
+    {
+      "id": "reg_0016",
+      "parent_id": "reg_0001",
+      "kind": "separator",
+      "bbox": {
+        "x": 220,
+        "y": 142,
+        "width": 360,
+        "height": 1
+      },
+      "z_order": 11,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0016.png",
+      "visual": {
+        "fill_type": "solid",
+        "background_rgba": [
+          223,
+          223,
+          223,
+          255
+        ],
+        "background_hex": "#DFDFDF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0017",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 309,
+        "y": 170,
+        "width": 12,
+        "height": 12
+      },
+      "z_order": 12,
+      "confidence": 0.859,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0017.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#AEB4CC"
+        },
+        "border_radius": {
+          "top_left": 1,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 1
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0017.png"
+      }
+    },
+    {
+      "id": "reg_0018",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 357,
+        "y": 171,
+        "width": 14,
+        "height": 11
+      },
+      "z_order": 13,
+      "confidence": 0.868,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0018.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 2,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 2,
+          "bottom_right": 1,
+          "bottom_left": 2
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0018.png"
+      }
+    },
+    {
+      "id": "reg_0019",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 374,
+        "y": 171,
+        "width": 20,
+        "height": 11
+      },
+      "z_order": 14,
+      "confidence": 0.863,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0019.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 2,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 2,
+          "top_right": 2,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0019.png"
+      }
+    },
+    {
+      "id": "reg_0020",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 395,
+        "y": 171,
+        "width": 10,
+        "height": 11
+      },
+      "z_order": 15,
+      "confidence": 0.856,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0020.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 2,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 1,
+          "top_right": 1,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0020.png"
+      }
+    },
+    {
+      "id": "reg_0021",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 321,
+        "y": 173,
+        "width": 17,
+        "height": 12
+      },
+      "z_order": 16,
+      "confidence": 0.876,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0021.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#4E4468"
+        },
+        "border_radius": {
+          "top_left": 1,
+          "top_right": 0,
+          "bottom_right": 3,
+          "bottom_left": 1
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0021.png"
+      }
+    },
+    {
+      "id": "reg_0022",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 346,
+        "y": 173,
+        "width": 8,
+        "height": 8
+      },
+      "z_order": 17,
+      "confidence": 0.919,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0022.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          227,
+          168,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#625457"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0022.png"
+      }
+    },
+    {
+      "id": "reg_0023",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 408,
+        "y": 173,
+        "width": 16,
+        "height": 12
+      },
+      "z_order": 18,
+      "confidence": 0.857,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0023.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          192,
+          125,
+          74,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#D2E6BC"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 3,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0023.png"
+      }
+    },
+    {
+      "id": "reg_0024",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 425,
+        "y": 173,
+        "width": 7,
+        "height": 9
+      },
+      "z_order": 19,
+      "confidence": 0.899,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0024.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          227,
+          166,
+          101,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0024.png"
+      }
+    },
+    {
+      "id": "reg_0025",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 433,
+        "y": 173,
+        "width": 6,
+        "height": 8
+      },
+      "z_order": 20,
+      "confidence": 0.881,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0025.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          228,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#A47D51"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0025.png"
+      }
+    },
+    {
+      "id": "reg_0026",
+      "parent_id": "reg_0001",
+      "kind": "region",
+      "bbox": {
+        "x": 441,
+        "y": 173,
+        "width": 41,
+        "height": 9
+      },
+      "z_order": 21,
+      "confidence": 0.888,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0026.png",
+      "visual": {
+        "fill_type": "mixed",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#7E9CAE"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 1,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0027",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 483,
+        "y": 173,
+        "width": 8,
+        "height": 8
+      },
+      "z_order": 22,
+      "confidence": 0.915,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0027.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          200,
+          134,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#544D5E"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0027.png"
+      }
+    },
+    {
+      "id": "reg_0028",
+      "parent_id": "reg_0001",
+      "kind": "separator",
+      "bbox": {
+        "x": 240,
+        "y": 207,
+        "width": 3,
+        "height": 38
+      },
+      "z_order": 23,
+      "confidence": 0.812,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0028.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 90.0,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                206,
+                212,
+                218
+              ],
+              "hex": "#CED4DA"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(90.0deg, #CED4DA 0%, #FFFFFF 50%, #FFFFFF 100%)",
+          "fit_mae": 3.895,
+          "fit_delta_e": 1.446
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0029",
+      "parent_id": "reg_0001",
+      "kind": "separator",
+      "bbox": {
+        "x": 243,
+        "y": 207,
+        "width": 314,
+        "height": 1
+      },
+      "z_order": 24,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0029.png",
+      "visual": {
+        "fill_type": "solid",
+        "background_rgba": [
+          214,
+          219,
+          224,
+          255
+        ],
+        "background_hex": "#D6DBE0",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0031",
+      "parent_id": "reg_0030",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 530,
+        "y": 220,
+        "width": 18,
+        "height": 12
+      },
+      "z_order": 26,
+      "confidence": 0.963,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0031.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          233,
+          236,
+          234,
+          255
+        ],
+        "background_hex": "#495057",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0031.png"
+      }
+    },
+    {
+      "id": "reg_0030",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 518,
+        "y": 207,
+        "width": 42,
+        "height": 38
+      },
+      "z_order": 25,
+      "confidence": 0.957,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0030.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          209,
+          215,
+          221,
+          255
+        ],
+        "background_hex": "#E9ECEF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#CED4DA"
+        },
+        "border_radius": {
+          "top_left": 11,
+          "top_right": 1,
+          "bottom_right": 1,
+          "bottom_left": 11
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 89.5,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                233,
+                236,
+                239
+              ],
+              "hex": "#E9ECEF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                233,
+                236,
+                239
+              ],
+              "hex": "#E9ECEF"
+            }
+          ],
+          "css": "linear-gradient(89.5deg, #E9ECEF 0%, #E9ECEF 100%)",
+          "fit_mae": 18.963,
+          "fit_delta_e": 7.658
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0030.png"
+      }
+    },
+    {
+      "id": "reg_0032",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 287,
+        "y": 220,
+        "width": 4,
+        "height": 13
+      },
+      "z_order": 26,
+      "confidence": 0.893,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0032.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          255,
+          255,
+          246,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 93.2,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                255,
+                255,
+                228
+              ],
+              "hex": "#FFFFE4"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                190,
+                167,
+                162
+              ],
+              "hex": "#BEA7A2"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                190,
+                167,
+                162
+              ],
+              "hex": "#BEA7A2"
+            },
+            {
+              "position": 0.611,
+              "rgb": [
+                160,
+                195,
+                228
+              ],
+              "hex": "#A0C3E4"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                160,
+                195,
+                228
+              ],
+              "hex": "#A0C3E4"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(93.2deg, #FFFFE4 0%, #BEA7A2 28%, #BEA7A2 39%, #A0C3E4 61%, #A0C3E4 72%, #FFFFFF 100%)",
+          "fit_mae": 9.224,
+          "fit_delta_e": 4.847
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0032.png"
+      }
+    },
+    {
+      "id": "reg_0033",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 254,
+        "y": 221,
+        "width": 7,
+        "height": 11
+      },
+      "z_order": 27,
+      "confidence": 0.892,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0033.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          241,
+          217,
+          191,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 2,
+          "color_hex": "#B1B7B6"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0033.png"
+      }
+    },
+    {
+      "id": "reg_0034",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 262,
+        "y": 224,
+        "width": 12,
+        "height": 8
+      },
+      "z_order": 28,
+      "confidence": 0.923,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0034.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          236,
+          199,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#AFA7B0"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0034.png"
+      }
+    },
+    {
+      "id": "reg_0035",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 275,
+        "y": 224,
+        "width": 11,
+        "height": 9
+      },
+      "z_order": 29,
+      "confidence": 0.912,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0035.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          252,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#AAB0BA"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0035.png"
+      }
+    },
+    {
+      "id": "reg_0036",
+      "parent_id": "reg_0001",
+      "kind": "separator",
+      "bbox": {
+        "x": 243,
+        "y": 244,
+        "width": 314,
+        "height": 1
+      },
+      "z_order": 30,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0036.png",
+      "visual": {
+        "fill_type": "solid",
+        "background_rgba": [
+          214,
+          219,
+          224,
+          255
+        ],
+        "background_hex": "#D6DBE0",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0037",
+      "parent_id": "reg_0001",
+      "kind": "separator",
+      "bbox": {
+        "x": 240,
+        "y": 261,
+        "width": 3,
+        "height": 38
+      },
+      "z_order": 31,
+      "confidence": 0.812,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0037.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 90.0,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                206,
+                212,
+                218
+              ],
+              "hex": "#CED4DA"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(90.0deg, #CED4DA 0%, #FFFFFF 50%, #FFFFFF 100%)",
+          "fit_mae": 3.895,
+          "fit_delta_e": 1.446
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0038",
+      "parent_id": "reg_0001",
+      "kind": "separator",
+      "bbox": {
+        "x": 243,
+        "y": 261,
+        "width": 314,
+        "height": 1
+      },
+      "z_order": 32,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0038.png",
+      "visual": {
+        "fill_type": "solid",
+        "background_rgba": [
+          214,
+          219,
+          224,
+          255
+        ],
+        "background_hex": "#D6DBE0",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0040",
+      "parent_id": "reg_0039",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 532,
+        "y": 272,
+        "width": 16,
+        "height": 16
+      },
+      "z_order": 34,
+      "confidence": 0.915,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0040.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          233,
+          236,
+          239,
+          255
+        ],
+        "background_hex": "#495057",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#8F9999"
+        },
+        "border_radius": {
+          "top_left": 4,
+          "top_right": 4,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0040.png"
+      }
+    },
+    {
+      "id": "reg_0039",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 520,
+        "y": 261,
+        "width": 40,
+        "height": 38
+      },
+      "z_order": 33,
+      "confidence": 0.957,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0039.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          209,
+          215,
+          221,
+          255
+        ],
+        "background_hex": "#E9ECEF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#CED4DA"
+        },
+        "border_radius": {
+          "top_left": 11,
+          "top_right": 1,
+          "bottom_right": 1,
+          "bottom_left": 11
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 355.3,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                233,
+                236,
+                239
+              ],
+              "hex": "#E9ECEF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                233,
+                236,
+                239
+              ],
+              "hex": "#E9ECEF"
+            }
+          ],
+          "css": "linear-gradient(355.3deg, #E9ECEF 0%, #E9ECEF 100%)",
+          "fit_mae": 19.18,
+          "fit_delta_e": 7.778
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0039.png"
+      }
+    },
+    {
+      "id": "reg_0041",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 304,
+        "y": 274,
+        "width": 13,
+        "height": 13
+      },
+      "z_order": 34,
+      "confidence": 0.853,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0041.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 3,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0041.png"
+      }
+    },
+    {
+      "id": "reg_0042",
+      "parent_id": "reg_0001",
+      "kind": "region",
+      "bbox": {
+        "x": 254,
+        "y": 275,
+        "width": 49,
+        "height": 12
+      },
+      "z_order": 35,
+      "confidence": 0.854,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0042.png",
+      "visual": {
+        "fill_type": "mixed",
+        "background_rgba": [
+          241,
+          217,
+          191,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 3,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 3,
+          "bottom_right": 2,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0043",
+      "parent_id": "reg_0001",
+      "kind": "separator",
+      "bbox": {
+        "x": 243,
+        "y": 298,
+        "width": 314,
+        "height": 1
+      },
+      "z_order": 36,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0043.png",
+      "visual": {
+        "fill_type": "solid",
+        "background_rgba": [
+          214,
+          219,
+          224,
+          255
+        ],
+        "background_hex": "#D6DBE0",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0045",
+      "parent_id": "reg_0044",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 463,
+        "y": 315,
+        "width": 4,
+        "height": 4
+      },
+      "z_order": 38,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0045.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 315.1,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                12,
+                129,
+                255
+              ],
+              "hex": "#0C81FF"
+            },
+            {
+              "position": 0.611,
+              "rgb": [
+                102,
+                175,
+                255
+              ],
+              "hex": "#66AFFF"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                65,
+                156,
+                255
+              ],
+              "hex": "#419CFF"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                229,
+                241,
+                255
+              ],
+              "hex": "#E5F1FF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(315.1deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #66AFFF 61%, #419CFF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+          "fit_mae": 4.417,
+          "fit_delta_e": 3.369
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0045.png"
+      }
+    },
+    {
+      "id": "reg_0046",
+      "parent_id": "reg_0044",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 556,
+        "y": 315,
+        "width": 4,
+        "height": 4
+      },
+      "z_order": 39,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0046.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          24,
+          135,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 44.5,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                12,
+                129,
+                255
+              ],
+              "hex": "#0C81FF"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                102,
+                175,
+                255
+              ],
+              "hex": "#66AFFF"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                229,
+                241,
+                255
+              ],
+              "hex": "#E5F1FF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(44.5deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #66AFFF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+          "fit_mae": 4.375,
+          "fit_delta_e": 3.366
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0046.png"
+      }
+    },
+    {
+      "id": "reg_0047",
+      "parent_id": "reg_0044",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 489,
+        "y": 329,
+        "width": 12,
+        "height": 12
+      },
+      "z_order": 40,
+      "confidence": 0.862,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0047.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          0,
+          123,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#AFCBFF"
+        },
+        "border_radius": {
+          "top_left": 1,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 1
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0047.png"
+      }
+    },
+    {
+      "id": "reg_0048",
+      "parent_id": "reg_0044",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 502,
+        "y": 332,
+        "width": 16,
+        "height": 12
+      },
+      "z_order": 41,
+      "confidence": 0.887,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0048.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          0,
+          123,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#D7F2FF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 3,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0048.png"
+      }
+    },
+    {
+      "id": "reg_0049",
+      "parent_id": "reg_0044",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 527,
+        "y": 332,
+        "width": 7,
+        "height": 8
+      },
+      "z_order": 42,
+      "confidence": 0.894,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0049.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          183,
+          238,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#DFEEFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0049.png"
+      }
+    },
+    {
+      "id": "reg_0050",
+      "parent_id": "reg_0044",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 463,
+        "y": 349,
+        "width": 4,
+        "height": 4
+      },
+      "z_order": 43,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0050.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          23,
+          135,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 224.8,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                12,
+                129,
+                255
+              ],
+              "hex": "#0C81FF"
+            },
+            {
+              "position": 0.611,
+              "rgb": [
+                98,
+                173,
+                255
+              ],
+              "hex": "#62ADFF"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                58,
+                153,
+                255
+              ],
+              "hex": "#3A99FF"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                229,
+                241,
+                255
+              ],
+              "hex": "#E5F1FF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(224.8deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #62ADFF 61%, #3A99FF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+          "fit_mae": 4.646,
+          "fit_delta_e": 3.519
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0050.png"
+      }
+    },
+    {
+      "id": "reg_0051",
+      "parent_id": "reg_0044",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 556,
+        "y": 349,
+        "width": 4,
+        "height": 4
+      },
+      "z_order": 44,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0051.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          0,
+          123,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 135.1,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                12,
+                129,
+                255
+              ],
+              "hex": "#0C81FF"
+            },
+            {
+              "position": 0.611,
+              "rgb": [
+                96,
+                173,
+                255
+              ],
+              "hex": "#60ADFF"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                56,
+                152,
+                255
+              ],
+              "hex": "#3898FF"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                229,
+                241,
+                255
+              ],
+              "hex": "#E5F1FF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(135.1deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #60ADFF 61%, #3898FF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+          "fit_mae": 4.583,
+          "fit_delta_e": 3.529
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0051.png"
+      }
+    },
+    {
+      "id": "reg_0044",
+      "parent_id": "reg_0001",
+      "kind": "button_or_bar",
+      "bbox": {
+        "x": 463,
+        "y": 315,
+        "width": 97,
+        "height": 38
+      },
+      "z_order": 37,
+      "confidence": 0.967,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0044.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": "#D7DEFF",
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 195.6,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            }
+          ],
+          "css": "linear-gradient(195.6deg, #007BFF 0%, #007BFF 100%)",
+          "fit_mae": 6.92,
+          "fit_delta_e": 5.079
+        },
+        "typography": {
+          "id": "text_006",
+          "text": " Sign In",
+          "ocr_confidence": 0.918,
+          "bbox": {
+            "x": 486,
+            "y": 324,
+            "width": 53,
+            "height": 23
+          },
+          "estimated_font_size_px": 18,
+          "estimated_line_height_px": 23,
+          "color_hex": "#D7DEFF",
+          "background_hex": "#007BFF",
+          "font_candidates": [
+            {
+              "font": "ANTQUAI",
+              "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+              "score": 0.8141
+            },
+            {
+              "font": "ARIALN",
+              "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+              "score": 0.8127
+            },
+            {
+              "font": "AGENCYR",
+              "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+              "score": 0.8119
+            },
+            {
+              "font": "ANTQUABI",
+              "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+              "score": 0.8104
+            },
+            {
+              "font": "ARIALNB",
+              "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+              "score": 0.7916
+            }
+          ],
+          "best_candidate": {
+            "font": "ANTQUAI",
+            "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+            "score": 0.8141
+          },
+          "uncertainty_note": "High-confidence local font match."
+        },
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0052",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 240,
+        "y": 321,
+        "width": 22,
+        "height": 22
+      },
+      "z_order": 38,
+      "confidence": 0.763,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0052.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          211,
+          207,
+          200,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#D3CFC8"
+        },
+        "border_radius": {
+          "top_left": 6,
+          "top_right": 6,
+          "bottom_right": 6,
+          "bottom_left": 6
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 177.5,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(177.5deg, #FFFFFF 0%, #FFFFFF 100%)",
+          "fit_mae": 8.504,
+          "fit_delta_e": 3.004
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0052.png"
+      }
+    },
+    {
+      "id": "reg_0053",
+      "parent_id": "reg_0001",
+      "kind": "button_or_bar",
+      "bbox": {
+        "x": 269,
+        "y": 326,
+        "width": 78,
+        "height": 13
+      },
+      "z_order": 39,
+      "confidence": 0.867,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0053.png",
+      "visual": {
+        "fill_type": "mixed",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 3,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 1,
+          "top_right": 3,
+          "bottom_right": 3,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0054",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 350,
+        "y": 327,
+        "width": 20,
+        "height": 12
+      },
+      "z_order": 40,
+      "confidence": 0.906,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0054.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          234,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 2,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 3,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0054.png"
+      }
+    },
+    {
+      "id": "reg_0056",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 240,
+        "y": 361,
+        "width": 4,
+        "height": 4
+      },
+      "z_order": 42,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0056.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 315.1,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                12,
+                129,
+                255
+              ],
+              "hex": "#0C81FF"
+            },
+            {
+              "position": 0.611,
+              "rgb": [
+                102,
+                175,
+                255
+              ],
+              "hex": "#66AFFF"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                65,
+                156,
+                255
+              ],
+              "hex": "#419CFF"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                229,
+                241,
+                255
+              ],
+              "hex": "#E5F1FF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(315.1deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #66AFFF 61%, #419CFF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+          "fit_mae": 4.417,
+          "fit_delta_e": 3.369
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0056.png"
+      }
+    },
+    {
+      "id": "reg_0057",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 556,
+        "y": 361,
+        "width": 4,
+        "height": 4
+      },
+      "z_order": 43,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0057.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          24,
+          135,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 44.5,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                12,
+                129,
+                255
+              ],
+              "hex": "#0C81FF"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                102,
+                175,
+                255
+              ],
+              "hex": "#66AFFF"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                229,
+                241,
+                255
+              ],
+              "hex": "#E5F1FF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(44.5deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #66AFFF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+          "fit_mae": 4.375,
+          "fit_delta_e": 3.366
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0057.png"
+      }
+    },
+    {
+      "id": "reg_0058",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 310,
+        "y": 372,
+        "width": 17,
+        "height": 16
+      },
+      "z_order": 44,
+      "confidence": 0.907,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0058.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          0,
+          123,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": "#007BFF",
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 4,
+          "top_right": 4,
+          "bottom_right": 4,
+          "bottom_left": 4
+        },
+        "gradient": null,
+        "typography": {
+          "id": "text_007",
+          "text": "f",
+          "ocr_confidence": 0.894,
+          "bbox": {
+            "x": 315,
+            "y": 375,
+            "width": 11,
+            "height": 11
+          },
+          "estimated_font_size_px": 9,
+          "estimated_line_height_px": 11,
+          "color_hex": "#007BFF",
+          "background_hex": "#FFFCFF",
+          "font_candidates": [
+            {
+              "font": "ANTQUABI",
+              "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+              "score": 0.7256
+            },
+            {
+              "font": "ANTQUAI",
+              "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+              "score": 0.7194
+            },
+            {
+              "font": "ALGER",
+              "path": "C:\\WINDOWS\\Fonts\\ALGER.TTF",
+              "score": 0.7125
+            },
+            {
+              "font": "arialbi",
+              "path": "C:\\WINDOWS\\Fonts\\arialbi.ttf",
+              "score": 0.7056
+            },
+            {
+              "font": "ARIALN",
+              "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+              "score": 0.6997
+            }
+          ],
+          "best_candidate": {
+            "font": "ANTQUABI",
+            "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+            "score": 0.7256
+          },
+          "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+        },
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0058.png"
+      }
+    },
+    {
+      "id": "reg_0059",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 441,
+        "y": 374,
+        "width": 23,
+        "height": 13
+      },
+      "z_order": 45,
+      "confidence": 0.852,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0059.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          0,
+          123,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 3,
+          "color_hex": "#007BFF"
+        },
+        "border_radius": {
+          "top_left": 3,
+          "top_right": 3,
+          "bottom_right": 1,
+          "bottom_left": 2
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0059.png"
+      }
+    },
+    {
+      "id": "reg_0060",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 483,
+        "y": 374,
+        "width": 7,
+        "height": 12
+      },
+      "z_order": 46,
+      "confidence": 0.866,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0060.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          111,
+          201,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 3,
+          "color_hex": "#007BFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0060.png"
+      }
+    },
+    {
+      "id": "reg_0061",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 338,
+        "y": 375,
+        "width": 8,
+        "height": 12
+      },
+      "z_order": 47,
+      "confidence": 0.884,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0061.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          0,
+          123,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#CFE0FF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0061.png"
+      }
+    },
+    {
+      "id": "reg_0062",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 426,
+        "y": 375,
+        "width": 14,
+        "height": 12
+      },
+      "z_order": 48,
+      "confidence": 0.87,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0062.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          0,
+          168,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 2,
+          "color_hex": "#D7E2FF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 2,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0062.png"
+      }
+    },
+    {
+      "id": "reg_0063",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 350,
+        "y": 378,
+        "width": 16,
+        "height": 12
+      },
+      "z_order": 49,
+      "confidence": 0.868,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0063.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          0,
+          123,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#EBEAFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 3,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0063.png"
+      }
+    },
+    {
+      "id": "reg_0064",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 375,
+        "y": 378,
+        "width": 7,
+        "height": 8
+      },
+      "z_order": 50,
+      "confidence": 0.894,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0064.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          151,
+          230,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#E7EAFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0064.png"
+      }
+    },
+    {
+      "id": "reg_0065",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 387,
+        "y": 378,
+        "width": 7,
+        "height": 9
+      },
+      "z_order": 51,
+      "confidence": 0.883,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0065.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          183,
+          238,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0065.png"
+      }
+    },
+    {
+      "id": "reg_0066",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 395,
+        "y": 378,
+        "width": 6,
+        "height": 9
+      },
+      "z_order": 52,
+      "confidence": 0.901,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0066.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          0,
+          139,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#F7FFFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0066.png"
+      }
+    },
+    {
+      "id": "reg_0067",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 406,
+        "y": 378,
+        "width": 17,
+        "height": 12
+      },
+      "z_order": 53,
+      "confidence": 0.874,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0067.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          0,
+          201,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#A3C5FF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 1,
+          "bottom_left": 3
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0067.png"
+      }
+    },
+    {
+      "id": "reg_0068",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 465,
+        "y": 378,
+        "width": 17,
+        "height": 9
+      },
+      "z_order": 54,
+      "confidence": 0.887,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0068.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          0,
+          123,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 1,
+          "bottom_right": 2,
+          "bottom_left": 1
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0068.png"
+      }
+    },
+    {
+      "id": "reg_0069",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 240,
+        "y": 395,
+        "width": 4,
+        "height": 4
+      },
+      "z_order": 55,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0069.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          23,
+          135,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 224.8,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                12,
+                129,
+                255
+              ],
+              "hex": "#0C81FF"
+            },
+            {
+              "position": 0.611,
+              "rgb": [
+                98,
+                173,
+                255
+              ],
+              "hex": "#62ADFF"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                58,
+                153,
+                255
+              ],
+              "hex": "#3A99FF"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                229,
+                241,
+                255
+              ],
+              "hex": "#E5F1FF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(224.8deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #62ADFF 61%, #3A99FF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+          "fit_mae": 4.646,
+          "fit_delta_e": 3.519
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0069.png"
+      }
+    },
+    {
+      "id": "reg_0070",
+      "parent_id": "reg_0055",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 556,
+        "y": 395,
+        "width": 4,
+        "height": 4
+      },
+      "z_order": 56,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0070.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          0,
+          123,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 135.1,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                12,
+                129,
+                255
+              ],
+              "hex": "#0C81FF"
+            },
+            {
+              "position": 0.611,
+              "rgb": [
+                96,
+                173,
+                255
+              ],
+              "hex": "#60ADFF"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                56,
+                152,
+                255
+              ],
+              "hex": "#3898FF"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                229,
+                241,
+                255
+              ],
+              "hex": "#E5F1FF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(135.1deg, #007BFF 0%, #007BFF 17%, #007BFF 28%, #007BFF 39%, #0C81FF 50%, #60ADFF 61%, #3898FF 72%, #E5F1FF 83%, #FFFFFF 100%)",
+          "fit_mae": 4.583,
+          "fit_delta_e": 3.529
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0070.png"
+      }
+    },
+    {
+      "id": "reg_0055",
+      "parent_id": "reg_0001",
+      "kind": "button_or_bar",
+      "bbox": {
+        "x": 240,
+        "y": 361,
+        "width": 320,
+        "height": 38
+      },
+      "z_order": 41,
+      "confidence": 0.964,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0055.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#007BFF",
+        "foreground_hex": "#007BFF",
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 207.4,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                0,
+                123,
+                255
+              ],
+              "hex": "#007BFF"
+            }
+          ],
+          "css": "linear-gradient(207.4deg, #007BFF 0%, #007BFF 100%)",
+          "fit_mae": 8.239,
+          "fit_delta_e": 6.003
+        },
+        "typography": {
+          "id": "text_007",
+          "text": "f",
+          "ocr_confidence": 0.894,
+          "bbox": {
+            "x": 315,
+            "y": 375,
+            "width": 11,
+            "height": 11
+          },
+          "estimated_font_size_px": 9,
+          "estimated_line_height_px": 11,
+          "color_hex": "#007BFF",
+          "background_hex": "#FFFCFF",
+          "font_candidates": [
+            {
+              "font": "ANTQUABI",
+              "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+              "score": 0.7256
+            },
+            {
+              "font": "ANTQUAI",
+              "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+              "score": 0.7194
+            },
+            {
+              "font": "ALGER",
+              "path": "C:\\WINDOWS\\Fonts\\ALGER.TTF",
+              "score": 0.7125
+            },
+            {
+              "font": "arialbi",
+              "path": "C:\\WINDOWS\\Fonts\\arialbi.ttf",
+              "score": 0.7056
+            },
+            {
+              "font": "ARIALN",
+              "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+              "score": 0.6997
+            }
+          ],
+          "best_candidate": {
+            "font": "ANTQUABI",
+            "path": "C:\\WINDOWS\\Fonts\\ANTQUABI.TTF",
+            "score": 0.7256
+          },
+          "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+        },
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0072",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 240,
+        "y": 407,
+        "width": 4,
+        "height": 4
+      },
+      "z_order": 43,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0072.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 315.3,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                222,
+                62,
+                78
+              ],
+              "hex": "#DE3E4E"
+            },
+            {
+              "position": 0.611,
+              "rgb": [
+                234,
+                133,
+                143
+              ],
+              "hex": "#EA858F"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                228,
+                104,
+                116
+              ],
+              "hex": "#E46874"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                251,
+                234,
+                236
+              ],
+              "hex": "#FBEAEC"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(315.3deg, #DC3545 0%, #DC3545 17%, #DC3545 28%, #DC3545 39%, #DE3E4E 50%, #EA858F 61%, #E46874 72%, #FBEAEC 83%, #FFFFFF 100%)",
+          "fit_mae": 4.875,
+          "fit_delta_e": 3.147
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0072.png"
+      }
+    },
+    {
+      "id": "reg_0073",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 556,
+        "y": 407,
+        "width": 4,
+        "height": 4
+      },
+      "z_order": 44,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0073.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          223,
+          72,
+          86,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 44.5,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                222,
+                62,
+                78
+              ],
+              "hex": "#DE3E4E"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                234,
+                133,
+                143
+              ],
+              "hex": "#EA858F"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                251,
+                234,
+                236
+              ],
+              "hex": "#FBEAEC"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(44.5deg, #DC3545 0%, #DC3545 17%, #DC3545 28%, #DC3545 39%, #DE3E4E 50%, #EA858F 72%, #FBEAEC 83%, #FFFFFF 100%)",
+          "fit_mae": 4.75,
+          "fit_delta_e": 3.088
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0073.png"
+      }
+    },
+    {
+      "id": "reg_0074",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 314,
+        "y": 418,
+        "width": 17,
+        "height": 16
+      },
+      "z_order": 45,
+      "confidence": 0.921,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0074.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          220,
+          53,
+          69,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#F6C6D0"
+        },
+        "border_radius": {
+          "top_left": 4,
+          "top_right": 3,
+          "bottom_right": 3,
+          "bottom_left": 4
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0074.png"
+      }
+    },
+    {
+      "id": "reg_0075",
+      "parent_id": "reg_0071",
+      "kind": "region",
+      "bbox": {
+        "x": 440,
+        "y": 420,
+        "width": 29,
+        "height": 16
+      },
+      "z_order": 46,
+      "confidence": 0.833,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0075.png",
+      "visual": {
+        "fill_type": "mixed",
+        "background_rgba": [
+          220,
+          53,
+          69,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 4,
+          "color_hex": "#DC3545"
+        },
+        "border_radius": {
+          "top_left": 4,
+          "top_right": 0,
+          "bottom_right": 2,
+          "bottom_left": 4
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0076",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 342,
+        "y": 421,
+        "width": 12,
+        "height": 12
+      },
+      "z_order": 47,
+      "confidence": 0.868,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0076.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          220,
+          53,
+          69,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#F4B09C"
+        },
+        "border_radius": {
+          "top_left": 1,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0076.png"
+      }
+    },
+    {
+      "id": "reg_0077",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 430,
+        "y": 421,
+        "width": 9,
+        "height": 12
+      },
+      "z_order": 48,
+      "confidence": 0.877,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0077.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          220,
+          53,
+          69,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#F0C0D2"
+        },
+        "border_radius": {
+          "top_left": 1,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 2
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0077.png"
+      }
+    },
+    {
+      "id": "reg_0078",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 469,
+        "y": 423,
+        "width": 16,
+        "height": 10
+      },
+      "z_order": 49,
+      "confidence": 0.853,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0078.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          220,
+          53,
+          69,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#DC3545"
+        },
+        "border_radius": {
+          "top_left": 2,
+          "top_right": 1,
+          "bottom_right": 2,
+          "bottom_left": 2
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0078.png"
+      }
+    },
+    {
+      "id": "reg_0079",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 354,
+        "y": 424,
+        "width": 17,
+        "height": 12
+      },
+      "z_order": 50,
+      "confidence": 0.876,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0079.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          220,
+          53,
+          69,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#FAEEF6"
+        },
+        "border_radius": {
+          "top_left": 1,
+          "top_right": 0,
+          "bottom_right": 3,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0079.png"
+      }
+    },
+    {
+      "id": "reg_0080",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 379,
+        "y": 424,
+        "width": 8,
+        "height": 8
+      },
+      "z_order": 51,
+      "confidence": 0.919,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0080.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          220,
+          135,
+          202,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#FAEEF0"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0080.png"
+      }
+    },
+    {
+      "id": "reg_0081",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 391,
+        "y": 424,
+        "width": 15,
+        "height": 9
+      },
+      "z_order": 52,
+      "confidence": 0.9,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0081.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          220,
+          172,
+          220,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#E35179"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0081.png"
+      }
+    },
+    {
+      "id": "reg_0082",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 410,
+        "y": 424,
+        "width": 8,
+        "height": 8
+      },
+      "z_order": 53,
+      "confidence": 0.919,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0082.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          220,
+          53,
+          144,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#FAE6F0"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0082.png"
+      }
+    },
+    {
+      "id": "reg_0083",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 418,
+        "y": 424,
+        "width": 9,
+        "height": 12
+      },
+      "z_order": 54,
+      "confidence": 0.896,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0083.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          220,
+          53,
+          69,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#FDF5FC"
+        },
+        "border_radius": {
+          "top_left": 1,
+          "top_right": 0,
+          "bottom_right": 1,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0083.png"
+      }
+    },
+    {
+      "id": "reg_0084",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 240,
+        "y": 441,
+        "width": 4,
+        "height": 4
+      },
+      "z_order": 55,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0084.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          223,
+          71,
+          86,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 224.8,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                222,
+                62,
+                78
+              ],
+              "hex": "#DE3E4E"
+            },
+            {
+              "position": 0.611,
+              "rgb": [
+                233,
+                130,
+                140
+              ],
+              "hex": "#E9828C"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                227,
+                98,
+                111
+              ],
+              "hex": "#E3626F"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                251,
+                234,
+                236
+              ],
+              "hex": "#FBEAEC"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(224.8deg, #DC3545 0%, #DC3545 17%, #DC3545 28%, #DC3545 39%, #DE3E4E 50%, #E9828C 61%, #E3626F 72%, #FBEAEC 83%, #FFFFFF 100%)",
+          "fit_mae": 5.104,
+          "fit_delta_e": 3.282
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0084.png"
+      }
+    },
+    {
+      "id": "reg_0085",
+      "parent_id": "reg_0071",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 556,
+        "y": 441,
+        "width": 4,
+        "height": 4
+      },
+      "z_order": 56,
+      "confidence": 0.845,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0085.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          220,
+          53,
+          69,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 135.1,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.167,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.278,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.389,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 0.5,
+              "rgb": [
+                222,
+                62,
+                78
+              ],
+              "hex": "#DE3E4E"
+            },
+            {
+              "position": 0.611,
+              "rgb": [
+                233,
+                129,
+                139
+              ],
+              "hex": "#E9818B"
+            },
+            {
+              "position": 0.722,
+              "rgb": [
+                227,
+                98,
+                110
+              ],
+              "hex": "#E3626E"
+            },
+            {
+              "position": 0.833,
+              "rgb": [
+                251,
+                234,
+                236
+              ],
+              "hex": "#FBEAEC"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                255,
+                255,
+                255
+              ],
+              "hex": "#FFFFFF"
+            }
+          ],
+          "css": "linear-gradient(135.1deg, #DC3545 0%, #DC3545 17%, #DC3545 28%, #DC3545 39%, #DE3E4E 50%, #E9818B 61%, #E3626E 72%, #FBEAEC 83%, #FFFFFF 100%)",
+          "fit_mae": 5.021,
+          "fit_delta_e": 3.22
+        },
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0085.png"
+      }
+    },
+    {
+      "id": "reg_0071",
+      "parent_id": "reg_0001",
+      "kind": "button_or_bar",
+      "bbox": {
+        "x": 240,
+        "y": 407,
+        "width": 320,
+        "height": 38
+      },
+      "z_order": 42,
+      "confidence": 0.965,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0071.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#DC3545",
+        "foreground_hex": "#F9DFE1",
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 210.2,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                220,
+                53,
+                69
+              ],
+              "hex": "#DC3545"
+            }
+          ],
+          "css": "linear-gradient(210.2deg, #DC3545 0%, #DC3545 100%)",
+          "fit_mae": 8.723,
+          "fit_delta_e": 6.056
+        },
+        "typography": {
+          "id": "text_009",
+          "text": "Sign in using Google+",
+          "ocr_confidence": 0.983,
+          "bbox": {
+            "x": 339,
+            "y": 417,
+            "width": 148,
+            "height": 22
+          },
+          "estimated_font_size_px": 17,
+          "estimated_line_height_px": 22,
+          "color_hex": "#F9DFE1",
+          "background_hex": "#DC3545",
+          "font_candidates": [
+            {
+              "font": "ARIALN",
+              "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+              "score": 0.8209
+            },
+            {
+              "font": "ANTQUAI",
+              "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+              "score": 0.8059
+            },
+            {
+              "font": "ARIALNB",
+              "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+              "score": 0.8026
+            },
+            {
+              "font": "ariali",
+              "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+              "score": 0.8011
+            },
+            {
+              "font": "arial",
+              "path": "C:\\WINDOWS\\Fonts\\arial.ttf",
+              "score": 0.7972
+            }
+          ],
+          "best_candidate": {
+            "font": "ARIALN",
+            "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+            "score": 0.8209
+          },
+          "uncertainty_note": "High-confidence local font match."
+        },
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0086",
+      "parent_id": "reg_0001",
+      "kind": "region",
+      "bbox": {
+        "x": 248,
+        "y": 467,
+        "width": 40,
+        "height": 16
+      },
+      "z_order": 43,
+      "confidence": 0.82,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0086.png",
+      "visual": {
+        "fill_type": "mixed",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 4,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 1,
+          "top_right": 3,
+          "bottom_right": 3,
+          "bottom_left": 4
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0087",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 366,
+        "y": 467,
+        "width": 13,
+        "height": 13
+      },
+      "z_order": 44,
+      "confidence": 0.846,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0087.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 3,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0087.png"
+      }
+    },
+    {
+      "id": "reg_0088",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 292,
+        "y": 471,
+        "width": 20,
+        "height": 12
+      },
+      "z_order": 45,
+      "confidence": 0.842,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0088.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          151,
+          151,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#A3C2FF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 3,
+          "bottom_left": 3
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0088.png"
+      }
+    },
+    {
+      "id": "reg_0089",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 316,
+        "y": 471,
+        "width": 15,
+        "height": 12
+      },
+      "z_order": 46,
+      "confidence": 0.857,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0089.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          151,
+          151,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#93C2FF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 3,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0089.png"
+      }
+    },
+    {
+      "id": "reg_0090",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 332,
+        "y": 471,
+        "width": 6,
+        "height": 9
+      },
+      "z_order": 47,
+      "confidence": 0.887,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0090.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#0F7FFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0090.png"
+      }
+    },
+    {
+      "id": "reg_0091",
+      "parent_id": "reg_0001",
+      "kind": "region",
+      "bbox": {
+        "x": 339,
+        "y": 471,
+        "width": 26,
+        "height": 9
+      },
+      "z_order": 48,
+      "confidence": 0.874,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0091.png",
+      "visual": {
+        "fill_type": "mixed",
+        "background_rgba": [
+          255,
+          246,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#DFFAFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 1,
+          "bottom_right": 2,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0092",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 375,
+        "y": 495,
+        "width": 16,
+        "height": 13
+      },
+      "z_order": 49,
+      "confidence": 0.851,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0092.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          238,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 3,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 3,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0092.png"
+      }
+    },
+    {
+      "id": "reg_0093",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 404,
+        "y": 495,
+        "width": 8,
+        "height": 12
+      },
+      "z_order": 50,
+      "confidence": 0.881,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0093.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          238,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 3,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0093.png"
+      }
+    },
+    {
+      "id": "reg_0094",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 241,
+        "y": 496,
+        "width": 24,
+        "height": 15
+      },
+      "z_order": 51,
+      "confidence": 0.844,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0094.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          231,
+          213,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 3,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 2,
+          "bottom_right": 0,
+          "bottom_left": 3
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0094.png"
+      }
+    },
+    {
+      "id": "reg_0095",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 269,
+        "y": 497,
+        "width": 19,
+        "height": 11
+      },
+      "z_order": 52,
+      "confidence": 0.861,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0095.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 2,
+          "color_hex": "#FFFFFF"
+        },
+        "border_radius": {
+          "top_left": 2,
+          "top_right": 2,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0095.png"
+      }
+    },
+    {
+      "id": "reg_0096",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 289,
+        "y": 499,
+        "width": 6,
+        "height": 8
+      },
+      "z_order": 53,
+      "confidence": 0.871,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0096.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          213,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#4F9CFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0096.png"
+      }
+    },
+    {
+      "id": "reg_0097",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 297,
+        "y": 499,
+        "width": 8,
+        "height": 9
+      },
+      "z_order": 54,
+      "confidence": 0.89,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0097.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#138EFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0097.png"
+      }
+    },
+    {
+      "id": "reg_0098",
+      "parent_id": "reg_0001",
+      "kind": "region",
+      "bbox": {
+        "x": 309,
+        "y": 499,
+        "width": 28,
+        "height": 9
+      },
+      "z_order": 55,
+      "confidence": 0.879,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0098.png",
+      "visual": {
+        "fill_type": "mixed",
+        "background_rgba": [
+          255,
+          213,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#DFF8FF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 2,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0099",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 341,
+        "y": 499,
+        "width": 20,
+        "height": 9
+      },
+      "z_order": 56,
+      "confidence": 0.88,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0099.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          151,
+          151,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#CFE8FF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0099.png"
+      }
+    },
+    {
+      "id": "reg_0100",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 362,
+        "y": 499,
+        "width": 12,
+        "height": 8
+      },
+      "z_order": 57,
+      "confidence": 0.887,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0100.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          191,
+          172,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#3392FF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0100.png"
+      }
+    },
+    {
+      "id": "reg_0101",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 392,
+        "y": 499,
+        "width": 11,
+        "height": 9
+      },
+      "z_order": 58,
+      "confidence": 0.869,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0101.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          191,
+          172,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#6BACFF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0101.png"
+      }
+    },
+    {
+      "id": "reg_0102",
+      "parent_id": "reg_0001",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 417,
+        "y": 499,
+        "width": 8,
+        "height": 12
+      },
+      "z_order": 59,
+      "confidence": 0.866,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0102.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          151,
+          151,
+          255,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#2F92FF"
+        },
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0102.png"
+      }
+    },
+    {
+      "id": "reg_0103",
+      "parent_id": "reg_0001",
+      "kind": "separator",
+      "bbox": {
+        "x": 222,
+        "y": 533,
+        "width": 356,
+        "height": 1
+      },
+      "z_order": 60,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0103.png",
+      "visual": {
+        "fill_type": "solid",
+        "background_rgba": [
+          207,
+          210,
+          212,
+          255
+        ],
+        "background_hex": "#CFD2D4",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0001",
+      "parent_id": "root",
+      "kind": "panel",
+      "bbox": {
+        "x": 219,
+        "y": 67,
+        "width": 362,
+        "height": 468
+      },
+      "z_order": 1,
+      "confidence": 0.964,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0001.png",
+      "visual": {
+        "fill_type": "mixed",
+        "background_rgba": [
+          231,
+          234,
+          237,
+          255
+        ],
+        "background_hex": "#FFFFFF",
+        "foreground_hex": "#000000",
+        "opacity": 1.0,
+        "border": {
+          "thickness": 3,
+          "color_hex": "#007BFF"
+        },
+        "border_radius": {
+          "top_left": 1,
+          "top_right": 1,
+          "bottom_right": 2,
+          "bottom_left": 2
+        },
+        "gradient": null,
+        "typography": {
+          "id": "text_001",
+          "text": "AdminLTE",
+          "ocr_confidence": 1.0,
+          "bbox": {
+            "x": 315,
+            "y": 90,
+            "width": 172,
+            "height": 33
+          },
+          "estimated_font_size_px": 26,
+          "estimated_line_height_px": 33,
+          "color_hex": "#000000",
+          "background_hex": "#FFFFFF",
+          "font_candidates": [
+            {
+              "font": "ARIALNB",
+              "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+              "score": 0.6924
+            },
+            {
+              "font": "ariali",
+              "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+              "score": 0.6869
+            },
+            {
+              "font": "ANTQUAI",
+              "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+              "score": 0.685
+            },
+            {
+              "font": "AGENCYR",
+              "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+              "score": 0.6831
+            },
+            {
+              "font": "ARIALN",
+              "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+              "score": 0.6794
+            }
+          ],
+          "best_candidate": {
+            "font": "ARIALNB",
+            "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+            "score": 0.6924
+          },
+          "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+        },
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0104",
+      "parent_id": "root",
+      "kind": "separator",
+      "bbox": {
+        "x": 219,
+        "y": 72,
+        "width": 1,
+        "height": 458
+      },
+      "z_order": 2,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0104.png",
+      "visual": {
+        "fill_type": "solid",
+        "background_rgba": [
+          214,
+          217,
+          220,
+          255
+        ],
+        "background_hex": "#D6D9DC",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0105",
+      "parent_id": "root",
+      "kind": "separator",
+      "bbox": {
+        "x": 580,
+        "y": 72,
+        "width": 1,
+        "height": 458
+      },
+      "z_order": 3,
+      "confidence": 0.92,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0105.png",
+      "visual": {
+        "fill_type": "solid",
+        "background_rgba": [
+          214,
+          217,
+          220,
+          255
+        ],
+        "background_hex": "#D6D9DC",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": null
+      }
+    },
+    {
+      "id": "reg_0106",
+      "parent_id": "root",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 530,
+        "y": 220,
+        "width": 18,
+        "height": 12
+      },
+      "z_order": 4,
+      "confidence": 0.963,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0106.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          233,
+          236,
+          234,
+          255
+        ],
+        "background_hex": "#495057",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": null,
+        "border_radius": {
+          "top_left": 0,
+          "top_right": 0,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0106.png"
+      }
+    },
+    {
+      "id": "reg_0107",
+      "parent_id": "root",
+      "kind": "icon_or_badge",
+      "bbox": {
+        "x": 532,
+        "y": 272,
+        "width": 16,
+        "height": 16
+      },
+      "z_order": 5,
+      "confidence": 0.915,
+      "crop_path": "demo_reconstruction\\work\\crops\\reg_0107.png",
+      "visual": {
+        "fill_type": "image",
+        "background_rgba": [
+          233,
+          236,
+          239,
+          255
+        ],
+        "background_hex": "#495057",
+        "foreground_hex": null,
+        "opacity": 1.0,
+        "border": {
+          "thickness": 1,
+          "color_hex": "#8F9999"
+        },
+        "border_radius": {
+          "top_left": 4,
+          "top_right": 4,
+          "bottom_right": 0,
+          "bottom_left": 0
+        },
+        "gradient": null,
+        "typography": null,
+        "shadow": null,
+        "asset_path": "demo_reconstruction\\work\\assets\\reg_0107.png"
+      }
+    },
+    {
+      "id": "root",
+      "parent_id": null,
+      "kind": "canvas",
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 800,
+        "height": 600
+      },
+      "z_order": 0,
+      "confidence": 1.0,
+      "crop_path": "demo_reconstruction\\work\\crops\\root.png",
+      "visual": {
+        "fill_type": "linear_gradient",
+        "background_rgba": [
+          233,
+          236,
+          239,
+          255
+        ],
+        "background_hex": "#E9ECEF",
+        "foreground_hex": "#000000",
+        "opacity": 1.0,
+        "border": {
+          "thickness": 8,
+          "color_hex": "#E9ECEF"
+        },
+        "border_radius": {
+          "top_left": 15,
+          "top_right": 15,
+          "bottom_right": 15,
+          "bottom_left": 15
+        },
+        "gradient": {
+          "type": "linear_gradient",
+          "angle_deg": 354.7,
+          "stops": [
+            {
+              "position": 0.0,
+              "rgb": [
+                233,
+                236,
+                239
+              ],
+              "hex": "#E9ECEF"
+            },
+            {
+              "position": 1.0,
+              "rgb": [
+                233,
+                236,
+                239
+              ],
+              "hex": "#E9ECEF"
+            }
+          ],
+          "css": "linear-gradient(354.7deg, #E9ECEF 0%, #E9ECEF 100%)",
+          "fit_mae": 13.705,
+          "fit_delta_e": 7.594
+        },
+        "typography": {
+          "id": "text_001",
+          "text": "AdminLTE",
+          "ocr_confidence": 1.0,
+          "bbox": {
+            "x": 315,
+            "y": 90,
+            "width": 172,
+            "height": 33
+          },
+          "estimated_font_size_px": 26,
+          "estimated_line_height_px": 33,
+          "color_hex": "#000000",
+          "background_hex": "#FFFFFF",
+          "font_candidates": [
+            {
+              "font": "ARIALNB",
+              "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+              "score": 0.6924
+            },
+            {
+              "font": "ariali",
+              "path": "C:\\WINDOWS\\Fonts\\ariali.ttf",
+              "score": 0.6869
+            },
+            {
+              "font": "ANTQUAI",
+              "path": "C:\\WINDOWS\\Fonts\\ANTQUAI.TTF",
+              "score": 0.685
+            },
+            {
+              "font": "AGENCYR",
+              "path": "C:\\WINDOWS\\Fonts\\AGENCYR.TTF",
+              "score": 0.6831
+            },
+            {
+              "font": "ARIALN",
+              "path": "C:\\WINDOWS\\Fonts\\ARIALN.TTF",
+              "score": 0.6794
+            }
+          ],
+          "best_candidate": {
+            "font": "ARIALNB",
+            "path": "C:\\WINDOWS\\Fonts\\ARIALNB.TTF",
+            "score": 0.6924
+          },
+          "uncertainty_note": "Verify exact font family visually; system font matching is approximate."
+        },
+        "shadow": null,
+        "asset_path": null
+      }
+    }
+  ]
+}

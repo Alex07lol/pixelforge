@@ -1,0 +1,4779 @@
+{
+  "schema_version": "1.0.0",
+  "canvas": {
+    "width": 1371,
+    "height": 867
+  },
+  "measurements": [
+    {
+      "id": "reg_0002",
+      "parent_id": "reg_0001",
+      "x": 1290,
+      "y": 21,
+      "width": 57,
+      "height": 57,
+      "z_order": 2
+    },
+    {
+      "id": "reg_0003",
+      "parent_id": "reg_0001",
+      "x": 30,
+      "y": 22,
+      "width": 56,
+      "height": 56,
+      "z_order": 3
+    },
+    {
+      "id": "reg_0004",
+      "parent_id": "reg_0001",
+      "x": 100,
+      "y": 22,
+      "width": 188,
+      "height": 56,
+      "z_order": 4
+    },
+    {
+      "id": "reg_0005",
+      "parent_id": "reg_0001",
+      "x": 1220,
+      "y": 22,
+      "width": 56,
+      "height": 56,
+      "z_order": 5
+    },
+    {
+      "id": "reg_0006",
+      "parent_id": "reg_0001",
+      "x": 1021,
+      "y": 157,
+      "width": 5,
+      "height": 4,
+      "z_order": 6
+    },
+    {
+      "id": "reg_0007",
+      "parent_id": "reg_0001",
+      "x": 1003,
+      "y": 196,
+      "width": 8,
+      "height": 6,
+      "z_order": 7
+    },
+    {
+      "id": "reg_0008",
+      "parent_id": "reg_0001",
+      "x": 994,
+      "y": 208,
+      "width": 8,
+      "height": 8,
+      "z_order": 8
+    },
+    {
+      "id": "reg_0009",
+      "parent_id": "reg_0001",
+      "x": 952,
+      "y": 283,
+      "width": 16,
+      "height": 5,
+      "z_order": 9
+    },
+    {
+      "id": "reg_0010",
+      "parent_id": "reg_0001",
+      "x": 536,
+      "y": 286,
+      "width": 40,
+      "height": 2,
+      "z_order": 10
+    },
+    {
+      "id": "reg_0011",
+      "parent_id": "reg_0001",
+      "x": 600,
+      "y": 286,
+      "width": 40,
+      "height": 2,
+      "z_order": 11
+    },
+    {
+      "id": "reg_0012",
+      "parent_id": "reg_0001",
+      "x": 480,
+      "y": 291,
+      "width": 16,
+      "height": 1,
+      "z_order": 12
+    },
+    {
+      "id": "reg_0013",
+      "parent_id": "reg_0001",
+      "x": 504,
+      "y": 291,
+      "width": 128,
+      "height": 1,
+      "z_order": 13
+    },
+    {
+      "id": "reg_0014",
+      "parent_id": "reg_0001",
+      "x": 1056,
+      "y": 311,
+      "width": 134,
+      "height": 25,
+      "z_order": 14
+    },
+    {
+      "id": "reg_0015",
+      "parent_id": "reg_0001",
+      "x": 1031,
+      "y": 313,
+      "width": 14,
+      "height": 9,
+      "z_order": 15
+    },
+    {
+      "id": "reg_0016",
+      "parent_id": "reg_0001",
+      "x": 72,
+      "y": 320,
+      "width": 67,
+      "height": 23,
+      "z_order": 16
+    },
+    {
+      "id": "reg_0017",
+      "parent_id": "reg_0001",
+      "x": 196,
+      "y": 320,
+      "width": 64,
+      "height": 26,
+      "z_order": 17
+    },
+    {
+      "id": "reg_0018",
+      "parent_id": "reg_0001",
+      "x": 260,
+      "y": 320,
+      "width": 65,
+      "height": 24,
+      "z_order": 18
+    },
+    {
+      "id": "reg_0019",
+      "parent_id": "reg_0001",
+      "x": 49,
+      "y": 322,
+      "width": 21,
+      "height": 19,
+      "z_order": 19
+    },
+    {
+      "id": "reg_0020",
+      "parent_id": "reg_0001",
+      "x": 933,
+      "y": 322,
+      "width": 19,
+      "height": 19,
+      "z_order": 20
+    },
+    {
+      "id": "reg_0021",
+      "parent_id": "reg_0001",
+      "x": 1028,
+      "y": 323,
+      "width": 15,
+      "height": 8,
+      "z_order": 21
+    },
+    {
+      "id": "reg_0022",
+      "parent_id": "reg_0001",
+      "x": 1043,
+      "y": 323,
+      "width": 5,
+      "height": 11,
+      "z_order": 22
+    },
+    {
+      "id": "reg_0023",
+      "parent_id": "reg_0001",
+      "x": 140,
+      "y": 325,
+      "width": 53,
+      "height": 19,
+      "z_order": 23
+    },
+    {
+      "id": "reg_0024",
+      "parent_id": "reg_0001",
+      "x": 1171,
+      "y": 332,
+      "width": 5,
+      "height": 4,
+      "z_order": 24
+    },
+    {
+      "id": "reg_0025",
+      "parent_id": "reg_0001",
+      "x": 166,
+      "y": 343,
+      "width": 4,
+      "height": 5,
+      "z_order": 25
+    },
+    {
+      "id": "reg_0026",
+      "parent_id": "reg_0001",
+      "x": 1028,
+      "y": 347,
+      "width": 20,
+      "height": 21,
+      "z_order": 26
+    },
+    {
+      "id": "reg_0027",
+      "parent_id": "reg_0001",
+      "x": 1140,
+      "y": 350,
+      "width": 70,
+      "height": 18,
+      "z_order": 27
+    },
+    {
+      "id": "reg_0028",
+      "parent_id": "reg_0001",
+      "x": 1056,
+      "y": 351,
+      "width": 63,
+      "height": 17,
+      "z_order": 28
+    },
+    {
+      "id": "reg_0029",
+      "parent_id": "reg_0001",
+      "x": 1235,
+      "y": 351,
+      "width": 7,
+      "height": 14,
+      "z_order": 29
+    },
+    {
+      "id": "reg_0030",
+      "parent_id": "reg_0001",
+      "x": 1214,
+      "y": 354,
+      "width": 20,
+      "height": 11,
+      "z_order": 30
+    },
+    {
+      "id": "reg_0031",
+      "parent_id": "reg_0001",
+      "x": 1122,
+      "y": 355,
+      "width": 13,
+      "height": 10,
+      "z_order": 31
+    },
+    {
+      "id": "reg_0032",
+      "parent_id": "reg_0001",
+      "x": 1243,
+      "y": 355,
+      "width": 23,
+      "height": 10,
+      "z_order": 32
+    },
+    {
+      "id": "reg_0033",
+      "parent_id": "reg_0001",
+      "x": 819,
+      "y": 381,
+      "width": 10,
+      "height": 7,
+      "z_order": 33
+    },
+    {
+      "id": "reg_0034",
+      "parent_id": "reg_0001",
+      "x": 958,
+      "y": 381,
+      "width": 5,
+      "height": 4,
+      "z_order": 34
+    },
+    {
+      "id": "reg_0035",
+      "parent_id": "reg_0001",
+      "x": 879,
+      "y": 382,
+      "width": 10,
+      "height": 11,
+      "z_order": 35
+    },
+    {
+      "id": "reg_0036",
+      "parent_id": "reg_0001",
+      "x": 894,
+      "y": 383,
+      "width": 7,
+      "height": 5,
+      "z_order": 36
+    },
+    {
+      "id": "reg_0037",
+      "parent_id": "reg_0001",
+      "x": 937,
+      "y": 383,
+      "width": 9,
+      "height": 6,
+      "z_order": 37
+    },
+    {
+      "id": "reg_0038",
+      "parent_id": "reg_0001",
+      "x": 956,
+      "y": 386,
+      "width": 8,
+      "height": 7,
+      "z_order": 38
+    },
+    {
+      "id": "reg_0039",
+      "parent_id": "reg_0001",
+      "x": 808,
+      "y": 387,
+      "width": 10,
+      "height": 5,
+      "z_order": 39
+    },
+    {
+      "id": "reg_0040",
+      "parent_id": "reg_0001",
+      "x": 828,
+      "y": 389,
+      "width": 11,
+      "height": 13,
+      "z_order": 40
+    },
+    {
+      "id": "reg_0041",
+      "parent_id": "reg_0001",
+      "x": 787,
+      "y": 390,
+      "width": 4,
+      "height": 4,
+      "z_order": 41
+    },
+    {
+      "id": "reg_0042",
+      "parent_id": "reg_0001",
+      "x": 791,
+      "y": 390,
+      "width": 4,
+      "height": 4,
+      "z_order": 42
+    },
+    {
+      "id": "reg_0043",
+      "parent_id": "reg_0001",
+      "x": 789,
+      "y": 395,
+      "width": 8,
+      "height": 5,
+      "z_order": 43
+    },
+    {
+      "id": "reg_0044",
+      "parent_id": "reg_0001",
+      "x": 799,
+      "y": 395,
+      "width": 8,
+      "height": 9,
+      "z_order": 44
+    },
+    {
+      "id": "reg_0045",
+      "parent_id": "reg_0001",
+      "x": 823,
+      "y": 395,
+      "width": 4,
+      "height": 8,
+      "z_order": 45
+    },
+    {
+      "id": "reg_0046",
+      "parent_id": "reg_0001",
+      "x": 827,
+      "y": 398,
+      "width": 6,
+      "height": 9,
+      "z_order": 46
+    },
+    {
+      "id": "reg_0047",
+      "parent_id": "reg_0001",
+      "x": 771,
+      "y": 400,
+      "width": 24,
+      "height": 17,
+      "z_order": 47
+    },
+    {
+      "id": "reg_0048",
+      "parent_id": "reg_0001",
+      "x": 767,
+      "y": 401,
+      "width": 10,
+      "height": 9,
+      "z_order": 48
+    },
+    {
+      "id": "reg_0049",
+      "parent_id": "reg_0001",
+      "x": 802,
+      "y": 405,
+      "width": 10,
+      "height": 4,
+      "z_order": 49
+    },
+    {
+      "id": "reg_0050",
+      "parent_id": "reg_0001",
+      "x": 793,
+      "y": 406,
+      "width": 17,
+      "height": 14,
+      "z_order": 50
+    },
+    {
+      "id": "reg_0051",
+      "parent_id": "reg_0001",
+      "x": 814,
+      "y": 406,
+      "width": 5,
+      "height": 6,
+      "z_order": 51
+    },
+    {
+      "id": "reg_0052",
+      "parent_id": "reg_0001",
+      "x": 846,
+      "y": 408,
+      "width": 5,
+      "height": 4,
+      "z_order": 52
+    },
+    {
+      "id": "reg_0053",
+      "parent_id": "reg_0001",
+      "x": 823,
+      "y": 411,
+      "width": 5,
+      "height": 6,
+      "z_order": 53
+    },
+    {
+      "id": "reg_0054",
+      "parent_id": "reg_0001",
+      "x": 760,
+      "y": 412,
+      "width": 4,
+      "height": 5,
+      "z_order": 54
+    },
+    {
+      "id": "reg_0055",
+      "parent_id": "reg_0001",
+      "x": 828,
+      "y": 412,
+      "width": 9,
+      "height": 15,
+      "z_order": 55
+    },
+    {
+      "id": "reg_0056",
+      "parent_id": "reg_0001",
+      "x": 816,
+      "y": 414,
+      "width": 7,
+      "height": 4,
+      "z_order": 56
+    },
+    {
+      "id": "reg_0057",
+      "parent_id": "reg_0001",
+      "x": 765,
+      "y": 415,
+      "width": 4,
+      "height": 4,
+      "z_order": 57
+    },
+    {
+      "id": "reg_0058",
+      "parent_id": "reg_0001",
+      "x": 835,
+      "y": 415,
+      "width": 9,
+      "height": 14,
+      "z_order": 58
+    },
+    {
+      "id": "reg_0059",
+      "parent_id": "reg_0001",
+      "x": 845,
+      "y": 415,
+      "width": 6,
+      "height": 8,
+      "z_order": 59
+    },
+    {
+      "id": "reg_0060",
+      "parent_id": "reg_0001",
+      "x": 805,
+      "y": 420,
+      "width": 31,
+      "height": 31,
+      "z_order": 60
+    },
+    {
+      "id": "reg_0061",
+      "parent_id": "reg_0001",
+      "x": 928,
+      "y": 422,
+      "width": 4,
+      "height": 5,
+      "z_order": 61
+    },
+    {
+      "id": "reg_0062",
+      "parent_id": "reg_0001",
+      "x": 764,
+      "y": 424,
+      "width": 4,
+      "height": 4,
+      "z_order": 62
+    },
+    {
+      "id": "reg_0063",
+      "parent_id": "reg_0001",
+      "x": 771,
+      "y": 424,
+      "width": 10,
+      "height": 5,
+      "z_order": 63
+    },
+    {
+      "id": "reg_0064",
+      "parent_id": "reg_0001",
+      "x": 716,
+      "y": 429,
+      "width": 11,
+      "height": 5,
+      "z_order": 64
+    },
+    {
+      "id": "reg_0065",
+      "parent_id": "reg_0001",
+      "x": 729,
+      "y": 429,
+      "width": 7,
+      "height": 10,
+      "z_order": 65
+    },
+    {
+      "id": "reg_0066",
+      "parent_id": "reg_0001",
+      "x": 784,
+      "y": 429,
+      "width": 8,
+      "height": 8,
+      "z_order": 66
+    },
+    {
+      "id": "reg_0067",
+      "parent_id": "reg_0001",
+      "x": 940,
+      "y": 429,
+      "width": 6,
+      "height": 4,
+      "z_order": 67
+    },
+    {
+      "id": "reg_0068",
+      "parent_id": "reg_0001",
+      "x": 777,
+      "y": 430,
+      "width": 7,
+      "height": 7,
+      "z_order": 68
+    },
+    {
+      "id": "reg_0069",
+      "parent_id": "reg_0001",
+      "x": 831,
+      "y": 430,
+      "width": 8,
+      "height": 5,
+      "z_order": 69
+    },
+    {
+      "id": "reg_0070",
+      "parent_id": "reg_0001",
+      "x": 840,
+      "y": 431,
+      "width": 6,
+      "height": 4,
+      "z_order": 70
+    },
+    {
+      "id": "reg_0071",
+      "parent_id": "reg_0001",
+      "x": 759,
+      "y": 432,
+      "width": 16,
+      "height": 10,
+      "z_order": 71
+    },
+    {
+      "id": "reg_0072",
+      "parent_id": "reg_0001",
+      "x": 798,
+      "y": 432,
+      "width": 7,
+      "height": 8,
+      "z_order": 72
+    },
+    {
+      "id": "reg_0073",
+      "parent_id": "reg_0001",
+      "x": 868,
+      "y": 433,
+      "width": 4,
+      "height": 4,
+      "z_order": 73
+    },
+    {
+      "id": "reg_0074",
+      "parent_id": "reg_0001",
+      "x": 930,
+      "y": 435,
+      "width": 7,
+      "height": 5,
+      "z_order": 74
+    },
+    {
+      "id": "reg_0075",
+      "parent_id": "reg_0001",
+      "x": 794,
+      "y": 436,
+      "width": 5,
+      "height": 4,
+      "z_order": 75
+    },
+    {
+      "id": "reg_0076",
+      "parent_id": "reg_0001",
+      "x": 738,
+      "y": 440,
+      "width": 13,
+      "height": 12,
+      "z_order": 76
+    },
+    {
+      "id": "reg_0077",
+      "parent_id": "reg_0001",
+      "x": 858,
+      "y": 440,
+      "width": 10,
+      "height": 5,
+      "z_order": 77
+    },
+    {
+      "id": "reg_0078",
+      "parent_id": "reg_0001",
+      "x": 732,
+      "y": 441,
+      "width": 7,
+      "height": 9,
+      "z_order": 78
+    },
+    {
+      "id": "reg_0079",
+      "parent_id": "reg_0001",
+      "x": 741,
+      "y": 442,
+      "width": 15,
+      "height": 15,
+      "z_order": 79
+    },
+    {
+      "id": "reg_0080",
+      "parent_id": "reg_0001",
+      "x": 757,
+      "y": 442,
+      "width": 7,
+      "height": 11,
+      "z_order": 80
+    },
+    {
+      "id": "reg_0081",
+      "parent_id": "reg_0001",
+      "x": 764,
+      "y": 443,
+      "width": 12,
+      "height": 7,
+      "z_order": 81
+    },
+    {
+      "id": "reg_0082",
+      "parent_id": "reg_0001",
+      "x": 913,
+      "y": 443,
+      "width": 8,
+      "height": 5,
+      "z_order": 82
+    },
+    {
+      "id": "reg_0083",
+      "parent_id": "reg_0001",
+      "x": 947,
+      "y": 443,
+      "width": 4,
+      "height": 5,
+      "z_order": 83
+    },
+    {
+      "id": "reg_0084",
+      "parent_id": "reg_0001",
+      "x": 816,
+      "y": 444,
+      "width": 61,
+      "height": 100,
+      "z_order": 84
+    },
+    {
+      "id": "reg_0085",
+      "parent_id": "reg_0001",
+      "x": 885,
+      "y": 445,
+      "width": 25,
+      "height": 59,
+      "z_order": 85
+    },
+    {
+      "id": "reg_0086",
+      "parent_id": "reg_0001",
+      "x": 935,
+      "y": 445,
+      "width": 5,
+      "height": 5,
+      "z_order": 86
+    },
+    {
+      "id": "reg_0087",
+      "parent_id": "reg_0001",
+      "x": 877,
+      "y": 446,
+      "width": 5,
+      "height": 4,
+      "z_order": 87
+    },
+    {
+      "id": "reg_0088",
+      "parent_id": "reg_0001",
+      "x": 922,
+      "y": 446,
+      "width": 30,
+      "height": 25,
+      "z_order": 88
+    },
+    {
+      "id": "reg_0089",
+      "parent_id": "reg_0001",
+      "x": 949,
+      "y": 446,
+      "width": 29,
+      "height": 31,
+      "z_order": 89
+    },
+    {
+      "id": "reg_0090",
+      "parent_id": "reg_0001",
+      "x": 974,
+      "y": 446,
+      "width": 8,
+      "height": 5,
+      "z_order": 90
+    },
+    {
+      "id": "reg_0091",
+      "parent_id": "reg_0001",
+      "x": 760,
+      "y": 447,
+      "width": 30,
+      "height": 27,
+      "z_order": 91
+    },
+    {
+      "id": "reg_0092",
+      "parent_id": "reg_0001",
+      "x": 756,
+      "y": 449,
+      "width": 15,
+      "height": 13,
+      "z_order": 92
+    },
+    {
+      "id": "reg_0093",
+      "parent_id": "reg_0001",
+      "x": 805,
+      "y": 449,
+      "width": 5,
+      "height": 4,
+      "z_order": 93
+    },
+    {
+      "id": "reg_0094",
+      "parent_id": "reg_0001",
+      "x": 745,
+      "y": 451,
+      "width": 11,
+      "height": 13,
+      "z_order": 94
+    },
+    {
+      "id": "reg_0095",
+      "parent_id": "reg_0001",
+      "x": 918,
+      "y": 451,
+      "width": 4,
+      "height": 5,
+      "z_order": 95
+    },
+    {
+      "id": "reg_0096",
+      "parent_id": "reg_0001",
+      "x": 820,
+      "y": 452,
+      "width": 6,
+      "height": 6,
+      "z_order": 96
+    },
+    {
+      "id": "reg_0097",
+      "parent_id": "reg_0001",
+      "x": 816,
+      "y": 453,
+      "width": 9,
+      "height": 13,
+      "z_order": 97
+    },
+    {
+      "id": "reg_0098",
+      "parent_id": "reg_0001",
+      "x": 800,
+      "y": 454,
+      "width": 11,
+      "height": 19,
+      "z_order": 98
+    },
+    {
+      "id": "reg_0099",
+      "parent_id": "reg_0001",
+      "x": 827,
+      "y": 454,
+      "width": 7,
+      "height": 4,
+      "z_order": 99
+    },
+    {
+      "id": "reg_0100",
+      "parent_id": "reg_0001",
+      "x": 874,
+      "y": 458,
+      "width": 4,
+      "height": 5,
+      "z_order": 100
+    },
+    {
+      "id": "reg_0101",
+      "parent_id": "reg_0001",
+      "x": 794,
+      "y": 461,
+      "width": 4,
+      "height": 6,
+      "z_order": 101
+    },
+    {
+      "id": "reg_0102",
+      "parent_id": "reg_0001",
+      "x": 902,
+      "y": 461,
+      "width": 4,
+      "height": 6,
+      "z_order": 102
+    },
+    {
+      "id": "reg_0103",
+      "parent_id": "reg_0001",
+      "x": 696,
+      "y": 462,
+      "width": 5,
+      "height": 5,
+      "z_order": 103
+    },
+    {
+      "id": "reg_0104",
+      "parent_id": "reg_0001",
+      "x": 941,
+      "y": 462,
+      "width": 5,
+      "height": 6,
+      "z_order": 104
+    },
+    {
+      "id": "reg_0105",
+      "parent_id": "reg_0001",
+      "x": 861,
+      "y": 464,
+      "width": 9,
+      "height": 12,
+      "z_order": 105
+    },
+    {
+      "id": "reg_0106",
+      "parent_id": "reg_0001",
+      "x": 746,
+      "y": 465,
+      "width": 12,
+      "height": 6,
+      "z_order": 106
+    },
+    {
+      "id": "reg_0107",
+      "parent_id": "reg_0001",
+      "x": 869,
+      "y": 465,
+      "width": 15,
+      "height": 17,
+      "z_order": 107
+    },
+    {
+      "id": "reg_0108",
+      "parent_id": "reg_0001",
+      "x": 966,
+      "y": 465,
+      "width": 5,
+      "height": 6,
+      "z_order": 108
+    },
+    {
+      "id": "reg_0109",
+      "parent_id": "reg_0001",
+      "x": 854,
+      "y": 466,
+      "width": 4,
+      "height": 4,
+      "z_order": 109
+    },
+    {
+      "id": "reg_0110",
+      "parent_id": "reg_0001",
+      "x": 810,
+      "y": 467,
+      "width": 6,
+      "height": 6,
+      "z_order": 110
+    },
+    {
+      "id": "reg_0111",
+      "parent_id": "reg_0001",
+      "x": 913,
+      "y": 467,
+      "width": 7,
+      "height": 9,
+      "z_order": 111
+    },
+    {
+      "id": "reg_0112",
+      "parent_id": "reg_0001",
+      "x": 818,
+      "y": 469,
+      "width": 12,
+      "height": 6,
+      "z_order": 112
+    },
+    {
+      "id": "reg_0113",
+      "parent_id": "reg_0001",
+      "x": 908,
+      "y": 469,
+      "width": 4,
+      "height": 5,
+      "z_order": 113
+    },
+    {
+      "id": "reg_0114",
+      "parent_id": "reg_0001",
+      "x": 941,
+      "y": 469,
+      "width": 6,
+      "height": 6,
+      "z_order": 114
+    },
+    {
+      "id": "reg_0115",
+      "parent_id": "reg_0001",
+      "x": 926,
+      "y": 471,
+      "width": 7,
+      "height": 5,
+      "z_order": 115
+    },
+    {
+      "id": "reg_0116",
+      "parent_id": "reg_0001",
+      "x": 786,
+      "y": 472,
+      "width": 7,
+      "height": 6,
+      "z_order": 116
+    },
+    {
+      "id": "reg_0117",
+      "parent_id": "reg_0001",
+      "x": 964,
+      "y": 473,
+      "width": 4,
+      "height": 7,
+      "z_order": 117
+    },
+    {
+      "id": "reg_0118",
+      "parent_id": "reg_0001",
+      "x": 917,
+      "y": 474,
+      "width": 7,
+      "height": 7,
+      "z_order": 118
+    },
+    {
+      "id": "reg_0119",
+      "parent_id": "reg_0001",
+      "x": 791,
+      "y": 475,
+      "width": 5,
+      "height": 7,
+      "z_order": 119
+    },
+    {
+      "id": "reg_0120",
+      "parent_id": "reg_0001",
+      "x": 750,
+      "y": 476,
+      "width": 5,
+      "height": 5,
+      "z_order": 120
+    },
+    {
+      "id": "reg_0121",
+      "parent_id": "reg_0001",
+      "x": 754,
+      "y": 477,
+      "width": 8,
+      "height": 7,
+      "z_order": 121
+    },
+    {
+      "id": "reg_0122",
+      "parent_id": "reg_0001",
+      "x": 926,
+      "y": 477,
+      "width": 6,
+      "height": 4,
+      "z_order": 122
+    },
+    {
+      "id": "reg_0123",
+      "parent_id": "reg_0001",
+      "x": 765,
+      "y": 478,
+      "width": 6,
+      "height": 4,
+      "z_order": 123
+    },
+    {
+      "id": "reg_0124",
+      "parent_id": "reg_0001",
+      "x": 773,
+      "y": 478,
+      "width": 12,
+      "height": 8,
+      "z_order": 124
+    },
+    {
+      "id": "reg_0125",
+      "parent_id": "reg_0001",
+      "x": 947,
+      "y": 478,
+      "width": 10,
+      "height": 8,
+      "z_order": 125
+    },
+    {
+      "id": "reg_0126",
+      "parent_id": "reg_0001",
+      "x": 934,
+      "y": 479,
+      "width": 7,
+      "height": 4,
+      "z_order": 126
+    },
+    {
+      "id": "reg_0127",
+      "parent_id": "reg_0001",
+      "x": 974,
+      "y": 480,
+      "width": 4,
+      "height": 5,
+      "z_order": 127
+    },
+    {
+      "id": "reg_0128",
+      "parent_id": "reg_0001",
+      "x": 921,
+      "y": 482,
+      "width": 5,
+      "height": 4,
+      "z_order": 128
+    },
+    {
+      "id": "reg_0129",
+      "parent_id": "reg_0001",
+      "x": 755,
+      "y": 485,
+      "width": 4,
+      "height": 6,
+      "z_order": 129
+    },
+    {
+      "id": "reg_0130",
+      "parent_id": "reg_0001",
+      "x": 780,
+      "y": 485,
+      "width": 8,
+      "height": 7,
+      "z_order": 130
+    },
+    {
+      "id": "reg_0131",
+      "parent_id": "reg_0001",
+      "x": 760,
+      "y": 486,
+      "width": 6,
+      "height": 5,
+      "z_order": 131
+    },
+    {
+      "id": "reg_0132",
+      "parent_id": "reg_0001",
+      "x": 926,
+      "y": 486,
+      "width": 5,
+      "height": 4,
+      "z_order": 132
+    },
+    {
+      "id": "reg_0133",
+      "parent_id": "reg_0001",
+      "x": 944,
+      "y": 486,
+      "width": 9,
+      "height": 6,
+      "z_order": 133
+    },
+    {
+      "id": "reg_0134",
+      "parent_id": "reg_0001",
+      "x": 908,
+      "y": 487,
+      "width": 11,
+      "height": 10,
+      "z_order": 134
+    },
+    {
+      "id": "reg_0135",
+      "parent_id": "reg_0001",
+      "x": 807,
+      "y": 488,
+      "width": 4,
+      "height": 5,
+      "z_order": 135
+    },
+    {
+      "id": "reg_0136",
+      "parent_id": "reg_0001",
+      "x": 818,
+      "y": 489,
+      "width": 5,
+      "height": 4,
+      "z_order": 136
+    },
+    {
+      "id": "reg_0137",
+      "parent_id": "reg_0001",
+      "x": 750,
+      "y": 490,
+      "width": 24,
+      "height": 15,
+      "z_order": 137
+    },
+    {
+      "id": "reg_0138",
+      "parent_id": "reg_0001",
+      "x": 942,
+      "y": 490,
+      "width": 23,
+      "height": 18,
+      "z_order": 138
+    },
+    {
+      "id": "reg_0139",
+      "parent_id": "reg_0001",
+      "x": 881,
+      "y": 492,
+      "width": 4,
+      "height": 4,
+      "z_order": 139
+    },
+    {
+      "id": "reg_0140",
+      "parent_id": "reg_0001",
+      "x": 774,
+      "y": 493,
+      "width": 20,
+      "height": 7,
+      "z_order": 140
+    },
+    {
+      "id": "reg_0141",
+      "parent_id": "reg_0001",
+      "x": 763,
+      "y": 500,
+      "width": 5,
+      "height": 5,
+      "z_order": 141
+    },
+    {
+      "id": "reg_0142",
+      "parent_id": "reg_0001",
+      "x": 742,
+      "y": 501,
+      "width": 9,
+      "height": 5,
+      "z_order": 142
+    },
+    {
+      "id": "reg_0143",
+      "parent_id": "reg_0001",
+      "x": 970,
+      "y": 501,
+      "width": 9,
+      "height": 5,
+      "z_order": 143
+    },
+    {
+      "id": "reg_0144",
+      "parent_id": "reg_0001",
+      "x": 780,
+      "y": 502,
+      "width": 6,
+      "height": 8,
+      "z_order": 144
+    },
+    {
+      "id": "reg_0145",
+      "parent_id": "reg_0001",
+      "x": 911,
+      "y": 502,
+      "width": 10,
+      "height": 5,
+      "z_order": 145
+    },
+    {
+      "id": "reg_0146",
+      "parent_id": "reg_0001",
+      "x": 751,
+      "y": 504,
+      "width": 5,
+      "height": 9,
+      "z_order": 146
+    },
+    {
+      "id": "reg_0147",
+      "parent_id": "reg_0001",
+      "x": 935,
+      "y": 504,
+      "width": 11,
+      "height": 8,
+      "z_order": 147
+    },
+    {
+      "id": "reg_0148",
+      "parent_id": "reg_0001",
+      "x": 757,
+      "y": 505,
+      "width": 13,
+      "height": 7,
+      "z_order": 148
+    },
+    {
+      "id": "reg_0149",
+      "parent_id": "reg_0001",
+      "x": 746,
+      "y": 506,
+      "width": 4,
+      "height": 5,
+      "z_order": 149
+    },
+    {
+      "id": "reg_0150",
+      "parent_id": "reg_0001",
+      "x": 972,
+      "y": 507,
+      "width": 8,
+      "height": 8,
+      "z_order": 150
+    },
+    {
+      "id": "reg_0151",
+      "parent_id": "reg_0001",
+      "x": 773,
+      "y": 508,
+      "width": 6,
+      "height": 4,
+      "z_order": 151
+    },
+    {
+      "id": "reg_0152",
+      "parent_id": "reg_0001",
+      "x": 920,
+      "y": 508,
+      "width": 11,
+      "height": 11,
+      "z_order": 152
+    },
+    {
+      "id": "reg_0153",
+      "parent_id": "reg_0001",
+      "x": 894,
+      "y": 509,
+      "width": 5,
+      "height": 5,
+      "z_order": 153
+    },
+    {
+      "id": "reg_0154",
+      "parent_id": "reg_0001",
+      "x": 872,
+      "y": 510,
+      "width": 11,
+      "height": 10,
+      "z_order": 154
+    },
+    {
+      "id": "reg_0155",
+      "parent_id": "reg_0001",
+      "x": 740,
+      "y": 511,
+      "width": 7,
+      "height": 17,
+      "z_order": 155
+    },
+    {
+      "id": "reg_0156",
+      "parent_id": "reg_0001",
+      "x": 755,
+      "y": 511,
+      "width": 13,
+      "height": 6,
+      "z_order": 156
+    },
+    {
+      "id": "reg_0157",
+      "parent_id": "reg_0001",
+      "x": 916,
+      "y": 512,
+      "width": 4,
+      "height": 4,
+      "z_order": 157
+    },
+    {
+      "id": "reg_0158",
+      "parent_id": "reg_0001",
+      "x": 771,
+      "y": 513,
+      "width": 7,
+      "height": 5,
+      "z_order": 158
+    },
+    {
+      "id": "reg_0159",
+      "parent_id": "reg_0001",
+      "x": 745,
+      "y": 514,
+      "width": 5,
+      "height": 9,
+      "z_order": 159
+    },
+    {
+      "id": "reg_0160",
+      "parent_id": "reg_0001",
+      "x": 928,
+      "y": 514,
+      "width": 9,
+      "height": 14,
+      "z_order": 160
+    },
+    {
+      "id": "reg_0161",
+      "parent_id": "reg_0001",
+      "x": 936,
+      "y": 515,
+      "width": 5,
+      "height": 4,
+      "z_order": 161
+    },
+    {
+      "id": "reg_0162",
+      "parent_id": "reg_0001",
+      "x": 937,
+      "y": 515,
+      "width": 13,
+      "height": 9,
+      "z_order": 162
+    },
+    {
+      "id": "reg_0163",
+      "parent_id": "reg_0001",
+      "x": 779,
+      "y": 516,
+      "width": 6,
+      "height": 5,
+      "z_order": 163
+    },
+    {
+      "id": "reg_0164",
+      "parent_id": "reg_0001",
+      "x": 765,
+      "y": 517,
+      "width": 7,
+      "height": 4,
+      "z_order": 164
+    },
+    {
+      "id": "reg_0165",
+      "parent_id": "reg_0001",
+      "x": 755,
+      "y": 518,
+      "width": 9,
+      "height": 11,
+      "z_order": 165
+    },
+    {
+      "id": "reg_0166",
+      "parent_id": "reg_0001",
+      "x": 914,
+      "y": 519,
+      "width": 12,
+      "height": 9,
+      "z_order": 166
+    },
+    {
+      "id": "reg_0167",
+      "parent_id": "reg_0001",
+      "x": 765,
+      "y": 520,
+      "width": 22,
+      "height": 16,
+      "z_order": 167
+    },
+    {
+      "id": "reg_0168",
+      "parent_id": "reg_0001",
+      "x": 802,
+      "y": 520,
+      "width": 19,
+      "height": 16,
+      "z_order": 168
+    },
+    {
+      "id": "reg_0169",
+      "parent_id": "reg_0001",
+      "x": 735,
+      "y": 522,
+      "width": 11,
+      "height": 17,
+      "z_order": 169
+    },
+    {
+      "id": "reg_0170",
+      "parent_id": "reg_0001",
+      "x": 947,
+      "y": 523,
+      "width": 6,
+      "height": 4,
+      "z_order": 170
+    },
+    {
+      "id": "reg_0171",
+      "parent_id": "reg_0001",
+      "x": 807,
+      "y": 524,
+      "width": 45,
+      "height": 60,
+      "z_order": 171
+    },
+    {
+      "id": "reg_0172",
+      "parent_id": "reg_0001",
+      "x": 862,
+      "y": 525,
+      "width": 5,
+      "height": 6,
+      "z_order": 172
+    },
+    {
+      "id": "reg_0173",
+      "parent_id": "reg_0001",
+      "x": 906,
+      "y": 525,
+      "width": 6,
+      "height": 9,
+      "z_order": 173
+    },
+    {
+      "id": "reg_0174",
+      "parent_id": "reg_0001",
+      "x": 887,
+      "y": 527,
+      "width": 8,
+      "height": 10,
+      "z_order": 174
+    },
+    {
+      "id": "reg_0175",
+      "parent_id": "reg_0001",
+      "x": 966,
+      "y": 529,
+      "width": 13,
+      "height": 8,
+      "z_order": 175
+    },
+    {
+      "id": "reg_0176",
+      "parent_id": "reg_0001",
+      "x": 924,
+      "y": 530,
+      "width": 4,
+      "height": 6,
+      "z_order": 176
+    },
+    {
+      "id": "reg_0177",
+      "parent_id": "reg_0001",
+      "x": 871,
+      "y": 532,
+      "width": 5,
+      "height": 7,
+      "z_order": 177
+    },
+    {
+      "id": "reg_0178",
+      "parent_id": "reg_0001",
+      "x": 882,
+      "y": 537,
+      "width": 44,
+      "height": 20,
+      "z_order": 178
+    },
+    {
+      "id": "reg_0179",
+      "parent_id": "reg_0001",
+      "x": 968,
+      "y": 537,
+      "width": 9,
+      "height": 4,
+      "z_order": 179
+    },
+    {
+      "id": "reg_0180",
+      "parent_id": "reg_0001",
+      "x": 879,
+      "y": 538,
+      "width": 6,
+      "height": 9,
+      "z_order": 180
+    },
+    {
+      "id": "reg_0181",
+      "parent_id": "reg_0001",
+      "x": 888,
+      "y": 538,
+      "width": 9,
+      "height": 6,
+      "z_order": 181
+    },
+    {
+      "id": "reg_0182",
+      "parent_id": "reg_0001",
+      "x": 785,
+      "y": 539,
+      "width": 5,
+      "height": 6,
+      "z_order": 182
+    },
+    {
+      "id": "reg_0183",
+      "parent_id": "reg_0001",
+      "x": 795,
+      "y": 540,
+      "width": 12,
+      "height": 10,
+      "z_order": 183
+    },
+    {
+      "id": "reg_0184",
+      "parent_id": "reg_0001",
+      "x": 744,
+      "y": 541,
+      "width": 4,
+      "height": 6,
+      "z_order": 184
+    },
+    {
+      "id": "reg_0185",
+      "parent_id": "reg_0001",
+      "x": 758,
+      "y": 542,
+      "width": 7,
+      "height": 7,
+      "z_order": 185
+    },
+    {
+      "id": "reg_0186",
+      "parent_id": "reg_0001",
+      "x": 951,
+      "y": 544,
+      "width": 5,
+      "height": 4,
+      "z_order": 186
+    },
+    {
+      "id": "reg_0187",
+      "parent_id": "reg_0001",
+      "x": 859,
+      "y": 545,
+      "width": 18,
+      "height": 10,
+      "z_order": 187
+    },
+    {
+      "id": "reg_0188",
+      "parent_id": "reg_0001",
+      "x": 845,
+      "y": 549,
+      "width": 9,
+      "height": 7,
+      "z_order": 188
+    },
+    {
+      "id": "reg_0189",
+      "parent_id": "reg_0001",
+      "x": 934,
+      "y": 549,
+      "width": 7,
+      "height": 4,
+      "z_order": 189
+    },
+    {
+      "id": "reg_0190",
+      "parent_id": "reg_0001",
+      "x": 754,
+      "y": 552,
+      "width": 5,
+      "height": 6,
+      "z_order": 190
+    },
+    {
+      "id": "reg_0191",
+      "parent_id": "reg_0001",
+      "x": 800,
+      "y": 554,
+      "width": 4,
+      "height": 4,
+      "z_order": 191
+    },
+    {
+      "id": "reg_0192",
+      "parent_id": "reg_0001",
+      "x": 773,
+      "y": 555,
+      "width": 8,
+      "height": 4,
+      "z_order": 192
+    },
+    {
+      "id": "reg_0193",
+      "parent_id": "reg_0001",
+      "x": 757,
+      "y": 559,
+      "width": 5,
+      "height": 6,
+      "z_order": 193
+    },
+    {
+      "id": "reg_0194",
+      "parent_id": "reg_0001",
+      "x": 801,
+      "y": 567,
+      "width": 6,
+      "height": 4,
+      "z_order": 194
+    },
+    {
+      "id": "reg_0195",
+      "parent_id": "reg_0001",
+      "x": 850,
+      "y": 574,
+      "width": 11,
+      "height": 18,
+      "z_order": 195
+    },
+    {
+      "id": "reg_0196",
+      "parent_id": "reg_0001",
+      "x": 719,
+      "y": 584,
+      "width": 7,
+      "height": 5,
+      "z_order": 196
+    },
+    {
+      "id": "reg_0197",
+      "parent_id": "reg_0001",
+      "x": 839,
+      "y": 590,
+      "width": 7,
+      "height": 5,
+      "z_order": 197
+    },
+    {
+      "id": "reg_0198",
+      "parent_id": "reg_0001",
+      "x": 746,
+      "y": 596,
+      "width": 8,
+      "height": 6,
+      "z_order": 198
+    },
+    {
+      "id": "reg_0199",
+      "parent_id": "reg_0001",
+      "x": 858,
+      "y": 600,
+      "width": 4,
+      "height": 8,
+      "z_order": 199
+    },
+    {
+      "id": "reg_0200",
+      "parent_id": "reg_0001",
+      "x": 718,
+      "y": 603,
+      "width": 10,
+      "height": 7,
+      "z_order": 200
+    },
+    {
+      "id": "reg_0201",
+      "parent_id": "reg_0001",
+      "x": 743,
+      "y": 605,
+      "width": 15,
+      "height": 7,
+      "z_order": 201
+    },
+    {
+      "id": "reg_0202",
+      "parent_id": "reg_0001",
+      "x": 821,
+      "y": 606,
+      "width": 10,
+      "height": 4,
+      "z_order": 202
+    },
+    {
+      "id": "reg_0203",
+      "parent_id": "reg_0001",
+      "x": 721,
+      "y": 613,
+      "width": 6,
+      "height": 5,
+      "z_order": 203
+    },
+    {
+      "id": "reg_0204",
+      "parent_id": "reg_0001",
+      "x": 744,
+      "y": 614,
+      "width": 16,
+      "height": 17,
+      "z_order": 204
+    },
+    {
+      "id": "reg_0205",
+      "parent_id": "reg_0001",
+      "x": 822,
+      "y": 616,
+      "width": 54,
+      "height": 66,
+      "z_order": 205
+    },
+    {
+      "id": "reg_0206",
+      "parent_id": "reg_0001",
+      "x": 832,
+      "y": 616,
+      "width": 4,
+      "height": 8,
+      "z_order": 206
+    },
+    {
+      "id": "reg_0207",
+      "parent_id": "reg_0001",
+      "x": 761,
+      "y": 618,
+      "width": 36,
+      "height": 38,
+      "z_order": 207
+    },
+    {
+      "id": "reg_0208",
+      "parent_id": "reg_0001",
+      "x": 816,
+      "y": 619,
+      "width": 5,
+      "height": 6,
+      "z_order": 208
+    },
+    {
+      "id": "reg_0209",
+      "parent_id": "reg_0001",
+      "x": 864,
+      "y": 627,
+      "width": 4,
+      "height": 10,
+      "z_order": 209
+    },
+    {
+      "id": "reg_0210",
+      "parent_id": "reg_0001",
+      "x": 748,
+      "y": 632,
+      "width": 9,
+      "height": 8,
+      "z_order": 210
+    },
+    {
+      "id": "reg_0211",
+      "parent_id": "reg_0001",
+      "x": 820,
+      "y": 647,
+      "width": 4,
+      "height": 6,
+      "z_order": 211
+    },
+    {
+      "id": "reg_0212",
+      "parent_id": "reg_0001",
+      "x": 843,
+      "y": 685,
+      "width": 4,
+      "height": 4,
+      "z_order": 212
+    },
+    {
+      "id": "reg_0213",
+      "parent_id": "reg_0001",
+      "x": 564,
+      "y": 688,
+      "width": 4,
+      "height": 16,
+      "z_order": 213
+    },
+    {
+      "id": "reg_0214",
+      "parent_id": "reg_0001",
+      "x": 583,
+      "y": 694,
+      "width": 6,
+      "height": 10,
+      "z_order": 214
+    },
+    {
+      "id": "reg_0215",
+      "parent_id": "reg_0001",
+      "x": 570,
+      "y": 697,
+      "width": 6,
+      "height": 7,
+      "z_order": 215
+    },
+    {
+      "id": "reg_0216",
+      "parent_id": "reg_0001",
+      "x": 564,
+      "y": 706,
+      "width": 4,
+      "height": 4,
+      "z_order": 216
+    },
+    {
+      "id": "reg_0217",
+      "parent_id": "reg_0001",
+      "x": 592,
+      "y": 707,
+      "width": 4,
+      "height": 6,
+      "z_order": 217
+    },
+    {
+      "id": "reg_0218",
+      "parent_id": "reg_0001",
+      "x": 926,
+      "y": 711,
+      "width": 4,
+      "height": 4,
+      "z_order": 218
+    },
+    {
+      "id": "reg_0219",
+      "parent_id": "reg_0001",
+      "x": 950,
+      "y": 712,
+      "width": 7,
+      "height": 5,
+      "z_order": 219
+    },
+    {
+      "id": "reg_0220",
+      "parent_id": "reg_0001",
+      "x": 961,
+      "y": 712,
+      "width": 4,
+      "height": 4,
+      "z_order": 220
+    },
+    {
+      "id": "reg_0221",
+      "parent_id": "reg_0001",
+      "x": 960,
+      "y": 718,
+      "width": 7,
+      "height": 4,
+      "z_order": 221
+    },
+    {
+      "id": "reg_0222",
+      "parent_id": "reg_0001",
+      "x": 937,
+      "y": 719,
+      "width": 13,
+      "height": 12,
+      "z_order": 222
+    },
+    {
+      "id": "reg_0223",
+      "parent_id": "reg_0001",
+      "x": 969,
+      "y": 723,
+      "width": 4,
+      "height": 4,
+      "z_order": 223
+    },
+    {
+      "id": "reg_0001",
+      "parent_id": "root",
+      "x": 0,
+      "y": 0,
+      "width": 1371,
+      "height": 809,
+      "z_order": 1
+    },
+    {
+      "id": "reg_0225",
+      "parent_id": "reg_0224",
+      "x": 1317,
+      "y": 42,
+      "width": 4,
+      "height": 4,
+      "z_order": 3
+    },
+    {
+      "id": "reg_0226",
+      "parent_id": "reg_0224",
+      "x": 1312,
+      "y": 44,
+      "width": 13,
+      "height": 12,
+      "z_order": 4
+    },
+    {
+      "id": "reg_0227",
+      "parent_id": "reg_0224",
+      "x": 1290,
+      "y": 73,
+      "width": 5,
+      "height": 5,
+      "z_order": 5
+    },
+    {
+      "id": "reg_0224",
+      "parent_id": "root",
+      "x": 1290,
+      "y": 21,
+      "width": 57,
+      "height": 57,
+      "z_order": 2
+    },
+    {
+      "id": "reg_0229",
+      "parent_id": "reg_0228",
+      "x": 30,
+      "y": 22,
+      "width": 5,
+      "height": 5,
+      "z_order": 4
+    },
+    {
+      "id": "reg_0230",
+      "parent_id": "reg_0228",
+      "x": 81,
+      "y": 22,
+      "width": 5,
+      "height": 5,
+      "z_order": 5
+    },
+    {
+      "id": "reg_0231",
+      "parent_id": "reg_0228",
+      "x": 48,
+      "y": 41,
+      "width": 21,
+      "height": 18,
+      "z_order": 6
+    },
+    {
+      "id": "reg_0232",
+      "parent_id": "reg_0228",
+      "x": 30,
+      "y": 73,
+      "width": 5,
+      "height": 5,
+      "z_order": 7
+    },
+    {
+      "id": "reg_0233",
+      "parent_id": "reg_0228",
+      "x": 81,
+      "y": 73,
+      "width": 5,
+      "height": 5,
+      "z_order": 8
+    },
+    {
+      "id": "reg_0228",
+      "parent_id": "root",
+      "x": 30,
+      "y": 22,
+      "width": 56,
+      "height": 56,
+      "z_order": 3
+    },
+    {
+      "id": "reg_0235",
+      "parent_id": "reg_0234",
+      "x": 100,
+      "y": 22,
+      "width": 4,
+      "height": 5,
+      "z_order": 5
+    },
+    {
+      "id": "reg_0236",
+      "parent_id": "reg_0234",
+      "x": 283,
+      "y": 22,
+      "width": 5,
+      "height": 4,
+      "z_order": 6
+    },
+    {
+      "id": "reg_0237",
+      "parent_id": "reg_0234",
+      "x": 116,
+      "y": 35,
+      "width": 30,
+      "height": 32,
+      "z_order": 7
+    },
+    {
+      "id": "reg_0238",
+      "parent_id": "reg_0234",
+      "x": 152,
+      "y": 43,
+      "width": 59,
+      "height": 16,
+      "z_order": 8
+    },
+    {
+      "id": "reg_0239",
+      "parent_id": "reg_0234",
+      "x": 170,
+      "y": 43,
+      "width": 4,
+      "height": 4,
+      "z_order": 9
+    },
+    {
+      "id": "reg_0240",
+      "parent_id": "reg_0234",
+      "x": 196,
+      "y": 43,
+      "width": 4,
+      "height": 4,
+      "z_order": 10
+    },
+    {
+      "id": "reg_0241",
+      "parent_id": "reg_0234",
+      "x": 215,
+      "y": 48,
+      "width": 59,
+      "height": 15,
+      "z_order": 11
+    },
+    {
+      "id": "reg_0242",
+      "parent_id": "reg_0234",
+      "x": 100,
+      "y": 73,
+      "width": 5,
+      "height": 5,
+      "z_order": 12
+    },
+    {
+      "id": "reg_0243",
+      "parent_id": "reg_0234",
+      "x": 283,
+      "y": 74,
+      "width": 5,
+      "height": 4,
+      "z_order": 13
+    },
+    {
+      "id": "reg_0234",
+      "parent_id": "root",
+      "x": 100,
+      "y": 22,
+      "width": 188,
+      "height": 56,
+      "z_order": 4
+    },
+    {
+      "id": "reg_0245",
+      "parent_id": "reg_0244",
+      "x": 1220,
+      "y": 22,
+      "width": 4,
+      "height": 5,
+      "z_order": 6
+    },
+    {
+      "id": "reg_0246",
+      "parent_id": "reg_0244",
+      "x": 1272,
+      "y": 22,
+      "width": 4,
+      "height": 5,
+      "z_order": 7
+    },
+    {
+      "id": "reg_0247",
+      "parent_id": "reg_0244",
+      "x": 1220,
+      "y": 73,
+      "width": 5,
+      "height": 5,
+      "z_order": 8
+    },
+    {
+      "id": "reg_0248",
+      "parent_id": "reg_0244",
+      "x": 1272,
+      "y": 73,
+      "width": 4,
+      "height": 5,
+      "z_order": 9
+    },
+    {
+      "id": "reg_0244",
+      "parent_id": "root",
+      "x": 1220,
+      "y": 22,
+      "width": 56,
+      "height": 56,
+      "z_order": 5
+    },
+    {
+      "id": "reg_0249",
+      "parent_id": "root",
+      "x": 1021,
+      "y": 157,
+      "width": 5,
+      "height": 4,
+      "z_order": 6
+    },
+    {
+      "id": "reg_0250",
+      "parent_id": "root",
+      "x": 1003,
+      "y": 196,
+      "width": 8,
+      "height": 6,
+      "z_order": 7
+    },
+    {
+      "id": "reg_0251",
+      "parent_id": "root",
+      "x": 994,
+      "y": 208,
+      "width": 8,
+      "height": 8,
+      "z_order": 8
+    },
+    {
+      "id": "reg_0252",
+      "parent_id": "root",
+      "x": 952,
+      "y": 283,
+      "width": 16,
+      "height": 5,
+      "z_order": 9
+    },
+    {
+      "id": "reg_0253",
+      "parent_id": "root",
+      "x": 536,
+      "y": 286,
+      "width": 40,
+      "height": 2,
+      "z_order": 10
+    },
+    {
+      "id": "reg_0254",
+      "parent_id": "root",
+      "x": 600,
+      "y": 286,
+      "width": 40,
+      "height": 2,
+      "z_order": 11
+    },
+    {
+      "id": "reg_0255",
+      "parent_id": "root",
+      "x": 480,
+      "y": 291,
+      "width": 16,
+      "height": 1,
+      "z_order": 12
+    },
+    {
+      "id": "reg_0256",
+      "parent_id": "root",
+      "x": 504,
+      "y": 291,
+      "width": 128,
+      "height": 1,
+      "z_order": 13
+    },
+    {
+      "id": "reg_0258",
+      "parent_id": "reg_0257",
+      "x": 1171,
+      "y": 332,
+      "width": 5,
+      "height": 4,
+      "z_order": 15
+    },
+    {
+      "id": "reg_0257",
+      "parent_id": "root",
+      "x": 1056,
+      "y": 311,
+      "width": 134,
+      "height": 25,
+      "z_order": 14
+    },
+    {
+      "id": "reg_0259",
+      "parent_id": "root",
+      "x": 1031,
+      "y": 313,
+      "width": 14,
+      "height": 9,
+      "z_order": 15
+    },
+    {
+      "id": "reg_0260",
+      "parent_id": "root",
+      "x": 72,
+      "y": 320,
+      "width": 67,
+      "height": 23,
+      "z_order": 16
+    },
+    {
+      "id": "reg_0261",
+      "parent_id": "root",
+      "x": 196,
+      "y": 320,
+      "width": 64,
+      "height": 26,
+      "z_order": 17
+    },
+    {
+      "id": "reg_0262",
+      "parent_id": "root",
+      "x": 260,
+      "y": 320,
+      "width": 65,
+      "height": 24,
+      "z_order": 18
+    },
+    {
+      "id": "reg_0263",
+      "parent_id": "root",
+      "x": 49,
+      "y": 322,
+      "width": 21,
+      "height": 19,
+      "z_order": 19
+    },
+    {
+      "id": "reg_0264",
+      "parent_id": "root",
+      "x": 933,
+      "y": 322,
+      "width": 19,
+      "height": 19,
+      "z_order": 20
+    },
+    {
+      "id": "reg_0265",
+      "parent_id": "root",
+      "x": 1028,
+      "y": 323,
+      "width": 15,
+      "height": 8,
+      "z_order": 21
+    },
+    {
+      "id": "reg_0266",
+      "parent_id": "root",
+      "x": 1043,
+      "y": 323,
+      "width": 5,
+      "height": 11,
+      "z_order": 22
+    },
+    {
+      "id": "reg_0267",
+      "parent_id": "root",
+      "x": 140,
+      "y": 325,
+      "width": 53,
+      "height": 19,
+      "z_order": 23
+    },
+    {
+      "id": "reg_0268",
+      "parent_id": "root",
+      "x": 1171,
+      "y": 332,
+      "width": 5,
+      "height": 4,
+      "z_order": 24
+    },
+    {
+      "id": "reg_0269",
+      "parent_id": "root",
+      "x": 166,
+      "y": 343,
+      "width": 4,
+      "height": 5,
+      "z_order": 25
+    },
+    {
+      "id": "reg_0270",
+      "parent_id": "root",
+      "x": 1028,
+      "y": 347,
+      "width": 20,
+      "height": 21,
+      "z_order": 26
+    },
+    {
+      "id": "reg_0271",
+      "parent_id": "root",
+      "x": 1140,
+      "y": 350,
+      "width": 70,
+      "height": 18,
+      "z_order": 27
+    },
+    {
+      "id": "reg_0272",
+      "parent_id": "root",
+      "x": 1056,
+      "y": 351,
+      "width": 63,
+      "height": 17,
+      "z_order": 28
+    },
+    {
+      "id": "reg_0273",
+      "parent_id": "root",
+      "x": 1235,
+      "y": 351,
+      "width": 7,
+      "height": 14,
+      "z_order": 29
+    },
+    {
+      "id": "reg_0274",
+      "parent_id": "root",
+      "x": 1214,
+      "y": 354,
+      "width": 20,
+      "height": 11,
+      "z_order": 30
+    },
+    {
+      "id": "reg_0276",
+      "parent_id": "reg_0275",
+      "x": 1123,
+      "y": 355,
+      "width": 12,
+      "height": 10,
+      "z_order": 32
+    },
+    {
+      "id": "reg_0275",
+      "parent_id": "root",
+      "x": 1122,
+      "y": 355,
+      "width": 13,
+      "height": 10,
+      "z_order": 31
+    },
+    {
+      "id": "reg_0277",
+      "parent_id": "root",
+      "x": 1243,
+      "y": 355,
+      "width": 23,
+      "height": 10,
+      "z_order": 32
+    },
+    {
+      "id": "reg_0278",
+      "parent_id": "root",
+      "x": 819,
+      "y": 381,
+      "width": 10,
+      "height": 7,
+      "z_order": 33
+    },
+    {
+      "id": "reg_0279",
+      "parent_id": "root",
+      "x": 958,
+      "y": 381,
+      "width": 5,
+      "height": 4,
+      "z_order": 34
+    },
+    {
+      "id": "reg_0281",
+      "parent_id": "reg_0280",
+      "x": 879,
+      "y": 384,
+      "width": 5,
+      "height": 4,
+      "z_order": 36
+    },
+    {
+      "id": "reg_0280",
+      "parent_id": "root",
+      "x": 879,
+      "y": 382,
+      "width": 10,
+      "height": 11,
+      "z_order": 35
+    },
+    {
+      "id": "reg_0282",
+      "parent_id": "root",
+      "x": 894,
+      "y": 383,
+      "width": 7,
+      "height": 5,
+      "z_order": 36
+    },
+    {
+      "id": "reg_0283",
+      "parent_id": "root",
+      "x": 937,
+      "y": 383,
+      "width": 9,
+      "height": 6,
+      "z_order": 37
+    },
+    {
+      "id": "reg_0284",
+      "parent_id": "root",
+      "x": 956,
+      "y": 386,
+      "width": 8,
+      "height": 7,
+      "z_order": 38
+    },
+    {
+      "id": "reg_0285",
+      "parent_id": "root",
+      "x": 808,
+      "y": 387,
+      "width": 10,
+      "height": 5,
+      "z_order": 39
+    },
+    {
+      "id": "reg_0286",
+      "parent_id": "root",
+      "x": 828,
+      "y": 389,
+      "width": 11,
+      "height": 13,
+      "z_order": 40
+    },
+    {
+      "id": "reg_0287",
+      "parent_id": "root",
+      "x": 787,
+      "y": 390,
+      "width": 4,
+      "height": 4,
+      "z_order": 41
+    },
+    {
+      "id": "reg_0288",
+      "parent_id": "root",
+      "x": 791,
+      "y": 390,
+      "width": 4,
+      "height": 4,
+      "z_order": 42
+    },
+    {
+      "id": "reg_0289",
+      "parent_id": "root",
+      "x": 789,
+      "y": 395,
+      "width": 8,
+      "height": 5,
+      "z_order": 43
+    },
+    {
+      "id": "reg_0290",
+      "parent_id": "root",
+      "x": 799,
+      "y": 395,
+      "width": 8,
+      "height": 9,
+      "z_order": 44
+    },
+    {
+      "id": "reg_0291",
+      "parent_id": "root",
+      "x": 823,
+      "y": 395,
+      "width": 4,
+      "height": 8,
+      "z_order": 45
+    },
+    {
+      "id": "reg_0292",
+      "parent_id": "root",
+      "x": 827,
+      "y": 398,
+      "width": 6,
+      "height": 9,
+      "z_order": 46
+    },
+    {
+      "id": "reg_0293",
+      "parent_id": "root",
+      "x": 771,
+      "y": 400,
+      "width": 24,
+      "height": 17,
+      "z_order": 47
+    },
+    {
+      "id": "reg_0294",
+      "parent_id": "root",
+      "x": 767,
+      "y": 401,
+      "width": 10,
+      "height": 9,
+      "z_order": 48
+    },
+    {
+      "id": "reg_0295",
+      "parent_id": "root",
+      "x": 802,
+      "y": 405,
+      "width": 10,
+      "height": 4,
+      "z_order": 49
+    },
+    {
+      "id": "reg_0296",
+      "parent_id": "root",
+      "x": 793,
+      "y": 406,
+      "width": 17,
+      "height": 14,
+      "z_order": 50
+    },
+    {
+      "id": "reg_0297",
+      "parent_id": "root",
+      "x": 814,
+      "y": 406,
+      "width": 5,
+      "height": 6,
+      "z_order": 51
+    },
+    {
+      "id": "reg_0298",
+      "parent_id": "root",
+      "x": 846,
+      "y": 408,
+      "width": 5,
+      "height": 4,
+      "z_order": 52
+    },
+    {
+      "id": "reg_0299",
+      "parent_id": "root",
+      "x": 823,
+      "y": 411,
+      "width": 5,
+      "height": 6,
+      "z_order": 53
+    },
+    {
+      "id": "reg_0300",
+      "parent_id": "root",
+      "x": 760,
+      "y": 412,
+      "width": 4,
+      "height": 5,
+      "z_order": 54
+    },
+    {
+      "id": "reg_0302",
+      "parent_id": "reg_0301",
+      "x": 831,
+      "y": 414,
+      "width": 4,
+      "height": 7,
+      "z_order": 56
+    },
+    {
+      "id": "reg_0301",
+      "parent_id": "root",
+      "x": 828,
+      "y": 412,
+      "width": 9,
+      "height": 15,
+      "z_order": 55
+    },
+    {
+      "id": "reg_0303",
+      "parent_id": "root",
+      "x": 816,
+      "y": 414,
+      "width": 7,
+      "height": 4,
+      "z_order": 56
+    },
+    {
+      "id": "reg_0304",
+      "parent_id": "root",
+      "x": 765,
+      "y": 415,
+      "width": 4,
+      "height": 4,
+      "z_order": 57
+    },
+    {
+      "id": "reg_0305",
+      "parent_id": "root",
+      "x": 835,
+      "y": 415,
+      "width": 9,
+      "height": 14,
+      "z_order": 58
+    },
+    {
+      "id": "reg_0306",
+      "parent_id": "root",
+      "x": 845,
+      "y": 415,
+      "width": 6,
+      "height": 8,
+      "z_order": 59
+    },
+    {
+      "id": "reg_0308",
+      "parent_id": "reg_0307",
+      "x": 828,
+      "y": 420,
+      "width": 8,
+      "height": 7,
+      "z_order": 61
+    },
+    {
+      "id": "reg_0309",
+      "parent_id": "reg_0307",
+      "x": 814,
+      "y": 421,
+      "width": 6,
+      "height": 4,
+      "z_order": 62
+    },
+    {
+      "id": "reg_0310",
+      "parent_id": "reg_0307",
+      "x": 832,
+      "y": 429,
+      "width": 4,
+      "height": 4,
+      "z_order": 63
+    },
+    {
+      "id": "reg_0307",
+      "parent_id": "root",
+      "x": 805,
+      "y": 420,
+      "width": 31,
+      "height": 31,
+      "z_order": 60
+    },
+    {
+      "id": "reg_0311",
+      "parent_id": "root",
+      "x": 928,
+      "y": 422,
+      "width": 4,
+      "height": 5,
+      "z_order": 61
+    },
+    {
+      "id": "reg_0312",
+      "parent_id": "root",
+      "x": 764,
+      "y": 424,
+      "width": 4,
+      "height": 4,
+      "z_order": 62
+    },
+    {
+      "id": "reg_0313",
+      "parent_id": "root",
+      "x": 771,
+      "y": 424,
+      "width": 10,
+      "height": 5,
+      "z_order": 63
+    },
+    {
+      "id": "reg_0314",
+      "parent_id": "root",
+      "x": 716,
+      "y": 429,
+      "width": 11,
+      "height": 5,
+      "z_order": 64
+    },
+    {
+      "id": "reg_0315",
+      "parent_id": "root",
+      "x": 729,
+      "y": 429,
+      "width": 7,
+      "height": 10,
+      "z_order": 65
+    },
+    {
+      "id": "reg_0316",
+      "parent_id": "root",
+      "x": 784,
+      "y": 429,
+      "width": 8,
+      "height": 8,
+      "z_order": 66
+    },
+    {
+      "id": "reg_0317",
+      "parent_id": "root",
+      "x": 940,
+      "y": 429,
+      "width": 6,
+      "height": 4,
+      "z_order": 67
+    },
+    {
+      "id": "reg_0318",
+      "parent_id": "root",
+      "x": 777,
+      "y": 430,
+      "width": 7,
+      "height": 7,
+      "z_order": 68
+    },
+    {
+      "id": "reg_0319",
+      "parent_id": "root",
+      "x": 831,
+      "y": 430,
+      "width": 8,
+      "height": 5,
+      "z_order": 69
+    },
+    {
+      "id": "reg_0320",
+      "parent_id": "root",
+      "x": 840,
+      "y": 431,
+      "width": 6,
+      "height": 4,
+      "z_order": 70
+    },
+    {
+      "id": "reg_0321",
+      "parent_id": "root",
+      "x": 759,
+      "y": 432,
+      "width": 16,
+      "height": 10,
+      "z_order": 71
+    },
+    {
+      "id": "reg_0322",
+      "parent_id": "root",
+      "x": 798,
+      "y": 432,
+      "width": 7,
+      "height": 8,
+      "z_order": 72
+    },
+    {
+      "id": "reg_0323",
+      "parent_id": "root",
+      "x": 868,
+      "y": 433,
+      "width": 4,
+      "height": 4,
+      "z_order": 73
+    },
+    {
+      "id": "reg_0324",
+      "parent_id": "root",
+      "x": 930,
+      "y": 435,
+      "width": 7,
+      "height": 5,
+      "z_order": 74
+    },
+    {
+      "id": "reg_0325",
+      "parent_id": "root",
+      "x": 794,
+      "y": 436,
+      "width": 5,
+      "height": 4,
+      "z_order": 75
+    },
+    {
+      "id": "reg_0326",
+      "parent_id": "root",
+      "x": 738,
+      "y": 440,
+      "width": 13,
+      "height": 12,
+      "z_order": 76
+    },
+    {
+      "id": "reg_0327",
+      "parent_id": "root",
+      "x": 858,
+      "y": 440,
+      "width": 10,
+      "height": 5,
+      "z_order": 77
+    },
+    {
+      "id": "reg_0328",
+      "parent_id": "root",
+      "x": 732,
+      "y": 441,
+      "width": 7,
+      "height": 9,
+      "z_order": 78
+    },
+    {
+      "id": "reg_0329",
+      "parent_id": "root",
+      "x": 741,
+      "y": 442,
+      "width": 15,
+      "height": 15,
+      "z_order": 79
+    },
+    {
+      "id": "reg_0330",
+      "parent_id": "root",
+      "x": 757,
+      "y": 442,
+      "width": 7,
+      "height": 11,
+      "z_order": 80
+    },
+    {
+      "id": "reg_0331",
+      "parent_id": "root",
+      "x": 764,
+      "y": 443,
+      "width": 12,
+      "height": 7,
+      "z_order": 81
+    },
+    {
+      "id": "reg_0332",
+      "parent_id": "root",
+      "x": 913,
+      "y": 443,
+      "width": 8,
+      "height": 5,
+      "z_order": 82
+    },
+    {
+      "id": "reg_0333",
+      "parent_id": "root",
+      "x": 947,
+      "y": 443,
+      "width": 4,
+      "height": 5,
+      "z_order": 83
+    },
+    {
+      "id": "reg_0335",
+      "parent_id": "reg_0334",
+      "x": 817,
+      "y": 459,
+      "width": 6,
+      "height": 6,
+      "z_order": 85
+    },
+    {
+      "id": "reg_0336",
+      "parent_id": "reg_0334",
+      "x": 864,
+      "y": 465,
+      "width": 4,
+      "height": 7,
+      "z_order": 86
+    },
+    {
+      "id": "reg_0337",
+      "parent_id": "reg_0334",
+      "x": 826,
+      "y": 475,
+      "width": 18,
+      "height": 16,
+      "z_order": 87
+    },
+    {
+      "id": "reg_0338",
+      "parent_id": "reg_0334",
+      "x": 840,
+      "y": 491,
+      "width": 5,
+      "height": 5,
+      "z_order": 88
+    },
+    {
+      "id": "reg_0339",
+      "parent_id": "reg_0334",
+      "x": 866,
+      "y": 495,
+      "width": 4,
+      "height": 5,
+      "z_order": 89
+    },
+    {
+      "id": "reg_0340",
+      "parent_id": "reg_0334",
+      "x": 853,
+      "y": 500,
+      "width": 18,
+      "height": 20,
+      "z_order": 90
+    },
+    {
+      "id": "reg_0341",
+      "parent_id": "reg_0334",
+      "x": 859,
+      "y": 521,
+      "width": 5,
+      "height": 6,
+      "z_order": 91
+    },
+    {
+      "id": "reg_0342",
+      "parent_id": "reg_0334",
+      "x": 816,
+      "y": 524,
+      "width": 11,
+      "height": 10,
+      "z_order": 92
+    },
+    {
+      "id": "reg_0343",
+      "parent_id": "reg_0334",
+      "x": 828,
+      "y": 528,
+      "width": 4,
+      "height": 6,
+      "z_order": 93
+    },
+    {
+      "id": "reg_0344",
+      "parent_id": "reg_0334",
+      "x": 853,
+      "y": 528,
+      "width": 9,
+      "height": 13,
+      "z_order": 94
+    },
+    {
+      "id": "reg_0345",
+      "parent_id": "reg_0334",
+      "x": 843,
+      "y": 532,
+      "width": 4,
+      "height": 5,
+      "z_order": 95
+    },
+    {
+      "id": "reg_0346",
+      "parent_id": "reg_0334",
+      "x": 871,
+      "y": 533,
+      "width": 4,
+      "height": 4,
+      "z_order": 96
+    },
+    {
+      "id": "reg_0347",
+      "parent_id": "reg_0334",
+      "x": 824,
+      "y": 538,
+      "width": 12,
+      "height": 6,
+      "z_order": 97
+    },
+    {
+      "id": "reg_0348",
+      "parent_id": "reg_0334",
+      "x": 837,
+      "y": 538,
+      "width": 10,
+      "height": 6,
+      "z_order": 98
+    },
+    {
+      "id": "reg_0334",
+      "parent_id": "root",
+      "x": 816,
+      "y": 444,
+      "width": 61,
+      "height": 100,
+      "z_order": 84
+    },
+    {
+      "id": "reg_0349",
+      "parent_id": "root",
+      "x": 885,
+      "y": 445,
+      "width": 25,
+      "height": 59,
+      "z_order": 85
+    },
+    {
+      "id": "reg_0350",
+      "parent_id": "root",
+      "x": 935,
+      "y": 445,
+      "width": 5,
+      "height": 5,
+      "z_order": 86
+    },
+    {
+      "id": "reg_0351",
+      "parent_id": "root",
+      "x": 877,
+      "y": 446,
+      "width": 5,
+      "height": 4,
+      "z_order": 87
+    },
+    {
+      "id": "reg_0353",
+      "parent_id": "reg_0352",
+      "x": 929,
+      "y": 458,
+      "width": 8,
+      "height": 13,
+      "z_order": 89
+    },
+    {
+      "id": "reg_0352",
+      "parent_id": "root",
+      "x": 922,
+      "y": 446,
+      "width": 30,
+      "height": 25,
+      "z_order": 88
+    },
+    {
+      "id": "reg_0354",
+      "parent_id": "root",
+      "x": 949,
+      "y": 446,
+      "width": 29,
+      "height": 31,
+      "z_order": 89
+    },
+    {
+      "id": "reg_0355",
+      "parent_id": "root",
+      "x": 974,
+      "y": 446,
+      "width": 8,
+      "height": 5,
+      "z_order": 90
+    },
+    {
+      "id": "reg_0357",
+      "parent_id": "reg_0356",
+      "x": 760,
+      "y": 454,
+      "width": 5,
+      "height": 8,
+      "z_order": 92
+    },
+    {
+      "id": "reg_0358",
+      "parent_id": "reg_0356",
+      "x": 764,
+      "y": 461,
+      "width": 4,
+      "height": 4,
+      "z_order": 93
+    },
+    {
+      "id": "reg_0359",
+      "parent_id": "reg_0356",
+      "x": 764,
+      "y": 465,
+      "width": 11,
+      "height": 9,
+      "z_order": 94
+    },
+    {
+      "id": "reg_0360",
+      "parent_id": "reg_0356",
+      "x": 776,
+      "y": 468,
+      "width": 4,
+      "height": 4,
+      "z_order": 95
+    },
+    {
+      "id": "reg_0356",
+      "parent_id": "root",
+      "x": 760,
+      "y": 447,
+      "width": 30,
+      "height": 27,
+      "z_order": 91
+    },
+    {
+      "id": "reg_0361",
+      "parent_id": "root",
+      "x": 756,
+      "y": 449,
+      "width": 15,
+      "height": 13,
+      "z_order": 92
+    },
+    {
+      "id": "reg_0362",
+      "parent_id": "root",
+      "x": 805,
+      "y": 449,
+      "width": 5,
+      "height": 4,
+      "z_order": 93
+    },
+    {
+      "id": "reg_0364",
+      "parent_id": "reg_0363",
+      "x": 746,
+      "y": 460,
+      "width": 4,
+      "height": 4,
+      "z_order": 95
+    },
+    {
+      "id": "reg_0363",
+      "parent_id": "root",
+      "x": 745,
+      "y": 451,
+      "width": 11,
+      "height": 13,
+      "z_order": 94
+    },
+    {
+      "id": "reg_0365",
+      "parent_id": "root",
+      "x": 918,
+      "y": 451,
+      "width": 4,
+      "height": 5,
+      "z_order": 95
+    },
+    {
+      "id": "reg_0366",
+      "parent_id": "root",
+      "x": 820,
+      "y": 452,
+      "width": 6,
+      "height": 6,
+      "z_order": 96
+    },
+    {
+      "id": "reg_0367",
+      "parent_id": "root",
+      "x": 816,
+      "y": 453,
+      "width": 9,
+      "height": 13,
+      "z_order": 97
+    },
+    {
+      "id": "reg_0368",
+      "parent_id": "root",
+      "x": 800,
+      "y": 454,
+      "width": 11,
+      "height": 19,
+      "z_order": 98
+    },
+    {
+      "id": "reg_0369",
+      "parent_id": "root",
+      "x": 827,
+      "y": 454,
+      "width": 7,
+      "height": 4,
+      "z_order": 99
+    },
+    {
+      "id": "reg_0370",
+      "parent_id": "root",
+      "x": 874,
+      "y": 458,
+      "width": 4,
+      "height": 5,
+      "z_order": 100
+    },
+    {
+      "id": "reg_0371",
+      "parent_id": "root",
+      "x": 794,
+      "y": 461,
+      "width": 4,
+      "height": 6,
+      "z_order": 101
+    },
+    {
+      "id": "reg_0372",
+      "parent_id": "root",
+      "x": 902,
+      "y": 461,
+      "width": 4,
+      "height": 6,
+      "z_order": 102
+    },
+    {
+      "id": "reg_0373",
+      "parent_id": "root",
+      "x": 696,
+      "y": 462,
+      "width": 5,
+      "height": 5,
+      "z_order": 103
+    },
+    {
+      "id": "reg_0374",
+      "parent_id": "root",
+      "x": 941,
+      "y": 462,
+      "width": 5,
+      "height": 6,
+      "z_order": 104
+    },
+    {
+      "id": "reg_0375",
+      "parent_id": "root",
+      "x": 861,
+      "y": 464,
+      "width": 9,
+      "height": 12,
+      "z_order": 105
+    },
+    {
+      "id": "reg_0376",
+      "parent_id": "root",
+      "x": 746,
+      "y": 465,
+      "width": 12,
+      "height": 6,
+      "z_order": 106
+    },
+    {
+      "id": "reg_0378",
+      "parent_id": "reg_0377",
+      "x": 875,
+      "y": 472,
+      "width": 4,
+      "height": 5,
+      "z_order": 108
+    },
+    {
+      "id": "reg_0377",
+      "parent_id": "root",
+      "x": 869,
+      "y": 465,
+      "width": 15,
+      "height": 17,
+      "z_order": 107
+    },
+    {
+      "id": "reg_0379",
+      "parent_id": "root",
+      "x": 966,
+      "y": 465,
+      "width": 5,
+      "height": 6,
+      "z_order": 108
+    },
+    {
+      "id": "reg_0380",
+      "parent_id": "root",
+      "x": 854,
+      "y": 466,
+      "width": 4,
+      "height": 4,
+      "z_order": 109
+    },
+    {
+      "id": "reg_0381",
+      "parent_id": "root",
+      "x": 810,
+      "y": 467,
+      "width": 6,
+      "height": 6,
+      "z_order": 110
+    },
+    {
+      "id": "reg_0382",
+      "parent_id": "root",
+      "x": 913,
+      "y": 467,
+      "width": 7,
+      "height": 9,
+      "z_order": 111
+    },
+    {
+      "id": "reg_0383",
+      "parent_id": "root",
+      "x": 818,
+      "y": 469,
+      "width": 12,
+      "height": 6,
+      "z_order": 112
+    },
+    {
+      "id": "reg_0384",
+      "parent_id": "root",
+      "x": 908,
+      "y": 469,
+      "width": 4,
+      "height": 5,
+      "z_order": 113
+    },
+    {
+      "id": "reg_0385",
+      "parent_id": "root",
+      "x": 941,
+      "y": 469,
+      "width": 6,
+      "height": 6,
+      "z_order": 114
+    },
+    {
+      "id": "reg_0386",
+      "parent_id": "root",
+      "x": 926,
+      "y": 471,
+      "width": 7,
+      "height": 5,
+      "z_order": 115
+    },
+    {
+      "id": "reg_0387",
+      "parent_id": "root",
+      "x": 786,
+      "y": 472,
+      "width": 7,
+      "height": 6,
+      "z_order": 116
+    },
+    {
+      "id": "reg_0388",
+      "parent_id": "root",
+      "x": 964,
+      "y": 473,
+      "width": 4,
+      "height": 7,
+      "z_order": 117
+    },
+    {
+      "id": "reg_0389",
+      "parent_id": "root",
+      "x": 917,
+      "y": 474,
+      "width": 7,
+      "height": 7,
+      "z_order": 118
+    },
+    {
+      "id": "reg_0390",
+      "parent_id": "root",
+      "x": 791,
+      "y": 475,
+      "width": 5,
+      "height": 7,
+      "z_order": 119
+    },
+    {
+      "id": "reg_0391",
+      "parent_id": "root",
+      "x": 750,
+      "y": 476,
+      "width": 5,
+      "height": 5,
+      "z_order": 120
+    },
+    {
+      "id": "reg_0392",
+      "parent_id": "root",
+      "x": 754,
+      "y": 477,
+      "width": 8,
+      "height": 7,
+      "z_order": 121
+    },
+    {
+      "id": "reg_0393",
+      "parent_id": "root",
+      "x": 926,
+      "y": 477,
+      "width": 6,
+      "height": 4,
+      "z_order": 122
+    },
+    {
+      "id": "reg_0394",
+      "parent_id": "root",
+      "x": 765,
+      "y": 478,
+      "width": 6,
+      "height": 4,
+      "z_order": 123
+    },
+    {
+      "id": "reg_0395",
+      "parent_id": "root",
+      "x": 773,
+      "y": 478,
+      "width": 12,
+      "height": 8,
+      "z_order": 124
+    },
+    {
+      "id": "reg_0396",
+      "parent_id": "root",
+      "x": 947,
+      "y": 478,
+      "width": 10,
+      "height": 8,
+      "z_order": 125
+    },
+    {
+      "id": "reg_0397",
+      "parent_id": "root",
+      "x": 934,
+      "y": 479,
+      "width": 7,
+      "height": 4,
+      "z_order": 126
+    },
+    {
+      "id": "reg_0398",
+      "parent_id": "root",
+      "x": 974,
+      "y": 480,
+      "width": 4,
+      "height": 5,
+      "z_order": 127
+    },
+    {
+      "id": "reg_0399",
+      "parent_id": "root",
+      "x": 921,
+      "y": 482,
+      "width": 5,
+      "height": 4,
+      "z_order": 128
+    },
+    {
+      "id": "reg_0400",
+      "parent_id": "root",
+      "x": 755,
+      "y": 485,
+      "width": 4,
+      "height": 6,
+      "z_order": 129
+    },
+    {
+      "id": "reg_0401",
+      "parent_id": "root",
+      "x": 780,
+      "y": 485,
+      "width": 8,
+      "height": 7,
+      "z_order": 130
+    },
+    {
+      "id": "reg_0402",
+      "parent_id": "root",
+      "x": 760,
+      "y": 486,
+      "width": 6,
+      "height": 5,
+      "z_order": 131
+    },
+    {
+      "id": "reg_0403",
+      "parent_id": "root",
+      "x": 926,
+      "y": 486,
+      "width": 5,
+      "height": 4,
+      "z_order": 132
+    },
+    {
+      "id": "reg_0404",
+      "parent_id": "root",
+      "x": 944,
+      "y": 486,
+      "width": 9,
+      "height": 6,
+      "z_order": 133
+    },
+    {
+      "id": "reg_0405",
+      "parent_id": "root",
+      "x": 908,
+      "y": 487,
+      "width": 11,
+      "height": 10,
+      "z_order": 134
+    },
+    {
+      "id": "reg_0406",
+      "parent_id": "root",
+      "x": 807,
+      "y": 488,
+      "width": 4,
+      "height": 5,
+      "z_order": 135
+    },
+    {
+      "id": "reg_0407",
+      "parent_id": "root",
+      "x": 818,
+      "y": 489,
+      "width": 5,
+      "height": 4,
+      "z_order": 136
+    },
+    {
+      "id": "reg_0408",
+      "parent_id": "root",
+      "x": 750,
+      "y": 490,
+      "width": 24,
+      "height": 15,
+      "z_order": 137
+    },
+    {
+      "id": "reg_0410",
+      "parent_id": "reg_0409",
+      "x": 942,
+      "y": 504,
+      "width": 4,
+      "height": 4,
+      "z_order": 139
+    },
+    {
+      "id": "reg_0409",
+      "parent_id": "root",
+      "x": 942,
+      "y": 490,
+      "width": 23,
+      "height": 18,
+      "z_order": 138
+    },
+    {
+      "id": "reg_0411",
+      "parent_id": "root",
+      "x": 881,
+      "y": 492,
+      "width": 4,
+      "height": 4,
+      "z_order": 139
+    },
+    {
+      "id": "reg_0412",
+      "parent_id": "root",
+      "x": 774,
+      "y": 493,
+      "width": 20,
+      "height": 7,
+      "z_order": 140
+    },
+    {
+      "id": "reg_0413",
+      "parent_id": "root",
+      "x": 763,
+      "y": 500,
+      "width": 5,
+      "height": 5,
+      "z_order": 141
+    },
+    {
+      "id": "reg_0414",
+      "parent_id": "root",
+      "x": 742,
+      "y": 501,
+      "width": 9,
+      "height": 5,
+      "z_order": 142
+    },
+    {
+      "id": "reg_0415",
+      "parent_id": "root",
+      "x": 970,
+      "y": 501,
+      "width": 9,
+      "height": 5,
+      "z_order": 143
+    },
+    {
+      "id": "reg_0416",
+      "parent_id": "root",
+      "x": 780,
+      "y": 502,
+      "width": 6,
+      "height": 8,
+      "z_order": 144
+    },
+    {
+      "id": "reg_0417",
+      "parent_id": "root",
+      "x": 911,
+      "y": 502,
+      "width": 10,
+      "height": 5,
+      "z_order": 145
+    },
+    {
+      "id": "reg_0418",
+      "parent_id": "root",
+      "x": 751,
+      "y": 504,
+      "width": 5,
+      "height": 9,
+      "z_order": 146
+    },
+    {
+      "id": "reg_0419",
+      "parent_id": "root",
+      "x": 935,
+      "y": 504,
+      "width": 11,
+      "height": 8,
+      "z_order": 147
+    },
+    {
+      "id": "reg_0420",
+      "parent_id": "root",
+      "x": 757,
+      "y": 505,
+      "width": 13,
+      "height": 7,
+      "z_order": 148
+    },
+    {
+      "id": "reg_0421",
+      "parent_id": "root",
+      "x": 746,
+      "y": 506,
+      "width": 4,
+      "height": 5,
+      "z_order": 149
+    },
+    {
+      "id": "reg_0422",
+      "parent_id": "root",
+      "x": 972,
+      "y": 507,
+      "width": 8,
+      "height": 8,
+      "z_order": 150
+    },
+    {
+      "id": "reg_0423",
+      "parent_id": "root",
+      "x": 773,
+      "y": 508,
+      "width": 6,
+      "height": 4,
+      "z_order": 151
+    },
+    {
+      "id": "reg_0424",
+      "parent_id": "root",
+      "x": 920,
+      "y": 508,
+      "width": 11,
+      "height": 11,
+      "z_order": 152
+    },
+    {
+      "id": "reg_0425",
+      "parent_id": "root",
+      "x": 894,
+      "y": 509,
+      "width": 5,
+      "height": 5,
+      "z_order": 153
+    },
+    {
+      "id": "reg_0426",
+      "parent_id": "root",
+      "x": 872,
+      "y": 510,
+      "width": 11,
+      "height": 10,
+      "z_order": 154
+    },
+    {
+      "id": "reg_0427",
+      "parent_id": "root",
+      "x": 740,
+      "y": 511,
+      "width": 7,
+      "height": 17,
+      "z_order": 155
+    },
+    {
+      "id": "reg_0428",
+      "parent_id": "root",
+      "x": 755,
+      "y": 511,
+      "width": 13,
+      "height": 6,
+      "z_order": 156
+    },
+    {
+      "id": "reg_0429",
+      "parent_id": "root",
+      "x": 916,
+      "y": 512,
+      "width": 4,
+      "height": 4,
+      "z_order": 157
+    },
+    {
+      "id": "reg_0430",
+      "parent_id": "root",
+      "x": 771,
+      "y": 513,
+      "width": 7,
+      "height": 5,
+      "z_order": 158
+    },
+    {
+      "id": "reg_0431",
+      "parent_id": "root",
+      "x": 745,
+      "y": 514,
+      "width": 5,
+      "height": 9,
+      "z_order": 159
+    },
+    {
+      "id": "reg_0432",
+      "parent_id": "root",
+      "x": 928,
+      "y": 514,
+      "width": 9,
+      "height": 14,
+      "z_order": 160
+    },
+    {
+      "id": "reg_0433",
+      "parent_id": "root",
+      "x": 936,
+      "y": 515,
+      "width": 5,
+      "height": 4,
+      "z_order": 161
+    },
+    {
+      "id": "reg_0434",
+      "parent_id": "root",
+      "x": 937,
+      "y": 515,
+      "width": 13,
+      "height": 9,
+      "z_order": 162
+    },
+    {
+      "id": "reg_0435",
+      "parent_id": "root",
+      "x": 779,
+      "y": 516,
+      "width": 6,
+      "height": 5,
+      "z_order": 163
+    },
+    {
+      "id": "reg_0436",
+      "parent_id": "root",
+      "x": 765,
+      "y": 517,
+      "width": 7,
+      "height": 4,
+      "z_order": 164
+    },
+    {
+      "id": "reg_0437",
+      "parent_id": "root",
+      "x": 755,
+      "y": 518,
+      "width": 9,
+      "height": 11,
+      "z_order": 165
+    },
+    {
+      "id": "reg_0439",
+      "parent_id": "reg_0438",
+      "x": 922,
+      "y": 520,
+      "width": 4,
+      "height": 5,
+      "z_order": 167
+    },
+    {
+      "id": "reg_0438",
+      "parent_id": "root",
+      "x": 914,
+      "y": 519,
+      "width": 12,
+      "height": 9,
+      "z_order": 166
+    },
+    {
+      "id": "reg_0440",
+      "parent_id": "root",
+      "x": 765,
+      "y": 520,
+      "width": 22,
+      "height": 16,
+      "z_order": 167
+    },
+    {
+      "id": "reg_0441",
+      "parent_id": "root",
+      "x": 802,
+      "y": 520,
+      "width": 19,
+      "height": 16,
+      "z_order": 168
+    },
+    {
+      "id": "reg_0442",
+      "parent_id": "root",
+      "x": 735,
+      "y": 522,
+      "width": 11,
+      "height": 17,
+      "z_order": 169
+    },
+    {
+      "id": "reg_0443",
+      "parent_id": "root",
+      "x": 947,
+      "y": 523,
+      "width": 6,
+      "height": 4,
+      "z_order": 170
+    },
+    {
+      "id": "reg_0445",
+      "parent_id": "reg_0444",
+      "x": 834,
+      "y": 524,
+      "width": 14,
+      "height": 13,
+      "z_order": 172
+    },
+    {
+      "id": "reg_0446",
+      "parent_id": "reg_0444",
+      "x": 807,
+      "y": 558,
+      "width": 9,
+      "height": 9,
+      "z_order": 173
+    },
+    {
+      "id": "reg_0447",
+      "parent_id": "reg_0444",
+      "x": 807,
+      "y": 562,
+      "width": 25,
+      "height": 22,
+      "z_order": 174
+    },
+    {
+      "id": "reg_0444",
+      "parent_id": "root",
+      "x": 807,
+      "y": 524,
+      "width": 45,
+      "height": 60,
+      "z_order": 171
+    },
+    {
+      "id": "reg_0448",
+      "parent_id": "root",
+      "x": 862,
+      "y": 525,
+      "width": 5,
+      "height": 6,
+      "z_order": 172
+    },
+    {
+      "id": "reg_0449",
+      "parent_id": "root",
+      "x": 906,
+      "y": 525,
+      "width": 6,
+      "height": 9,
+      "z_order": 173
+    },
+    {
+      "id": "reg_0450",
+      "parent_id": "root",
+      "x": 887,
+      "y": 527,
+      "width": 8,
+      "height": 10,
+      "z_order": 174
+    },
+    {
+      "id": "reg_0451",
+      "parent_id": "root",
+      "x": 966,
+      "y": 529,
+      "width": 13,
+      "height": 8,
+      "z_order": 175
+    },
+    {
+      "id": "reg_0452",
+      "parent_id": "root",
+      "x": 924,
+      "y": 530,
+      "width": 4,
+      "height": 6,
+      "z_order": 176
+    },
+    {
+      "id": "reg_0453",
+      "parent_id": "root",
+      "x": 871,
+      "y": 532,
+      "width": 5,
+      "height": 7,
+      "z_order": 177
+    },
+    {
+      "id": "reg_0455",
+      "parent_id": "reg_0454",
+      "x": 902,
+      "y": 539,
+      "width": 24,
+      "height": 18,
+      "z_order": 179
+    },
+    {
+      "id": "reg_0456",
+      "parent_id": "reg_0454",
+      "x": 897,
+      "y": 544,
+      "width": 4,
+      "height": 13,
+      "z_order": 180
+    },
+    {
+      "id": "reg_0457",
+      "parent_id": "reg_0454",
+      "x": 882,
+      "y": 546,
+      "width": 14,
+      "height": 11,
+      "z_order": 181
+    },
+    {
+      "id": "reg_0454",
+      "parent_id": "root",
+      "x": 882,
+      "y": 537,
+      "width": 44,
+      "height": 20,
+      "z_order": 178
+    },
+    {
+      "id": "reg_0458",
+      "parent_id": "root",
+      "x": 968,
+      "y": 537,
+      "width": 9,
+      "height": 4,
+      "z_order": 179
+    },
+    {
+      "id": "reg_0459",
+      "parent_id": "root",
+      "x": 879,
+      "y": 538,
+      "width": 6,
+      "height": 9,
+      "z_order": 180
+    },
+    {
+      "id": "reg_0460",
+      "parent_id": "root",
+      "x": 888,
+      "y": 538,
+      "width": 9,
+      "height": 6,
+      "z_order": 181
+    },
+    {
+      "id": "reg_0461",
+      "parent_id": "root",
+      "x": 785,
+      "y": 539,
+      "width": 5,
+      "height": 6,
+      "z_order": 182
+    },
+    {
+      "id": "reg_0462",
+      "parent_id": "root",
+      "x": 795,
+      "y": 540,
+      "width": 12,
+      "height": 10,
+      "z_order": 183
+    },
+    {
+      "id": "reg_0463",
+      "parent_id": "root",
+      "x": 744,
+      "y": 541,
+      "width": 4,
+      "height": 6,
+      "z_order": 184
+    },
+    {
+      "id": "reg_0464",
+      "parent_id": "root",
+      "x": 758,
+      "y": 542,
+      "width": 7,
+      "height": 7,
+      "z_order": 185
+    },
+    {
+      "id": "reg_0465",
+      "parent_id": "root",
+      "x": 951,
+      "y": 544,
+      "width": 5,
+      "height": 4,
+      "z_order": 186
+    },
+    {
+      "id": "reg_0467",
+      "parent_id": "reg_0466",
+      "x": 869,
+      "y": 545,
+      "width": 8,
+      "height": 4,
+      "z_order": 188
+    },
+    {
+      "id": "reg_0466",
+      "parent_id": "root",
+      "x": 859,
+      "y": 545,
+      "width": 18,
+      "height": 10,
+      "z_order": 187
+    },
+    {
+      "id": "reg_0468",
+      "parent_id": "root",
+      "x": 845,
+      "y": 549,
+      "width": 9,
+      "height": 7,
+      "z_order": 188
+    },
+    {
+      "id": "reg_0469",
+      "parent_id": "root",
+      "x": 934,
+      "y": 549,
+      "width": 7,
+      "height": 4,
+      "z_order": 189
+    },
+    {
+      "id": "reg_0470",
+      "parent_id": "root",
+      "x": 754,
+      "y": 552,
+      "width": 5,
+      "height": 6,
+      "z_order": 190
+    },
+    {
+      "id": "reg_0471",
+      "parent_id": "root",
+      "x": 800,
+      "y": 554,
+      "width": 4,
+      "height": 4,
+      "z_order": 191
+    },
+    {
+      "id": "reg_0472",
+      "parent_id": "root",
+      "x": 773,
+      "y": 555,
+      "width": 8,
+      "height": 4,
+      "z_order": 192
+    },
+    {
+      "id": "reg_0473",
+      "parent_id": "root",
+      "x": 757,
+      "y": 559,
+      "width": 5,
+      "height": 6,
+      "z_order": 193
+    },
+    {
+      "id": "reg_0474",
+      "parent_id": "root",
+      "x": 801,
+      "y": 567,
+      "width": 6,
+      "height": 4,
+      "z_order": 194
+    },
+    {
+      "id": "reg_0475",
+      "parent_id": "root",
+      "x": 850,
+      "y": 574,
+      "width": 11,
+      "height": 18,
+      "z_order": 195
+    },
+    {
+      "id": "reg_0476",
+      "parent_id": "root",
+      "x": 719,
+      "y": 584,
+      "width": 7,
+      "height": 5,
+      "z_order": 196
+    },
+    {
+      "id": "reg_0477",
+      "parent_id": "root",
+      "x": 839,
+      "y": 590,
+      "width": 7,
+      "height": 5,
+      "z_order": 197
+    },
+    {
+      "id": "reg_0478",
+      "parent_id": "root",
+      "x": 746,
+      "y": 596,
+      "width": 8,
+      "height": 6,
+      "z_order": 198
+    },
+    {
+      "id": "reg_0479",
+      "parent_id": "root",
+      "x": 858,
+      "y": 600,
+      "width": 4,
+      "height": 8,
+      "z_order": 199
+    },
+    {
+      "id": "reg_0480",
+      "parent_id": "root",
+      "x": 718,
+      "y": 603,
+      "width": 10,
+      "height": 7,
+      "z_order": 200
+    },
+    {
+      "id": "reg_0481",
+      "parent_id": "root",
+      "x": 743,
+      "y": 605,
+      "width": 15,
+      "height": 7,
+      "z_order": 201
+    },
+    {
+      "id": "reg_0482",
+      "parent_id": "root",
+      "x": 821,
+      "y": 606,
+      "width": 10,
+      "height": 4,
+      "z_order": 202
+    },
+    {
+      "id": "reg_0483",
+      "parent_id": "root",
+      "x": 721,
+      "y": 613,
+      "width": 6,
+      "height": 5,
+      "z_order": 203
+    },
+    {
+      "id": "reg_0484",
+      "parent_id": "root",
+      "x": 744,
+      "y": 614,
+      "width": 16,
+      "height": 17,
+      "z_order": 204
+    },
+    {
+      "id": "reg_0486",
+      "parent_id": "reg_0485",
+      "x": 832,
+      "y": 616,
+      "width": 4,
+      "height": 8,
+      "z_order": 206
+    },
+    {
+      "id": "reg_0487",
+      "parent_id": "reg_0485",
+      "x": 822,
+      "y": 656,
+      "width": 7,
+      "height": 16,
+      "z_order": 207
+    },
+    {
+      "id": "reg_0485",
+      "parent_id": "root",
+      "x": 822,
+      "y": 616,
+      "width": 54,
+      "height": 66,
+      "z_order": 205
+    },
+    {
+      "id": "reg_0488",
+      "parent_id": "root",
+      "x": 832,
+      "y": 616,
+      "width": 4,
+      "height": 8,
+      "z_order": 206
+    },
+    {
+      "id": "reg_0490",
+      "parent_id": "reg_0489",
+      "x": 762,
+      "y": 618,
+      "width": 30,
+      "height": 38,
+      "z_order": 208
+    },
+    {
+      "id": "reg_0491",
+      "parent_id": "reg_0489",
+      "x": 761,
+      "y": 652,
+      "width": 14,
+      "height": 4,
+      "z_order": 209
+    },
+    {
+      "id": "reg_0489",
+      "parent_id": "root",
+      "x": 761,
+      "y": 618,
+      "width": 36,
+      "height": 38,
+      "z_order": 207
+    },
+    {
+      "id": "reg_0492",
+      "parent_id": "root",
+      "x": 816,
+      "y": 619,
+      "width": 5,
+      "height": 6,
+      "z_order": 208
+    },
+    {
+      "id": "reg_0493",
+      "parent_id": "root",
+      "x": 864,
+      "y": 627,
+      "width": 4,
+      "height": 10,
+      "z_order": 209
+    },
+    {
+      "id": "reg_0494",
+      "parent_id": "root",
+      "x": 748,
+      "y": 632,
+      "width": 9,
+      "height": 8,
+      "z_order": 210
+    },
+    {
+      "id": "reg_0495",
+      "parent_id": "root",
+      "x": 820,
+      "y": 647,
+      "width": 4,
+      "height": 6,
+      "z_order": 211
+    },
+    {
+      "id": "reg_0496",
+      "parent_id": "root",
+      "x": 843,
+      "y": 685,
+      "width": 4,
+      "height": 4,
+      "z_order": 212
+    },
+    {
+      "id": "reg_0497",
+      "parent_id": "root",
+      "x": 564,
+      "y": 688,
+      "width": 4,
+      "height": 16,
+      "z_order": 213
+    },
+    {
+      "id": "reg_0498",
+      "parent_id": "root",
+      "x": 583,
+      "y": 694,
+      "width": 6,
+      "height": 10,
+      "z_order": 214
+    },
+    {
+      "id": "reg_0499",
+      "parent_id": "root",
+      "x": 570,
+      "y": 697,
+      "width": 6,
+      "height": 7,
+      "z_order": 215
+    },
+    {
+      "id": "reg_0500",
+      "parent_id": "root",
+      "x": 564,
+      "y": 706,
+      "width": 4,
+      "height": 4,
+      "z_order": 216
+    },
+    {
+      "id": "reg_0501",
+      "parent_id": "root",
+      "x": 592,
+      "y": 707,
+      "width": 4,
+      "height": 6,
+      "z_order": 217
+    },
+    {
+      "id": "reg_0502",
+      "parent_id": "root",
+      "x": 926,
+      "y": 711,
+      "width": 4,
+      "height": 4,
+      "z_order": 218
+    },
+    {
+      "id": "reg_0503",
+      "parent_id": "root",
+      "x": 950,
+      "y": 712,
+      "width": 7,
+      "height": 5,
+      "z_order": 219
+    },
+    {
+      "id": "reg_0504",
+      "parent_id": "root",
+      "x": 961,
+      "y": 712,
+      "width": 4,
+      "height": 4,
+      "z_order": 220
+    },
+    {
+      "id": "reg_0505",
+      "parent_id": "root",
+      "x": 960,
+      "y": 718,
+      "width": 7,
+      "height": 4,
+      "z_order": 221
+    },
+    {
+      "id": "reg_0506",
+      "parent_id": "root",
+      "x": 937,
+      "y": 719,
+      "width": 13,
+      "height": 12,
+      "z_order": 222
+    },
+    {
+      "id": "reg_0507",
+      "parent_id": "root",
+      "x": 969,
+      "y": 723,
+      "width": 4,
+      "height": 4,
+      "z_order": 223
+    },
+    {
+      "id": "reg_0508",
+      "parent_id": "root",
+      "x": 0,
+      "y": 810,
+      "width": 1371,
+      "height": 1,
+      "z_order": 224
+    },
+    {
+      "id": "reg_0509",
+      "parent_id": "root",
+      "x": 0,
+      "y": 812,
+      "width": 1371,
+      "height": 1,
+      "z_order": 225
+    },
+    {
+      "id": "reg_0511",
+      "parent_id": "reg_0510",
+      "x": 16,
+      "y": 832,
+      "width": 32,
+      "height": 21,
+      "z_order": 227
+    },
+    {
+      "id": "reg_0512",
+      "parent_id": "reg_0510",
+      "x": 951,
+      "y": 836,
+      "width": 66,
+      "height": 15,
+      "z_order": 228
+    },
+    {
+      "id": "reg_0513",
+      "parent_id": "reg_0510",
+      "x": 1325,
+      "y": 836,
+      "width": 34,
+      "height": 15,
+      "z_order": 229
+    },
+    {
+      "id": "reg_0514",
+      "parent_id": "reg_0510",
+      "x": 54,
+      "y": 837,
+      "width": 22,
+      "height": 14,
+      "z_order": 230
+    },
+    {
+      "id": "reg_0515",
+      "parent_id": "reg_0510",
+      "x": 77,
+      "y": 837,
+      "width": 24,
+      "height": 14,
+      "z_order": 231
+    },
+    {
+      "id": "reg_0516",
+      "parent_id": "reg_0510",
+      "x": 100,
+      "y": 837,
+      "width": 12,
+      "height": 13,
+      "z_order": 232
+    },
+    {
+      "id": "reg_0517",
+      "parent_id": "reg_0510",
+      "x": 117,
+      "y": 837,
+      "width": 12,
+      "height": 14,
+      "z_order": 233
+    },
+    {
+      "id": "reg_0518",
+      "parent_id": "reg_0510",
+      "x": 918,
+      "y": 837,
+      "width": 11,
+      "height": 13,
+      "z_order": 234
+    },
+    {
+      "id": "reg_0519",
+      "parent_id": "reg_0510",
+      "x": 1022,
+      "y": 837,
+      "width": 33,
+      "height": 13,
+      "z_order": 235
+    },
+    {
+      "id": "reg_0520",
+      "parent_id": "reg_0510",
+      "x": 1061,
+      "y": 837,
+      "width": 58,
+      "height": 17,
+      "z_order": 236
+    },
+    {
+      "id": "reg_0521",
+      "parent_id": "reg_0510",
+      "x": 1124,
+      "y": 837,
+      "width": 36,
+      "height": 14,
+      "z_order": 237
+    },
+    {
+      "id": "reg_0522",
+      "parent_id": "reg_0510",
+      "x": 1208,
+      "y": 837,
+      "width": 13,
+      "height": 14,
+      "z_order": 238
+    },
+    {
+      "id": "reg_0523",
+      "parent_id": "reg_0510",
+      "x": 1222,
+      "y": 837,
+      "width": 69,
+      "height": 14,
+      "z_order": 239
+    },
+    {
+      "id": "reg_0524",
+      "parent_id": "reg_0510",
+      "x": 1292,
+      "y": 837,
+      "width": 25,
+      "height": 14,
+      "z_order": 240
+    },
+    {
+      "id": "reg_0525",
+      "parent_id": "reg_0510",
+      "x": 930,
+      "y": 838,
+      "width": 16,
+      "height": 13,
+      "z_order": 241
+    },
+    {
+      "id": "reg_0526",
+      "parent_id": "reg_0510",
+      "x": 1161,
+      "y": 841,
+      "width": 22,
+      "height": 10,
+      "z_order": 242
+    },
+    {
+      "id": "reg_0527",
+      "parent_id": "reg_0510",
+      "x": 1187,
+      "y": 841,
+      "width": 17,
+      "height": 10,
+      "z_order": 243
+    },
+    {
+      "id": "reg_0528",
+      "parent_id": "reg_0510",
+      "x": 113,
+      "y": 847,
+      "width": 4,
+      "height": 4,
+      "z_order": 244
+    },
+    {
+      "id": "reg_0529",
+      "parent_id": "reg_0510",
+      "x": 1315,
+      "y": 847,
+      "width": 4,
+      "height": 7,
+      "z_order": 245
+    },
+    {
+      "id": "reg_0510",
+      "parent_id": "root",
+      "x": 0,
+      "y": 814,
+      "width": 1371,
+      "height": 53,
+      "z_order": 226
+    },
+    {
+      "id": "root",
+      "parent_id": null,
+      "x": 0,
+      "y": 0,
+      "width": 1371,
+      "height": 867,
+      "z_order": 0
+    }
+  ]
+}

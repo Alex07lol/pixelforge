@@ -1,0 +1,1005 @@
+{
+  "schema_version": "1.0.0",
+  "canvas": {
+    "width": 800,
+    "height": 600
+  },
+  "assets": [
+    {
+      "id": "reg_0002",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0002.png",
+      "bbox": {
+        "x": 396,
+        "y": 91,
+        "width": 8,
+        "height": 7
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0004",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0004.png",
+      "bbox": {
+        "x": 344,
+        "y": 104,
+        "width": 9,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0003",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0003.png",
+      "bbox": {
+        "x": 338,
+        "y": 92,
+        "width": 20,
+        "height": 29
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0006",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0006.png",
+      "bbox": {
+        "x": 443,
+        "y": 93,
+        "width": 5,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0005",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0005.png",
+      "bbox": {
+        "x": 431,
+        "y": 93,
+        "width": 17,
+        "height": 27
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0007",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0007.png",
+      "bbox": {
+        "x": 443,
+        "y": 93,
+        "width": 21,
+        "height": 27
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0008",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0008.png",
+      "bbox": {
+        "x": 467,
+        "y": 93,
+        "width": 17,
+        "height": 27
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0009",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0009.png",
+      "bbox": {
+        "x": 314,
+        "y": 94,
+        "width": 24,
+        "height": 26
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0010",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0010.png",
+      "bbox": {
+        "x": 362,
+        "y": 99,
+        "width": 31,
+        "height": 21
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0013",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0013.png",
+      "bbox": {
+        "x": 407,
+        "y": 99,
+        "width": 20,
+        "height": 21
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0015",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0015.png",
+      "bbox": {
+        "x": 396,
+        "y": 100,
+        "width": 8,
+        "height": 20
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0017",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0017.png",
+      "bbox": {
+        "x": 309,
+        "y": 170,
+        "width": 12,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0018",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0018.png",
+      "bbox": {
+        "x": 357,
+        "y": 171,
+        "width": 14,
+        "height": 11
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0019",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0019.png",
+      "bbox": {
+        "x": 374,
+        "y": 171,
+        "width": 20,
+        "height": 11
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0020",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0020.png",
+      "bbox": {
+        "x": 395,
+        "y": 171,
+        "width": 10,
+        "height": 11
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0021",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0021.png",
+      "bbox": {
+        "x": 321,
+        "y": 173,
+        "width": 17,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0022",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0022.png",
+      "bbox": {
+        "x": 346,
+        "y": 173,
+        "width": 8,
+        "height": 8
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0023",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0023.png",
+      "bbox": {
+        "x": 408,
+        "y": 173,
+        "width": 16,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0024",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0024.png",
+      "bbox": {
+        "x": 425,
+        "y": 173,
+        "width": 7,
+        "height": 9
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0025",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0025.png",
+      "bbox": {
+        "x": 433,
+        "y": 173,
+        "width": 6,
+        "height": 8
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0027",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0027.png",
+      "bbox": {
+        "x": 483,
+        "y": 173,
+        "width": 8,
+        "height": 8
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0031",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0031.png",
+      "bbox": {
+        "x": 530,
+        "y": 220,
+        "width": 18,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0030",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0030.png",
+      "bbox": {
+        "x": 518,
+        "y": 207,
+        "width": 42,
+        "height": 38
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0032",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0032.png",
+      "bbox": {
+        "x": 287,
+        "y": 220,
+        "width": 4,
+        "height": 13
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0033",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0033.png",
+      "bbox": {
+        "x": 254,
+        "y": 221,
+        "width": 7,
+        "height": 11
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0034",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0034.png",
+      "bbox": {
+        "x": 262,
+        "y": 224,
+        "width": 12,
+        "height": 8
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0035",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0035.png",
+      "bbox": {
+        "x": 275,
+        "y": 224,
+        "width": 11,
+        "height": 9
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0040",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0040.png",
+      "bbox": {
+        "x": 532,
+        "y": 272,
+        "width": 16,
+        "height": 16
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0039",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0039.png",
+      "bbox": {
+        "x": 520,
+        "y": 261,
+        "width": 40,
+        "height": 38
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0041",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0041.png",
+      "bbox": {
+        "x": 304,
+        "y": 274,
+        "width": 13,
+        "height": 13
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0045",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0045.png",
+      "bbox": {
+        "x": 463,
+        "y": 315,
+        "width": 4,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0046",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0046.png",
+      "bbox": {
+        "x": 556,
+        "y": 315,
+        "width": 4,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0047",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0047.png",
+      "bbox": {
+        "x": 489,
+        "y": 329,
+        "width": 12,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0048",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0048.png",
+      "bbox": {
+        "x": 502,
+        "y": 332,
+        "width": 16,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0049",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0049.png",
+      "bbox": {
+        "x": 527,
+        "y": 332,
+        "width": 7,
+        "height": 8
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0050",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0050.png",
+      "bbox": {
+        "x": 463,
+        "y": 349,
+        "width": 4,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0051",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0051.png",
+      "bbox": {
+        "x": 556,
+        "y": 349,
+        "width": 4,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0052",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0052.png",
+      "bbox": {
+        "x": 240,
+        "y": 321,
+        "width": 22,
+        "height": 22
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0054",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0054.png",
+      "bbox": {
+        "x": 350,
+        "y": 327,
+        "width": 20,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0056",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0056.png",
+      "bbox": {
+        "x": 240,
+        "y": 361,
+        "width": 4,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0057",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0057.png",
+      "bbox": {
+        "x": 556,
+        "y": 361,
+        "width": 4,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0058",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0058.png",
+      "bbox": {
+        "x": 310,
+        "y": 372,
+        "width": 17,
+        "height": 16
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0059",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0059.png",
+      "bbox": {
+        "x": 441,
+        "y": 374,
+        "width": 23,
+        "height": 13
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0060",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0060.png",
+      "bbox": {
+        "x": 483,
+        "y": 374,
+        "width": 7,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0061",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0061.png",
+      "bbox": {
+        "x": 338,
+        "y": 375,
+        "width": 8,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0062",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0062.png",
+      "bbox": {
+        "x": 426,
+        "y": 375,
+        "width": 14,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0063",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0063.png",
+      "bbox": {
+        "x": 350,
+        "y": 378,
+        "width": 16,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0064",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0064.png",
+      "bbox": {
+        "x": 375,
+        "y": 378,
+        "width": 7,
+        "height": 8
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0065",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0065.png",
+      "bbox": {
+        "x": 387,
+        "y": 378,
+        "width": 7,
+        "height": 9
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0066",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0066.png",
+      "bbox": {
+        "x": 395,
+        "y": 378,
+        "width": 6,
+        "height": 9
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0067",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0067.png",
+      "bbox": {
+        "x": 406,
+        "y": 378,
+        "width": 17,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0068",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0068.png",
+      "bbox": {
+        "x": 465,
+        "y": 378,
+        "width": 17,
+        "height": 9
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0069",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0069.png",
+      "bbox": {
+        "x": 240,
+        "y": 395,
+        "width": 4,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0070",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0070.png",
+      "bbox": {
+        "x": 556,
+        "y": 395,
+        "width": 4,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0072",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0072.png",
+      "bbox": {
+        "x": 240,
+        "y": 407,
+        "width": 4,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0073",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0073.png",
+      "bbox": {
+        "x": 556,
+        "y": 407,
+        "width": 4,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0074",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0074.png",
+      "bbox": {
+        "x": 314,
+        "y": 418,
+        "width": 17,
+        "height": 16
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0076",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0076.png",
+      "bbox": {
+        "x": 342,
+        "y": 421,
+        "width": 12,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0077",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0077.png",
+      "bbox": {
+        "x": 430,
+        "y": 421,
+        "width": 9,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0078",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0078.png",
+      "bbox": {
+        "x": 469,
+        "y": 423,
+        "width": 16,
+        "height": 10
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0079",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0079.png",
+      "bbox": {
+        "x": 354,
+        "y": 424,
+        "width": 17,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0080",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0080.png",
+      "bbox": {
+        "x": 379,
+        "y": 424,
+        "width": 8,
+        "height": 8
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0081",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0081.png",
+      "bbox": {
+        "x": 391,
+        "y": 424,
+        "width": 15,
+        "height": 9
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0082",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0082.png",
+      "bbox": {
+        "x": 410,
+        "y": 424,
+        "width": 8,
+        "height": 8
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0083",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0083.png",
+      "bbox": {
+        "x": 418,
+        "y": 424,
+        "width": 9,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0084",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0084.png",
+      "bbox": {
+        "x": 240,
+        "y": 441,
+        "width": 4,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0085",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0085.png",
+      "bbox": {
+        "x": 556,
+        "y": 441,
+        "width": 4,
+        "height": 4
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0087",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0087.png",
+      "bbox": {
+        "x": 366,
+        "y": 467,
+        "width": 13,
+        "height": 13
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0088",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0088.png",
+      "bbox": {
+        "x": 292,
+        "y": 471,
+        "width": 20,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0089",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0089.png",
+      "bbox": {
+        "x": 316,
+        "y": 471,
+        "width": 15,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0090",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0090.png",
+      "bbox": {
+        "x": 332,
+        "y": 471,
+        "width": 6,
+        "height": 9
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0092",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0092.png",
+      "bbox": {
+        "x": 375,
+        "y": 495,
+        "width": 16,
+        "height": 13
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0093",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0093.png",
+      "bbox": {
+        "x": 404,
+        "y": 495,
+        "width": 8,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0094",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0094.png",
+      "bbox": {
+        "x": 241,
+        "y": 496,
+        "width": 24,
+        "height": 15
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0095",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0095.png",
+      "bbox": {
+        "x": 269,
+        "y": 497,
+        "width": 19,
+        "height": 11
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0096",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0096.png",
+      "bbox": {
+        "x": 289,
+        "y": 499,
+        "width": 6,
+        "height": 8
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0097",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0097.png",
+      "bbox": {
+        "x": 297,
+        "y": 499,
+        "width": 8,
+        "height": 9
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0099",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0099.png",
+      "bbox": {
+        "x": 341,
+        "y": 499,
+        "width": 20,
+        "height": 9
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0100",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0100.png",
+      "bbox": {
+        "x": 362,
+        "y": 499,
+        "width": 12,
+        "height": 8
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0101",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0101.png",
+      "bbox": {
+        "x": 392,
+        "y": 499,
+        "width": 11,
+        "height": 9
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0102",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0102.png",
+      "bbox": {
+        "x": 417,
+        "y": 499,
+        "width": 8,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0106",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0106.png",
+      "bbox": {
+        "x": 530,
+        "y": 220,
+        "width": 18,
+        "height": 12
+      },
+      "has_transparency": false
+    },
+    {
+      "id": "reg_0107",
+      "kind": "icon_or_badge",
+      "path": "demo_reconstruction\\work\\assets\\reg_0107.png",
+      "bbox": {
+        "x": 532,
+        "y": 272,
+        "width": 16,
+        "height": 16
+      },
+      "has_transparency": false
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pixelforge.local/schemas/elements.schema.json",
+  "title": "PixelForge Visual Elements Specification",
+  "description": "Schema for measured visual properties of every detected UI element.",
+  "type": "object",
+  "required": ["schema_version", "canvas", "elements"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "canvas": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "elements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "parent_id",
+          "kind",
+          "bbox",
+          "z_order",
+          "confidence",
+          "visual"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "parent_id": { "type": ["string", "null"] },
+          "kind": { "type": "string" },
+          "bbox": {
+            "type": "object",
+            "required": ["x", "y", "width", "height"],
+            "properties": {
+              "x": { "type": "integer", "minimum": 0 },
+              "y": { "type": "integer", "minimum": 0 },
+              "width": { "type": "integer", "minimum": 1 },
+              "height": { "type": "integer", "minimum": 1 }
+            }
+          },
+          "z_order": { "type": "integer", "minimum": 0 },
+          "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+          "crop_path": { "type": ["string", "null"] },
+          "visual": {
+            "type": "object",
+            "properties": {
+              "fill_type": { "type": "string", "enum": ["solid", "linear_gradient", "radial_gradient", "image", "transparent", "mixed"] },
+              "background_rgba": { "type": "array", "items": { "type": "integer" }, "minItems": 4, "maxItems": 4 },
+              "background_hex": { "type": ["string", "null"] },
+              "foreground_hex": { "type": ["string", "null"] },
+              "opacity": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+              "border": {
+                "type": ["object", "null"],
+                "properties": {
+                  "thickness": { "type": "integer", "minimum": 0 },
+                  "color_hex": { "type": "string" }
+                }
+              },
+              "border_radius": {
+                "type": "object",
+                "properties": {
+                  "top_left": { "type": "integer", "minimum": 0 },
+                  "top_right": { "type": "integer", "minimum": 0 },
+                  "bottom_right": { "type": "integer", "minimum": 0 },
+                  "bottom_left": { "type": "integer", "minimum": 0 }
+                }
+              },
+              "gradient": { "type": ["object", "null"] },
+              "typography": { "type": ["object", "null"] },
+              "shadow": { "type": ["object", "null"] },
+              "asset_path": { "type": ["string", "null"] }
+            }
+          },
+          "interactive": {
+            "type": ["object", "null"],
+            "properties": {
+              "is_interactive": { "type": "boolean" },
+              "role": { "type": "string", "enum": ["button", "icon_button", "nav_item", "link", "input", "checkbox", "none"] },
+              "label": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

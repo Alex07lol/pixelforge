@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pixelforge.local/schemas/regions.schema.json",
+  "title": "PixelForge Hierarchical Region Tree",
+  "description": "Schema for recursive image decomposition region hierarchy.",
+  "type": "object",
+  "required": ["schema_version", "image", "root"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "image": {
+      "type": "object",
+      "required": ["path", "working_copy_path", "width", "height"],
+      "properties": {
+        "path": { "type": "string" },
+        "working_copy_path": { "type": "string" },
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "root": { "$ref": "#/$defs/regionNode" },
+    "flat_regions": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/regionSummary" }
+    }
+  },
+  "$defs": {
+    "bbox": {
+      "type": "object",
+      "required": ["x", "y", "width", "height"],
+      "properties": {
+        "x": { "type": "integer", "minimum": 0 },
+        "y": { "type": "integer", "minimum": 0 },
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "regionSummary": {
+      "type": "object",
+      "required": ["id", "kind", "depth", "bbox", "local_bbox", "parent_id", "z_order", "confidence"],
+      "properties": {
+        "id": { "type": "string" },
+        "kind": { "type": "string" },
+        "depth": { "type": "integer", "minimum": 0 },
+        "bbox": { "$ref": "#/$defs/bbox" },
+        "local_bbox": { "$ref": "#/$defs/bbox" },
+        "parent_id": { "type": ["string", "null"] },
+        "z_order": { "type": "integer", "minimum": 0 },
+        "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "crop_path": { "type": ["string", "null"] },
+        "is_leaf": { "type": "boolean" },
+        "has_transparency": { "type": "boolean" },
+        "background_hex": { "type": ["string", "null"] }
+      }
+    },
+    "regionNode": {
+      "allOf": [
+        { "$ref": "#/$defs/regionSummary" },
+        {
+          "type": "object",
+          "required": ["children"],
+          "properties": {
+            "children": {
+              "type": "array",
+              "items": { "$ref": "#/$defs/regionNode" }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
